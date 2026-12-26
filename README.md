@@ -35,7 +35,7 @@ python3 -m http.server 4173 --directory dist
 
 1. 当月キャンペーンSSOTとシフトCSVが最新であることを確認
 2. `npm run all`（上の3つを順に実行）
-3. `dist/` を再デプロイ（Cloudflare Pages なら git push か `npx wrangler pages deploy dist --project-name=profile-site`）
+3. `npx wrangler deploy` で再デプロイ（`dist/` をアップロード）＋ git push
 4. 診療日カレンダー・料金・対象日を画面で確認
 
 ## 守っていること
@@ -47,3 +47,10 @@ python3 -m http.server 4173 --directory dist
 - 医院名 `yuzawa clinic` と公式サイトリンクは記載（2026-12-26 本人確認・院長承諾不要）
 - 診療日カレンダーはシフトCSVから生成し「予告なく変更となる場合があります」を明記
 - 英語・中国語は日本語原稿の軽い翻訳（本人了承 2026-12-26）
+
+## 公開
+
+- 公開URL: https://profile-site.winterzaki.workers.dev/ （2026-12-26 公開・Cloudflare。旧Pagesプロジェクトは現在Workersとして配信）
+- 再デプロイ: `set -a && . ~/.hermes/secrets/cloudflare.env && set +a && npx wrangler deploy`
+- GitHub: https://github.com/XTJP1/profile-site
+- ドメイン確定後に `content/site.json` の `origin` を差し替えて再ビルド・再デプロイ（canonical/hreflang/og:url が切り替わる）
