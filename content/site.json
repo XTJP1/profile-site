@@ -21,41 +21,59 @@
     }
   },
   "ja": {
-    "metaTitle": "山崎裕生｜土台から、デザインする。 — 東京・新宿 美容外科・注入",
-    "metaDesc": "東京・新宿の美容外科医、山崎裕生。目元・輪郭・注入を、顔の構造と比率から設計します。Web予約、当月のモニター料金、プロフィール。",
+    "metaTitle": "山崎ヒロキ｜美容外科医・若返り専門医 ｜ yuzawa clinic 新宿",
+    "metaDesc": "東京・新宿 yuzawa clinic の美容外科医、山崎ヒロキ。外科系（クマ取り・二重・まぶたの脂肪取り・眉下切開・脂肪注入・糸リフト）と注入を担当しています。Web予約、今月の料金、診療日カレンダー、Googleマップの口コミ。",
     "skip": "本文へ",
     "nav": {
       "price": "料金",
-      "approach": "施術",
+      "surgery": "診療",
       "profile": "プロフィール",
-      "links": "リンク"
+      "access": "アクセス"
     },
     "navLabel": "ページ内メニュー",
+    "langLabel": "言語",
     "book": "Web予約",
-    "bookNote": "24時間受付・予約サイトへ",
     "hero": {
-      "eyebrow": "REJUVENATION SURGERY & INJECTABLES — TOKYO, SHINJUKU",
-      "title": "土台から、<br>デザインする。",
-      "lead": "目元、輪郭、注入。足す前に、顔の構造と比率を見る。カウンセリングは医師が直接担当します。",
-      "name": "山崎 裕生",
-      "nameSub": "Hiroki Yamazaki, MD",
+      "eyebrow": "美容外科医 ／ 若返り専門医 ／ 東京・新宿 yuzawa clinic",
+      "title": "あなたの主治医に<br>なります。",
+      "lead": "目の下のクマ、まぶたの重さ、輪郭のたるみ、ほうれい線。気になるところを一緒に整理して、必要なことを提案します。",
       "creds": [
         "日本抗加齢医学会 専門医",
-        "日本美容外科学会 会員"
+        "日本美容外科学会（JSAS）会員"
       ],
-      "priceCta": "当月の料金を見る",
-      "measure": [
-        "上顔",
-        "中顔",
-        "下顔"
-      ],
-      "measureCap": "三つの比率で、全体を見る。"
+      "priceCta": "今月の料金を見る",
+      "badgeNum": "10,000",
+      "badgeUnit": "件以上",
+      "badgeLabel": "美容施術 累計（延べ）",
+      "photoAlt": "山崎ヒロキの宣材写真"
     },
+    "stats": [
+      {
+        "num": "10,000",
+        "unit": "件以上",
+        "label": "美容施術 累計（延べ）"
+      },
+      {
+        "num": "55",
+        "unit": "カ国",
+        "label": "これまでに旅した国"
+      },
+      {
+        "num": "2026.11",
+        "unit": "〜",
+        "label": "yuzawa clinic 新宿で診療"
+      },
+      {
+        "num": "3",
+        "unit": "言語",
+        "label": "日本語・英語・中国語"
+      }
+    ],
     "price": {
       "kicker": "01 / PRICE",
       "title": "{{month}}のモニター",
-      "lead": "モニター価格は、その月の対象日（施術日）のみ適用されます。価格は当月のキャンペーン正本（SSOT）から自動で生成しています。",
-      "sourceStamp": "GENERATED FROM SSOT",
+      "lead": "モニター価格は、その月の対象日（施術日）だけに適用されます。料金は当月のキャンペーン情報（SSOT）から自動で反映しています。",
+      "sourceStamp": "SOURCE",
       "generated": "生成",
       "colTreatment": "施術",
       "colFull": "全顔モニター",
@@ -71,53 +89,166 @@
         "カウンセリング料・局所麻酔・笑気麻酔は価格に含みます。",
         "表記はすべて税込です。"
       ],
-      "note": "表示は{{month}}の正本に基づく生成物です。受付状況は予約ページでご確認ください。"
+      "note": "表示は{{month}}の正本に基づいています。受付状況は予約ページでご確認ください。"
     },
-    "approach": {
-      "kicker": "02 / APPROACH",
-      "title": "原因から、決める。",
-      "lead": "同じ「クマ」でも、脂肪か、たるみか、色素かで処方は変わります。見た目の印象から、どの層に手を入れるかを決めます。",
-      "items": [
+    "surgery": {
+      "kicker": "02 / 診療",
+      "title": "外科系が得意です。",
+      "lead": "クマ取り、二重、まぶたの脂肪取り、眉下切開、脂肪注入、糸リフト。顔の手術を中心に、ヒアルロン酸やボトックスなどの注入も組み合わせて提案します。",
+      "mainLabel": "外科系",
+      "main": [
+        "クマ取り",
+        "二重",
+        "まぶたの脂肪取り",
+        "眉下切開",
+        "脂肪注入",
+        "糸リフト"
+      ],
+      "injectLabel": "注入",
+      "inject": [
+        "ヒアルロン酸",
+        "ボトックス"
+      ],
+      "principles": [
         {
-          "label": "EYE",
-          "title": "目元",
-          "body": "下眼瞼の脂肪、まぶたの厚み、皮膚の余り。触診と光の当て方を変えて見た印象から、経結膜か、切開か、注入かを選びます。"
+          "k": "診察",
+          "title": "原因を一緒に確認する",
+          "body": "すぐに「これをやりましょう」とは決めません。脂肪か、たるみか、骨格か。解剖の話を交えながら、原因を整理します。"
         },
         {
-          "label": "CONTOUR",
-          "title": "輪郭",
-          "body": "頬、あご下、こめかみ。引く・上げる・足すを分けて考え、どの順番で手を入れるかを決めます。"
+          "k": "担当",
+          "title": "医師が最初から最後まで担当する",
+          "body": "カウンセラーは通りません。診察、説明、施術、術後のフォローまで私が担当します。"
         },
         {
-          "label": "BASE",
-          "title": "土台",
-          "body": "ヒアルロン酸、ボツリヌス、肌育。量より先に、置く位置と層を確認します。"
+          "k": "方針",
+          "title": "その場で決めなくていい",
+          "body": "思っていた原因と違うこともあります。説明を聞いて、一度持ち帰ってから決めてください。"
         }
       ]
     },
     "profile": {
-      "kicker": "03 / PROFILE",
-      "name": "山崎 裕生",
-      "latin": "Hiroki Yamazaki, MD",
-      "pull": "足す前に、引く。上げる前に、土台を見る。",
+      "kicker": "03 / プロフィール",
+      "name": "山崎 ヒロキ",
+      "romaji": "Hiroki Yamazaki, MD",
+      "photoAlt": "山崎ヒロキの宣材写真（立ち姿）",
       "body": [
-        "広島大学医学部を卒業。東京高輪病院で皮膚科・形成外科・救急を学び、美容医療では1万件以上の施術に携わってきました。目元と輪郭の手術、注入が専門です。",
-        "パーツを個別に直すのではなく、骨格と比率という土台から顔全体を設計します。日本語・英語・中国語でご案内します（中国語は通訳スタッフが同伴します）。51の国と地域を旅してきた経験から、言葉より先に伝わる説明を心がけています。"
+        "広島大学医学部を卒業後、東京高輪病院で初期研修（皮膚科・形成外科・救急）を修了しました。美容施術を延べ1万件以上担当し、2026年11月から yuzawa clinic 新宿で診療しています。",
+        "私自身、二重埋没の施術を受けて、そこから見た目に気を使うようになりました。だから、見た目の悩みを相談する気持ちは、自分の経験として少しわかります。",
+        "休みのたびに海外を旅していて、これまでに55カ国（中央アジアも含む）。インドは5回行きました。英語と中国語も少し話します。中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが理解してもらえたか確認して進めます。外国から来た方や、日本に住む外国の方が不安なく診療を受けられるように心がけています。"
       ],
       "credsTitle": "資格・経歴",
       "creds": [
         "日本抗加齢医学会 専門医",
-        "日本美容外科学会 会員",
-        "アラガン ヒアルロン酸 施注資格認定医",
-        "日本医師会認定 産業医",
+        "日本美容外科学会（JSAS）会員",
+        "アラガン ボトックス・ヒアルロン酸 施注資格認定医",
+        "日本医師会認定産業医",
         "広島大学医学部 卒業",
+        "東京高輪病院 初期研修（皮膚科・形成外科・救急）",
         "Thomas Jefferson University — Virtual Clinical Clerkship (2022)"
       ]
     },
+    "clinic": {
+      "kicker": "04 / クリニック",
+      "title": "yuzawa clinic 新宿",
+      "lead": "新宿駅南口から徒歩4分。診療時間は10:00〜19:00です。",
+      "addressLabel": "所在地",
+      "address": "東京都新宿区新宿4-4-1 第1スカイビル2階",
+      "accessLabel": "アクセス",
+      "access": "JR新宿駅 南口 徒歩4分",
+      "hoursLabel": "診療時間",
+      "hours": "10:00–19:00",
+      "note": "休診日・診療時間は医院の公式サイトでご確認ください。",
+      "officialLabel": "医院の公式サイト",
+      "mapLabel": "Googleマップで開く",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3240.5518135827515!2d139.703383!3d35.6880362!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d564d0e21d9%3A0x3a222e57216bac01!2syuzawa%20clinic!5e0!3m2!1sja!2sjp!4v1798294179500!5m2!1sja!2sjp",
+      "photoAltEntrance": "yuzawa clinic 新宿のエントランス",
+      "photoAltSpace": "yuzawa clinic 新宿のラウンジ"
+    },
+    "calendar": {
+      "kicker": "05 / 診療日",
+      "title": "{{month}}の診療日",
+      "work": "出勤日",
+      "off": "休み",
+      "closed": "休診日",
+      "note": "※出勤日は、予告なく変更となる場合があります。",
+      "bookCta": "Web予約",
+      "weekdays": [
+        "日",
+        "月",
+        "火",
+        "水",
+        "木",
+        "金",
+        "土"
+      ]
+    },
+    "reviews": {
+      "kicker": "06 / 口コミ",
+      "title": "Googleマップの口コミ",
+      "lead": "Googleマップに投稿された口コミの一部です。",
+      "rating": "4.6",
+      "count": "773件の口コミ（2026-12-26 時点）",
+      "items": [
+        {
+          "name": "こっちゃん",
+          "date": "2週間前",
+          "text": "山崎先生にダブルループの施術をしていただきました。とても自然に仕上がって、周りの友達からも褒められて、とても嬉しいです！スタッフの皆さんも優しくて対応も丁寧で安心できます。院内もキレイで、緊張が和らぐリラックスできる雰囲気でした。ありがとうございました！"
+        },
+        {
+          "name": "Yuhuai Tsai",
+          "date": "2週間前",
+          "text": "山崎先生に二重埋没の施術をしていただきました！カウンセリングは丁寧で、私の希望を親身になって聞いてくださいました。デザインもカウンセリングで相談したとおりに仕上げていただきました！"
+        },
+        {
+          "name": "a b",
+          "date": "最終編集: 5日前",
+          "text": "山崎先生に上瞼と下瞼の脱脂をしていただきました。静脈麻酔は付けませんでしたが、丁寧に麻酔をしてくださり、手術中の痛みはほとんどありませんでした！カウンセリング時から親身になって相談に乗ってくださり、とても話しやすく誠実なお人柄で安心して施術を受けることができました。"
+        }
+      ],
+      "note": "※Googleマップの口コミより。内容は変えていません。",
+      "cta": "Googleマップで口コミを見る",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF"
+    },
+    "faq": {
+      "kicker": "07 / Q&A",
+      "title": "よくある質問",
+      "items": [
+        {
+          "q": "初めてでも大丈夫ですか？",
+          "a": "はい。何を相談すればいいか分からない状態でも大丈夫です。気になるところを伺って、原因を説明するところから始めます。"
+        },
+        {
+          "q": "カウンセリングはどれくらいかかりますか？",
+          "a": "1時間ほど見ておいてください。人によっては1時間を超えることもあります。"
+        },
+        {
+          "q": "当日に施術できますか？",
+          "a": "当日の施術を希望する場合は、予約時に「当日希望」と必ずお伝えください。"
+        },
+        {
+          "q": "静脈麻酔を使うときの注意は？",
+          "a": "当日に静脈麻酔を使う場合は、6時間前から食事を取らずに来てください。"
+        },
+        {
+          "q": "他のクリニックで嫌な思いをしました。",
+          "a": "身構えずに来てください。まずは話を聞くだけでも大丈夫です。"
+        },
+        {
+          "q": "支払い方法は？",
+          "a": "現金・クレジットカード・医療ローン（審査あり）に対応しています。"
+        },
+        {
+          "q": "英語・中国語は対応できますか？",
+          "a": "英語と中国語も少し話します。中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが理解してもらえたか確認して進めます。"
+        }
+      ]
+    },
     "links": {
-      "kicker": "04 / LINKS",
+      "kicker": "08 / LINKS",
       "title": "予約とリンク",
-      "lead": "ご予約はWeb予約から。英語・中国語の患者さまも同じ予約ページをご利用いただけます。",
+      "lead": "ご予約はWeb予約から。24時間受け付けています。",
       "items": {
         "booking": {
           "k": "WEB RESERVATION",
@@ -149,52 +280,69 @@
     },
     "footer": {
       "disclaimer": "自由診療（保険外）です。効果・経過には個人差があり、リスク・副作用があります。",
-      "personal": "本ページは医師個人の情報発信ページです。",
+      "personal": "本ページは yuzawa clinic 新宿 の医師 山崎ヒロキ の個人ページです。",
       "tax": "料金はすべて税込です。",
       "rights": "© 2026 Hiroki Yamazaki"
     },
     "bar": {
       "price": "料金",
       "book": "Web予約"
-    },
-    "langLabel": "言語"
+    }
   },
   "en": {
-    "metaTitle": "Hiroki Yamazaki, MD — Designed from the Foundation | Shinjuku, Tokyo",
-    "metaDesc": "Hiroki Yamazaki, MD, aesthetic and rejuvenation surgeon in Shinjuku, Tokyo. Eye area, contour and injectables designed from facial structure and proportion. Online booking, this month's monitor prices, profile.",
+    "metaTitle": "Hiroki Yamazaki, MD — Aesthetic Surgeon | yuzawa clinic Shinjuku",
+    "metaDesc": "Hiroki Yamazaki, MD, aesthetic and rejuvenation surgeon at yuzawa clinic in Shinjuku, Tokyo. Facial surgery (under-eye bags, double eyelid, eyelid fat removal, brow lift, fat grafting, thread lift) and injectables. Online booking, monthly prices, clinic calendar, Google reviews.",
     "skip": "Skip to content",
     "nav": {
-      "price": "Pricing",
-      "approach": "Approach",
+      "price": "Prices",
+      "surgery": "Treatments",
       "profile": "Profile",
-      "links": "Links"
+      "access": "Access"
     },
     "navLabel": "On this page",
+    "langLabel": "Language",
     "book": "Book online",
-    "bookNote": "Opens the booking site · open 24 hours",
     "hero": {
-      "eyebrow": "REJUVENATION SURGERY & INJECTABLES — TOKYO, SHINJUKU",
-      "title": "Designed from<br>the foundation.",
-      "lead": "Eyes, contour, injectables. Before adding anything, I read the structure and proportions of the face. Every consultation is with the doctor.",
-      "name": "Hiroki Yamazaki, MD",
-      "nameSub": "山崎 裕生",
+      "eyebrow": "Aesthetic Surgeon / Rejuvenation Specialist / yuzawa clinic, Shinjuku, Tokyo",
+      "title": "I'll be your<br>doctor.",
+      "lead": "Under-eye bags, heavy eyelids, a tired jawline, nasolabial folds. We look at what bothers you together, and I suggest only what is needed.",
       "creds": [
-        "Board Certified, Japanese Society of Anti-Aging Medicine",
+        "Board-Certified Specialist, Japan Society of Anti-Aging Medicine",
         "Member, Japan Society of Aesthetic Surgery"
       ],
       "priceCta": "See this month's prices",
-      "measure": [
-        "Upper",
-        "Middle",
-        "Lower"
-      ],
-      "measureCap": "Reading the whole face through three proportions."
+      "badgeNum": "10,000",
+      "badgeUnit": "+",
+      "badgeLabel": "Aesthetic procedures (cumulative)",
+      "photoAlt": "Portrait of Hiroki Yamazaki, MD"
     },
+    "stats": [
+      {
+        "num": "10,000",
+        "unit": "+",
+        "label": "Aesthetic procedures (cumulative)"
+      },
+      {
+        "num": "55",
+        "unit": "countries",
+        "label": "Travelled so far"
+      },
+      {
+        "num": "2026.11",
+        "unit": "–",
+        "label": "Practising at yuzawa clinic Shinjuku"
+      },
+      {
+        "num": "3",
+        "unit": "languages",
+        "label": "Japanese, English, Chinese"
+      }
+    ],
     "price": {
       "kicker": "01 / PRICE",
       "title": "{{month}} monitor prices",
       "lead": "Monitor prices apply only on the eligible treatment dates of the month. Prices are generated automatically from the campaign source of record (SSOT).",
-      "sourceStamp": "GENERATED FROM SSOT",
+      "sourceStamp": "SOURCE",
       "generated": "Generated",
       "colTreatment": "Treatment",
       "colFull": "Full-face monitor",
@@ -212,62 +360,175 @@
       ],
       "note": "Generated from the {{month}} source of record. Check the booking page for current availability."
     },
-    "approach": {
-      "kicker": "02 / APPROACH",
-      "title": "Start with the cause.",
-      "lead": "The same shadow under the eye can come from fat, laxity or pigment. The appearance tells us which layer to treat.",
-      "items": [
+    "surgery": {
+      "kicker": "02 / TREATMENTS",
+      "title": "Facial surgery is my focus.",
+      "lead": "Under-eye bag removal, double eyelid surgery, eyelid fat removal, brow lift, fat grafting and thread lift. Alongside facial surgery, I also combine injectables such as hyaluronic acid and botulinum.",
+      "mainLabel": "Surgery",
+      "main": [
+        "Under-eye bags",
+        "Double eyelid",
+        "Eyelid fat removal",
+        "Brow lift",
+        "Fat grafting",
+        "Thread lift"
+      ],
+      "injectLabel": "Injectables",
+      "inject": [
+        "Hyaluronic acid",
+        "Botulinum"
+      ],
+      "principles": [
         {
-          "label": "EYE",
-          "title": "Eye area",
-          "body": "Fat under the lower lid, the thickness of the lid, excess skin. Examining by palpation and under different light, I choose between transconjunctival, incisional or injectable approaches."
+          "k": "Examination",
+          "title": "We check the cause together",
+          "body": "I don't jump straight to \"let's do this\". Is it fat, laxity or bone structure? We go through the anatomy and sort out what is causing it."
         },
         {
-          "label": "CONTOUR",
-          "title": "Contour",
-          "body": "Cheek, under-chin, temples. Removing, lifting and adding are separate decisions, and so is their order."
+          "k": "Doctor-led",
+          "title": "The doctor stays with you from start to finish",
+          "body": "No counsellor in between. I handle the examination, the explanation, the procedure and the follow-up myself."
         },
         {
-          "label": "BASE",
-          "title": "Foundation",
-          "body": "Hyaluronic acid, botulinum, skin boosters. Before volume, I check where it goes and in which layer."
+          "k": "No pressure",
+          "title": "You don't have to decide on the day",
+          "body": "The cause may turn out to be different from what you expected. Listen to the explanation, go home with it, and decide later."
         }
       ]
     },
     "profile": {
       "kicker": "03 / PROFILE",
       "name": "Hiroki Yamazaki, MD",
-      "latin": "山崎 裕生",
-      "pull": "Take away before adding. Look at the foundation before lifting.",
+      "romaji": "山崎 ヒロキ",
+      "photoAlt": "Standing portrait of Hiroki Yamazaki, MD",
       "body": [
-        "Graduated from Hiroshima University School of Medicine. I trained in dermatology, plastic surgery and emergency medicine at Tokyo Kohnan Hospital, and have been involved in more than 10,000 aesthetic procedures, focusing on eye-area and contour surgery and on injectables.",
-        "Rather than correcting features one by one, I design the whole face from its foundation: bone structure and proportion. I consult in Japanese, English and Chinese (a Chinese-speaking interpreter joins for Chinese). Having travelled to 51 countries and regions, I aim to explain things clearly beyond words."
+        "After graduating from Hiroshima University School of Medicine, I completed my initial clinical training at Tokyo Kohnan Hospital (dermatology, plastic surgery and emergency medicine). I have performed over 10,000 aesthetic procedures in total and have been practising at yuzawa clinic Shinjuku since November 2026.",
+        "I had double eyelid surgery myself, and that is what got me paying attention to how I look. So I think I understand a little about how it feels to bring a worry about your appearance to a doctor.",
+        "I travel abroad whenever I have time off — 55 countries so far, including Central Asia. I have been to India five times. I speak some English and Chinese; for Chinese, I also use translation apps and AI tools and check that what I mean has come across before we go on. I try to make sure visitors from abroad and non-Japanese residents feel comfortable and well informed at the clinic."
       ],
       "credsTitle": "Credentials",
       "creds": [
-        "Board Certified Specialist, Japanese Society of Anti-Aging Medicine",
-        "Member, Japan Society of Aesthetic Surgery",
-        "Certified injector, Allergan hyaluronic acid",
+        "Board-Certified Specialist, Japan Society of Anti-Aging Medicine",
+        "Member, Japan Society of Aesthetic Surgery (JSAS)",
+        "Certified injector, Allergan Botox and hyaluronic acid",
         "Certified occupational physician, Japan Medical Association",
         "Hiroshima University School of Medicine",
+        "Tokyo Kohnan Hospital — initial clinical training (dermatology, plastic surgery, emergency)",
         "Thomas Jefferson University — Virtual Clinical Clerkship (2022)"
       ]
     },
+    "clinic": {
+      "kicker": "04 / CLINIC",
+      "title": "yuzawa clinic Shinjuku",
+      "lead": "A four-minute walk from Shinjuku Station South Exit. Open 10:00–19:00.",
+      "addressLabel": "Address",
+      "address": "2F Daiichi Sky Building, 4-4-1 Shinjuku, Shinjuku-ku, Tokyo",
+      "accessLabel": "Access",
+      "access": "JR Shinjuku Station, South Exit, 4 min on foot",
+      "hoursLabel": "Hours",
+      "hours": "10:00–19:00",
+      "note": "For closing days and hours, please check the clinic's official website.",
+      "officialLabel": "Clinic website",
+      "mapLabel": "Open in Google Maps",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3240.5518135827515!2d139.703383!3d35.6880362!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d564d0e21d9%3A0x3a222e57216bac01!2syuzawa%20clinic!5e0!3m2!1sja!2sjp!4v1798294179500!5m2!1sja!2sjp",
+      "photoAltEntrance": "Entrance of yuzawa clinic Shinjuku",
+      "photoAltSpace": "Lounge of yuzawa clinic Shinjuku"
+    },
+    "calendar": {
+      "kicker": "05 / CALENDAR",
+      "title": "Working days in {{month}}",
+      "work": "Working day",
+      "off": "Day off",
+      "closed": "Clinic closed",
+      "note": "Working days are subject to change without notice.",
+      "bookCta": "Book online",
+      "weekdays": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ]
+    },
+    "reviews": {
+      "kicker": "06 / REVIEWS",
+      "title": "Google Maps reviews",
+      "lead": "A selection of reviews posted on Google Maps.",
+      "rating": "4.6",
+      "count": "773 reviews (as of 26 Dec 2026)",
+      "items": [
+        {
+          "name": "こっちゃん",
+          "date": "2 weeks ago",
+          "text": "[Translated] Dr Yamazaki performed double-loop double eyelid surgery. It looks so natural, and my friends complimented it — I'm really happy. The staff were kind and polite, and the clinic was clean and relaxing. Thank you!"
+        },
+        {
+          "name": "Yuhuai Tsai",
+          "date": "2 weeks ago",
+          "text": "[Translated] Dr Yamazaki performed my double eyelid surgery. The consultation was thorough and he listened to what I wanted. The result was exactly what we discussed."
+        },
+        {
+          "name": "a b",
+          "date": "Edited 5 days ago",
+          "text": "[Translated] Dr Yamazaki removed fat from both upper and lower eyelids. I did not have IV sedation, but the anaesthesia was done carefully and there was almost no pain during surgery. He listened sincerely from the consultation and was easy to talk to and honest — I felt safe having the procedure."
+        }
+      ],
+      "note": "From Google Maps reviews. The original wording has not been altered; English text is a translation.",
+      "cta": "See reviews on Google Maps",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF"
+    },
+    "faq": {
+      "kicker": "07 / Q&A",
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Is it okay if this is my first time?",
+          "a": "Yes. It is fine if you are not sure what to ask about. We start by listening to what bothers you and explaining the cause."
+        },
+        {
+          "q": "How long does a consultation take?",
+          "a": "Please allow about an hour. It can take longer for some people."
+        },
+        {
+          "q": "Can I have a procedure on the same day?",
+          "a": "If you would like a procedure on the day, please make sure to tell us \"same-day request\" when you book."
+        },
+        {
+          "q": "What should I know if I am having IV sedation?",
+          "a": "If you are having IV sedation on the day, please do not eat for six hours beforehand."
+        },
+        {
+          "q": "I had a bad experience at another clinic.",
+          "a": "Please come without putting your guard up. Just talking it through is fine."
+        },
+        {
+          "q": "What payment methods do you accept?",
+          "a": "Cash, credit cards and medical loans (with screening)."
+        },
+        {
+          "q": "Do you speak English or Chinese?",
+          "a": "I speak some English and Chinese. For Chinese, I also use translation apps and AI tools and check that what I mean has come across."
+        }
+      ]
+    },
     "links": {
-      "kicker": "04 / LINKS",
+      "kicker": "08 / LINKS",
       "title": "Booking and links",
-      "lead": "Book through the online booking page. English- and Chinese-speaking patients use the same page.",
+      "lead": "Booking is through the online reservation page, open 24 hours.",
       "items": {
         "booking": {
           "k": "WEB RESERVATION",
           "t": "Book online",
-          "s": "Open 24 hours. Opens the reservation page.",
+          "s": "Open 24 hours. Opens the booking page.",
           "cta": "Book"
         },
         "instagram": {
           "k": "INSTAGRAM",
           "t": "Instagram",
-          "s": "Practice and daily notes."
+          "s": "Practice and everyday notes."
         },
         "threads": {
           "k": "THREADS",
@@ -288,52 +549,69 @@
     },
     "footer": {
       "disclaimer": "Self-pay care (not covered by insurance). Results vary between individuals; risks and side effects apply.",
-      "personal": "This is a personal information page by the doctor.",
+      "personal": "This is a personal page by Hiroki Yamazaki, MD of yuzawa clinic Shinjuku.",
       "tax": "All prices include tax.",
       "rights": "© 2026 Hiroki Yamazaki"
     },
     "bar": {
-      "price": "Pricing",
+      "price": "Prices",
       "book": "Book online"
-    },
-    "langLabel": "Language"
+    }
   },
   "zh": {
-    "metaTitle": "山崎裕生 医生｜从地基开始，设计。 — 东京・新宿 美容外科・注射",
-    "metaDesc": "东京新宿的美容外科医生山崎裕生。眼周、轮廓与注射，从面部结构与比例出发进行设计。在线预约、本月案例价与个人简介。",
+    "metaTitle": "山崎ヒロキ｜美容外科医生・抗衰老专科 ｜ yuzawa clinic 新宿",
+    "metaDesc": "东京新宿 yuzawa clinic 美容外科医生 山崎ヒロキ。面部外科（去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕）与注射。在线预约、本月价格、出诊日历、Google 地图评价。",
     "skip": "跳至正文",
     "nav": {
       "price": "价格",
-      "approach": "诊疗思路",
+      "surgery": "诊疗",
       "profile": "简介",
-      "links": "链接"
+      "access": "交通"
     },
     "navLabel": "页面导航",
+    "langLabel": "语言",
     "book": "在线预约",
-    "bookNote": "24小时受理 · 前往预约网站",
     "hero": {
-      "eyebrow": "REJUVENATION SURGERY & INJECTABLES — TOKYO, SHINJUKU",
-      "title": "从地基开始，<br>设计。",
-      "lead": "眼周、轮廓、注射。在增加之前，先看面部的结构与比例。面诊与咨询由医生本人负责。",
-      "name": "山崎裕生 医生",
-      "nameSub": "Hiroki Yamazaki, MD",
+      "eyebrow": "美容外科医生 ／ 抗衰老专科 ／ 东京・新宿 yuzawa clinic",
+      "title": "成为您的<br>主治医生。",
+      "lead": "眼袋、眼皮厚重、轮廓松弛、法令纹。把您在意的地方一起梳理清楚，只提出真正需要的方案。",
       "creds": [
         "日本抗衰老医学会 专科医师",
-        "日本美容外科学会 会员"
+        "日本美容外科学会（JSAS）会员"
       ],
       "priceCta": "查看本月价格",
-      "measure": [
-        "上庭",
-        "中庭",
-        "下庭"
-      ],
-      "measureCap": "以上中下三庭的比例，审视整张脸。"
+      "badgeNum": "10,000",
+      "badgeUnit": "例以上",
+      "badgeLabel": "美容治疗累计（人次）",
+      "photoAlt": "山崎ヒロキ医生照片"
     },
+    "stats": [
+      {
+        "num": "10,000",
+        "unit": "例以上",
+        "label": "美容治疗累计（人次）"
+      },
+      {
+        "num": "55",
+        "unit": "个国家",
+        "label": "至今旅行过的国家"
+      },
+      {
+        "num": "2026.11",
+        "unit": "～",
+        "label": "在 yuzawa clinic 新宿出诊"
+      },
+      {
+        "num": "3",
+        "unit": "种语言",
+        "label": "日语・英语・中文"
+      }
+    ],
     "price": {
       "kicker": "01 / PRICE",
       "title": "{{month}} 案例价",
       "lead": "案例价仅适用于当月指定的手术日。价格由当月活动正本（SSOT）自动生成。",
-      "sourceStamp": "GENERATED FROM SSOT",
+      "sourceStamp": "SOURCE",
       "generated": "生成",
       "colTreatment": "项目",
       "colFull": "全脸案例价",
@@ -351,51 +629,164 @@
       ],
       "note": "本页根据 {{month}} 正本自动生成。最新可预约情况请以预约页面为准。"
     },
-    "approach": {
-      "kicker": "02 / APPROACH",
-      "title": "先看原因，再定方案。",
-      "lead": "同样是眼下阴影，可能是脂肪、松弛或色素，处理方式各不相同。根据外观判断需要处理的层次。",
-      "items": [
+    "surgery": {
+      "kicker": "02 / 诊疗",
+      "title": "擅长面部外科手术。",
+      "lead": "去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕。以面部手术为主，也可结合玻尿酸、肉毒素等注射治疗。",
+      "mainLabel": "面部外科",
+      "main": [
+        "去眼袋",
+        "双眼皮",
+        "上睑去脂",
+        "眉下切开",
+        "脂肪填充",
+        "线雕"
+      ],
+      "injectLabel": "注射",
+      "inject": [
+        "玻尿酸",
+        "肉毒素"
+      ],
+      "principles": [
         {
-          "label": "EYE",
-          "title": "眼周",
-          "body": "下眼睑的脂肪、上睑的厚度、多余的皮肤。通过触诊和不同光线观察，再判断是经结膜、切开还是注射。"
+          "k": "诊察",
+          "title": "一起确认原因",
+          "body": "不会马上决定「就做这个」。是脂肪、松弛还是骨骼？一边讲解解剖结构，一边把原因梳理清楚。"
         },
         {
-          "label": "CONTOUR",
-          "title": "轮廓",
-          "body": "面颊、下颌、太阳穴。把减、提、加分开考虑，再决定先后顺序。"
+          "k": "负责",
+          "title": "医生全程亲自负责",
+          "body": "不经过咨询师。诊察、说明、治疗、术后随访都由我本人负责。"
         },
         {
-          "label": "BASE",
-          "title": "基础",
-          "body": "玻尿酸、肉毒素、肤质改善注射。比起剂量，先确认放置的位置与层次。"
+          "k": "方针",
+          "title": "不用当场决定",
+          "body": "有时候真正的原因和您想的不一样。听完说明后，可以先带回去考虑，再决定。"
         }
       ]
     },
     "profile": {
-      "kicker": "03 / PROFILE",
-      "name": "山崎 裕生",
-      "latin": "Hiroki Yamazaki, MD",
-      "pull": "先减，再加。先看地基，再谈提升。",
+      "kicker": "03 / 简介",
+      "name": "山崎 ヒロキ",
+      "romaji": "Hiroki Yamazaki, MD",
+      "photoAlt": "山崎ヒロキ医生站姿照片",
       "body": [
-        "毕业于广岛大学医学部。在东京高轮医院学习皮肤科、整形外科与急诊医学，此后在美容医疗领域参与超过 1 万例治疗，擅长眼周与轮廓手术及注射治疗。",
-        "不逐个修补五官，而是从骨骼结构与面部比例这一地基出发，设计整张脸。可使用日语、英语、中文沟通（中文由翻译人员陪同）。曾游历 51 个国家和地区，重视让说明跨越语言、真正被理解。"
+        "毕业于广岛大学医学部，在东京高轮医院完成初期临床研修（皮肤科、整形外科、急诊）。美容治疗累计超过1万例（人次），2026年11月起在 yuzawa clinic 新宿出诊。",
+        "我自己也做过双眼皮埋线手术，从那以后开始更在意自己的外表。所以对于「想找人聊聊外貌上的烦恼」这种心情，我多少有些体会。",
+        "休假时经常去海外旅行，目前已去过55个国家（包括中亚）。印度去过5次。英语和中文也能说一点。中文沟通时会使用翻译软件和AI应用，确认把意思传达清楚后再继续。希望来自国外的朋友和在日本生活的外国朋友都能安心地接受诊疗。"
       ],
       "credsTitle": "资格与经历",
       "creds": [
         "日本抗衰老医学会 专科医师",
-        "日本美容外科学会 会员",
-        "艾尔建 玻尿酸注射认证医师",
+        "日本美容外科学会（JSAS）会员",
+        "艾尔建 肉毒素・玻尿酸 注射资格认定医师",
         "日本医师会认定 产业医",
         "广岛大学医学部 毕业",
-        "Thomas Jefferson University — Virtual Clinical Clerkship（2022）"
+        "东京高轮医院 初期临床研修（皮肤科・整形外科・急诊）",
+        "Thomas Jefferson University — Virtual Clinical Clerkship (2022)"
+      ]
+    },
+    "clinic": {
+      "kicker": "04 / 诊所",
+      "title": "yuzawa clinic 新宿",
+      "lead": "距离新宿站南口步行4分钟。诊疗时间 10:00〜19:00。",
+      "addressLabel": "地址",
+      "address": "东京都新宿区新宿4-4-1 第1天空大厦（第1スカイビル）2楼",
+      "accessLabel": "交通",
+      "access": "JR新宿站 南口 步行4分钟",
+      "hoursLabel": "诊疗时间",
+      "hours": "10:00–19:00",
+      "note": "休诊日与诊疗时间请以医院官方网站为准。",
+      "officialLabel": "医院官方网站",
+      "mapLabel": "在 Google 地图中打开",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3240.5518135827515!2d139.703383!3d35.6880362!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d564d0e21d9%3A0x3a222e57216bac01!2syuzawa%20clinic!5e0!3m2!1sja!2sjp!4v1798294179500!5m2!1sja!2sjp",
+      "photoAltEntrance": "yuzawa clinic 新宿入口",
+      "photoAltSpace": "yuzawa clinic 新宿休息区"
+    },
+    "calendar": {
+      "kicker": "05 / 出诊日",
+      "title": "{{month}}的出诊日",
+      "work": "出诊日",
+      "off": "休息",
+      "closed": "休诊日",
+      "note": "※出诊日如有变动，恕不另行通知。",
+      "bookCta": "在线预约",
+      "weekdays": [
+        "日",
+        "一",
+        "二",
+        "三",
+        "四",
+        "五",
+        "六"
+      ]
+    },
+    "reviews": {
+      "kicker": "06 / 评价",
+      "title": "Google 地图评价",
+      "lead": "以下为发布在 Google 地图上的部分评价。",
+      "rating": "4.6",
+      "count": "773 条评价（截至 2026-12-26）",
+      "items": [
+        {
+          "name": "こっちゃん",
+          "date": "2周前",
+          "text": "【翻译】山崎医生为我做了双眼皮（达布尔鲁普）手术。效果非常自然，朋友们也都夸好看，真的很开心！工作人员都很温柔、对应也很细致，让人放心。院内干净整洁，紧张的我也放松了下来。非常感谢！"
+        },
+        {
+          "name": "Yuhuai Tsai",
+          "date": "2周前",
+          "text": "【翻译】山崎医生为我做了双眼皮埋线手术！咨询很细致，认真听取了我的想法。设计也完全按照咨询时商量的样子做出来了！"
+        },
+        {
+          "name": "a b",
+          "date": "最后编辑：5天前",
+          "text": "【翻译】山崎医生为我做了上、下眼睑去脂。虽然没有使用静脉麻醉，但麻醉做得很细致，手术中几乎没有疼痛。从咨询开始就很认真地倾听，人很好沟通，也很诚实，让我能安心接受手术。"
+        }
+      ],
+      "note": "※摘自 Google 地图评价，未改动原文；中文为翻译。",
+      "cta": "在 Google 地图查看评价",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF"
+    },
+    "faq": {
+      "kicker": "07 / Q&A",
+      "title": "常见问题",
+      "items": [
+        {
+          "q": "第一次来也可以吗？",
+          "a": "可以。不知道该从哪里问起也没关系。我们会先听您在意的部分，再解释原因。"
+        },
+        {
+          "q": "咨询需要多长时间？",
+          "a": "请预留1小时左右。有些人可能需要超过1小时。"
+        },
+        {
+          "q": "当天可以做治疗吗？",
+          "a": "如需当天治疗，请在预约时务必告知「当天希望」。"
+        },
+        {
+          "q": "使用静脉麻醉时需要注意什么？",
+          "a": "当天使用静脉麻醉的话，请从6小时前开始不要进食。"
+        },
+        {
+          "q": "在其他诊所有过不愉快的经历。",
+          "a": "不用有顾虑，来吧。只是先聊一聊也完全可以。"
+        },
+        {
+          "q": "支付方式有哪些？",
+          "a": "支持现金、信用卡、医疗分期（需审核）。"
+        },
+        {
+          "q": "可以应对英语・中文吗？",
+          "a": "英语和中文也能说一点。中文沟通时会使用翻译软件和AI应用，确认把意思传达清楚后再进行。"
+        }
       ]
     },
     "links": {
-      "kicker": "04 / LINKS",
+      "kicker": "08 / LINKS",
       "title": "预约与链接",
-      "lead": "预约请使用在线预约页面。使用英语、中文的患者也使用同一页面。",
+      "lead": "预约请通过在线预约页面，24小时开放。",
       "items": {
         "booking": {
           "k": "WEB RESERVATION",
@@ -426,15 +817,14 @@
       }
     },
     "footer": {
-      "disclaimer": "自费诊疗（医保外）。效果与恢复过程因人而异，存在风险与副作用。",
-      "personal": "本页为医生个人信息页面。",
+      "disclaimer": "自费诊疗（医保不适用）。效果与恢复过程因人而异，存在风险与副作用。",
+      "personal": "本页为 yuzawa clinic 新宿 医生 山崎ヒロキ 的个人页面。",
       "tax": "所示价格均含税。",
       "rights": "© 2026 Hiroki Yamazaki"
     },
     "bar": {
       "price": "价格",
       "book": "在线预约"
-    },
-    "langLabel": "语言"
+    }
   }
 }

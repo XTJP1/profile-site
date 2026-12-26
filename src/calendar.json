@@ -1,0 +1,170 @@
+{
+  "month": "2027-01",
+  "year": 2027,
+  "monthNum": 1,
+  "source": "2027-01_shift.csv（山崎行）",
+  "generatedAt": "2026-12-26T14:11:15.509Z",
+  "firstWeekday": 5,
+  "counts": {
+    "closed": 4,
+    "work": 21,
+    "off": 6
+  },
+  "days": [
+    {
+      "d": 1,
+      "wd": 5,
+      "status": "closed"
+    },
+    {
+      "d": 2,
+      "wd": 6,
+      "status": "closed"
+    },
+    {
+      "d": 3,
+      "wd": 0,
+      "status": "work"
+    },
+    {
+      "d": 4,
+      "wd": 1,
+      "status": "work"
+    },
+    {
+      "d": 5,
+      "wd": 2,
+      "status": "work"
+    },
+    {
+      "d": 6,
+      "wd": 3,
+      "status": "work"
+    },
+    {
+      "d": 7,
+      "wd": 4,
+      "status": "off"
+    },
+    {
+      "d": 8,
+      "wd": 5,
+      "status": "work"
+    },
+    {
+      "d": 9,
+      "wd": 6,
+      "status": "work"
+    },
+    {
+      "d": 10,
+      "wd": 0,
+      "status": "off"
+    },
+    {
+      "d": 11,
+      "wd": 1,
+      "status": "work"
+    },
+    {
+      "d": 12,
+      "wd": 2,
+      "status": "off"
+    },
+    {
+      "d": 13,
+      "wd": 3,
+      "status": "work"
+    },
+    {
+      "d": 14,
+      "wd": 4,
+      "status": "work"
+    },
+    {
+      "d": 15,
+      "wd": 5,
+      "status": "off"
+    },
+    {
+      "d": 16,
+      "wd": 6,
+      "status": "off"
+    },
+    {
+      "d": 17,
+      "wd": 0,
+      "status": "work"
+    },
+    {
+      "d": 18,
+      "wd": 1,
+      "status": "closed"
+    },
+    {
+      "d": 19,
+      "wd": 2,
+      "status": "work"
+    },
+    {
+      "d": 20,
+      "wd": 3,
+      "status": "work"
+    },
+    {
+      "d": 21,
+      "wd": 4,
+      "status": "work"
+    },
+    {
+      "d": 22,
+      "wd": 5,
+      "status": "closed"
+    },
+    {
+      "d": 23,
+      "wd": 6,
+      "status": "work"
+    },
+    {
+      "d": 24,
+      "wd": 0,
+      "status": "work"
+    },
+    {
+      "d": 25,
+      "wd": 1,
+      "status": "work"
+    },
+    {
+      "d": 26,
+      "wd": 2,
+      "status": "work"
+    },
+    {
+      "d": 27,
+      "wd": 3,
+      "status": "off"
+    },
+    {
+      "d": 28,
+      "wd": 4,
+      "status": "work"
+    },
+    {
+      "d": 29,
+      "wd": 5,
+      "status": "work"
+    },
+    {
+      "d": 30,
+      "wd": 6,
+      "status": "work"
+    },
+    {
+      "d": 31,
+      "wd": 0,
+      "status": "work"
+    }
+  ]
+}

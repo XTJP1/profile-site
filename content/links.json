@@ -4,7 +4,7 @@
   "threads": "https://www.threads.com/@dr.yamazaki",
   "dm": "https://ig.me/m/dr.yamazaki",
   "official": {
-    "enabled": false,
+    "enabled": true,
     "ja": "https://yuzawaclinic.jp/",
     "en": "https://yuzawaclinic.jp/eng/",
     "zh": "https://yuzawaclinic.jp/chn/"
