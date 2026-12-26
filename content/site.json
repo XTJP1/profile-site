@@ -1,0 +1,440 @@
+{
+  "origin": "",
+  "langs": {
+    "ja": {
+      "path": "/",
+      "htmlLang": "ja",
+      "label": "日本語",
+      "short": "JA"
+    },
+    "en": {
+      "path": "/en/",
+      "htmlLang": "en",
+      "label": "English",
+      "short": "EN"
+    },
+    "zh": {
+      "path": "/zh/",
+      "htmlLang": "zh-CN",
+      "label": "中文",
+      "short": "中文"
+    }
+  },
+  "ja": {
+    "metaTitle": "山崎裕生｜土台から、デザインする。 — 東京・新宿 美容外科・注入",
+    "metaDesc": "東京・新宿の美容外科医、山崎裕生。目元・輪郭・注入を、顔の構造と比率から設計します。Web予約、当月のモニター料金、プロフィール。",
+    "skip": "本文へ",
+    "nav": {
+      "price": "料金",
+      "approach": "施術",
+      "profile": "プロフィール",
+      "links": "リンク"
+    },
+    "navLabel": "ページ内メニュー",
+    "book": "Web予約",
+    "bookNote": "24時間受付・予約サイトへ",
+    "hero": {
+      "eyebrow": "REJUVENATION SURGERY & INJECTABLES — TOKYO, SHINJUKU",
+      "title": "土台から、<br>デザインする。",
+      "lead": "目元、輪郭、注入。足す前に、顔の構造と比率を見る。カウンセリングは医師が直接担当します。",
+      "name": "山崎 裕生",
+      "nameSub": "Hiroki Yamazaki, MD",
+      "creds": [
+        "日本抗加齢医学会 専門医",
+        "日本美容外科学会 会員"
+      ],
+      "priceCta": "当月の料金を見る",
+      "measure": [
+        "上顔",
+        "中顔",
+        "下顔"
+      ],
+      "measureCap": "三つの比率で、全体を見る。"
+    },
+    "price": {
+      "kicker": "01 / PRICE",
+      "title": "{{month}}のモニター",
+      "lead": "モニター価格は、その月の対象日（施術日）のみ適用されます。価格は当月のキャンペーン正本（SSOT）から自動で生成しています。",
+      "sourceStamp": "GENERATED FROM SSOT",
+      "generated": "生成",
+      "colTreatment": "施術",
+      "colFull": "全顔モニター",
+      "colPartial": "部分モニター",
+      "colRegular": "通常価格",
+      "datesTitle": "対象日",
+      "datesSuffix": "（施術日）",
+      "conditionsTitle": "条件",
+      "conditions": [
+        "キャンペーン価格での医師のご指名は受けておりません。",
+        "全顔モニターは、顔全体が写る症例写真の掲載が条件です（掲載期間：無期限）。",
+        "部分モニターは、全顔モニターに1施術あたり +¥{{partialAdd}} を加えた価格です。",
+        "カウンセリング料・局所麻酔・笑気麻酔は価格に含みます。",
+        "表記はすべて税込です。"
+      ],
+      "note": "表示は{{month}}の正本に基づく生成物です。受付状況は予約ページでご確認ください。"
+    },
+    "approach": {
+      "kicker": "02 / APPROACH",
+      "title": "原因から、決める。",
+      "lead": "同じ「クマ」でも、脂肪か、たるみか、色素かで処方は変わります。見た目の印象から、どの層に手を入れるかを決めます。",
+      "items": [
+        {
+          "label": "EYE",
+          "title": "目元",
+          "body": "下眼瞼の脂肪、まぶたの厚み、皮膚の余り。触診と光の当て方を変えて見た印象から、経結膜か、切開か、注入かを選びます。"
+        },
+        {
+          "label": "CONTOUR",
+          "title": "輪郭",
+          "body": "頬、あご下、こめかみ。引く・上げる・足すを分けて考え、どの順番で手を入れるかを決めます。"
+        },
+        {
+          "label": "BASE",
+          "title": "土台",
+          "body": "ヒアルロン酸、ボツリヌス、肌育。量より先に、置く位置と層を確認します。"
+        }
+      ]
+    },
+    "profile": {
+      "kicker": "03 / PROFILE",
+      "name": "山崎 裕生",
+      "latin": "Hiroki Yamazaki, MD",
+      "pull": "足す前に、引く。上げる前に、土台を見る。",
+      "body": [
+        "広島大学医学部を卒業。東京高輪病院で皮膚科・形成外科・救急を学び、美容医療では1万件以上の施術に携わってきました。目元と輪郭の手術、注入が専門です。",
+        "パーツを個別に直すのではなく、骨格と比率という土台から顔全体を設計します。日本語・英語・中国語でご案内します（中国語は通訳スタッフが同伴します）。51の国と地域を旅してきた経験から、言葉より先に伝わる説明を心がけています。"
+      ],
+      "credsTitle": "資格・経歴",
+      "creds": [
+        "日本抗加齢医学会 専門医",
+        "日本美容外科学会 会員",
+        "アラガン ヒアルロン酸 施注資格認定医",
+        "日本医師会認定 産業医",
+        "広島大学医学部 卒業",
+        "Thomas Jefferson University — Virtual Clinical Clerkship (2022)"
+      ]
+    },
+    "links": {
+      "kicker": "04 / LINKS",
+      "title": "予約とリンク",
+      "lead": "ご予約はWeb予約から。英語・中国語の患者さまも同じ予約ページをご利用いただけます。",
+      "items": {
+        "booking": {
+          "k": "WEB RESERVATION",
+          "t": "Web予約",
+          "s": "24時間受付。予約ページへ移動します。",
+          "cta": "予約する"
+        },
+        "instagram": {
+          "k": "INSTAGRAM",
+          "t": "Instagram",
+          "s": "診療と日々の発信。"
+        },
+        "threads": {
+          "k": "THREADS",
+          "t": "Threads",
+          "s": "考えていること。"
+        },
+        "dm": {
+          "k": "DIRECT MESSAGE",
+          "t": "Instagram DM",
+          "s": "ご質問・ご相談はこちら。"
+        },
+        "official": {
+          "k": "OFFICIAL",
+          "t": "医院公式サイト",
+          "s": "診療時間・アクセス。"
+        }
+      }
+    },
+    "footer": {
+      "disclaimer": "自由診療（保険外）です。効果・経過には個人差があり、リスク・副作用があります。",
+      "personal": "本ページは医師個人の情報発信ページです。",
+      "tax": "料金はすべて税込です。",
+      "rights": "© 2026 Hiroki Yamazaki"
+    },
+    "bar": {
+      "price": "料金",
+      "book": "Web予約"
+    },
+    "langLabel": "言語"
+  },
+  "en": {
+    "metaTitle": "Hiroki Yamazaki, MD — Designed from the Foundation | Shinjuku, Tokyo",
+    "metaDesc": "Hiroki Yamazaki, MD, aesthetic and rejuvenation surgeon in Shinjuku, Tokyo. Eye area, contour and injectables designed from facial structure and proportion. Online booking, this month's monitor prices, profile.",
+    "skip": "Skip to content",
+    "nav": {
+      "price": "Pricing",
+      "approach": "Approach",
+      "profile": "Profile",
+      "links": "Links"
+    },
+    "navLabel": "On this page",
+    "book": "Book online",
+    "bookNote": "Opens the booking site · open 24 hours",
+    "hero": {
+      "eyebrow": "REJUVENATION SURGERY & INJECTABLES — TOKYO, SHINJUKU",
+      "title": "Designed from<br>the foundation.",
+      "lead": "Eyes, contour, injectables. Before adding anything, I read the structure and proportions of the face. Every consultation is with the doctor.",
+      "name": "Hiroki Yamazaki, MD",
+      "nameSub": "山崎 裕生",
+      "creds": [
+        "Board Certified, Japanese Society of Anti-Aging Medicine",
+        "Member, Japan Society of Aesthetic Surgery"
+      ],
+      "priceCta": "See this month's prices",
+      "measure": [
+        "Upper",
+        "Middle",
+        "Lower"
+      ],
+      "measureCap": "Reading the whole face through three proportions."
+    },
+    "price": {
+      "kicker": "01 / PRICE",
+      "title": "{{month}} monitor prices",
+      "lead": "Monitor prices apply only on the eligible treatment dates of the month. Prices are generated automatically from the campaign source of record (SSOT).",
+      "sourceStamp": "GENERATED FROM SSOT",
+      "generated": "Generated",
+      "colTreatment": "Treatment",
+      "colFull": "Full-face monitor",
+      "colPartial": "Partial monitor",
+      "colRegular": "Regular",
+      "datesTitle": "Eligible dates",
+      "datesSuffix": "(treatment days)",
+      "conditionsTitle": "Conditions",
+      "conditions": [
+        "Requests for a specific doctor are not accepted at campaign prices.",
+        "Full-face monitor prices require consent to publish before-and-after photographs showing the whole face (no time limit).",
+        "Partial monitor is the full-face monitor price plus ¥{{partialAdd}} per treatment.",
+        "Consultation, local anaesthesia and nitrous oxide sedation are included.",
+        "All prices include tax."
+      ],
+      "note": "Generated from the {{month}} source of record. Check the booking page for current availability."
+    },
+    "approach": {
+      "kicker": "02 / APPROACH",
+      "title": "Start with the cause.",
+      "lead": "The same shadow under the eye can come from fat, laxity or pigment. The appearance tells us which layer to treat.",
+      "items": [
+        {
+          "label": "EYE",
+          "title": "Eye area",
+          "body": "Fat under the lower lid, the thickness of the lid, excess skin. Examining by palpation and under different light, I choose between transconjunctival, incisional or injectable approaches."
+        },
+        {
+          "label": "CONTOUR",
+          "title": "Contour",
+          "body": "Cheek, under-chin, temples. Removing, lifting and adding are separate decisions, and so is their order."
+        },
+        {
+          "label": "BASE",
+          "title": "Foundation",
+          "body": "Hyaluronic acid, botulinum, skin boosters. Before volume, I check where it goes and in which layer."
+        }
+      ]
+    },
+    "profile": {
+      "kicker": "03 / PROFILE",
+      "name": "Hiroki Yamazaki, MD",
+      "latin": "山崎 裕生",
+      "pull": "Take away before adding. Look at the foundation before lifting.",
+      "body": [
+        "Graduated from Hiroshima University School of Medicine. I trained in dermatology, plastic surgery and emergency medicine at Tokyo Kohnan Hospital, and have been involved in more than 10,000 aesthetic procedures, focusing on eye-area and contour surgery and on injectables.",
+        "Rather than correcting features one by one, I design the whole face from its foundation: bone structure and proportion. I consult in Japanese, English and Chinese (a Chinese-speaking interpreter joins for Chinese). Having travelled to 51 countries and regions, I aim to explain things clearly beyond words."
+      ],
+      "credsTitle": "Credentials",
+      "creds": [
+        "Board Certified Specialist, Japanese Society of Anti-Aging Medicine",
+        "Member, Japan Society of Aesthetic Surgery",
+        "Certified injector, Allergan hyaluronic acid",
+        "Certified occupational physician, Japan Medical Association",
+        "Hiroshima University School of Medicine",
+        "Thomas Jefferson University — Virtual Clinical Clerkship (2022)"
+      ]
+    },
+    "links": {
+      "kicker": "04 / LINKS",
+      "title": "Booking and links",
+      "lead": "Book through the online booking page. English- and Chinese-speaking patients use the same page.",
+      "items": {
+        "booking": {
+          "k": "WEB RESERVATION",
+          "t": "Book online",
+          "s": "Open 24 hours. Opens the reservation page.",
+          "cta": "Book"
+        },
+        "instagram": {
+          "k": "INSTAGRAM",
+          "t": "Instagram",
+          "s": "Practice and daily notes."
+        },
+        "threads": {
+          "k": "THREADS",
+          "t": "Threads",
+          "s": "Things I am thinking about."
+        },
+        "dm": {
+          "k": "DIRECT MESSAGE",
+          "t": "Instagram DM",
+          "s": "Questions and enquiries."
+        },
+        "official": {
+          "k": "OFFICIAL",
+          "t": "Clinic website",
+          "s": "Hours and access."
+        }
+      }
+    },
+    "footer": {
+      "disclaimer": "Self-pay care (not covered by insurance). Results vary between individuals; risks and side effects apply.",
+      "personal": "This is a personal information page by the doctor.",
+      "tax": "All prices include tax.",
+      "rights": "© 2026 Hiroki Yamazaki"
+    },
+    "bar": {
+      "price": "Pricing",
+      "book": "Book online"
+    },
+    "langLabel": "Language"
+  },
+  "zh": {
+    "metaTitle": "山崎裕生 医生｜从地基开始，设计。 — 东京・新宿 美容外科・注射",
+    "metaDesc": "东京新宿的美容外科医生山崎裕生。眼周、轮廓与注射，从面部结构与比例出发进行设计。在线预约、本月案例价与个人简介。",
+    "skip": "跳至正文",
+    "nav": {
+      "price": "价格",
+      "approach": "诊疗思路",
+      "profile": "简介",
+      "links": "链接"
+    },
+    "navLabel": "页面导航",
+    "book": "在线预约",
+    "bookNote": "24小时受理 · 前往预约网站",
+    "hero": {
+      "eyebrow": "REJUVENATION SURGERY & INJECTABLES — TOKYO, SHINJUKU",
+      "title": "从地基开始，<br>设计。",
+      "lead": "眼周、轮廓、注射。在增加之前，先看面部的结构与比例。面诊与咨询由医生本人负责。",
+      "name": "山崎裕生 医生",
+      "nameSub": "Hiroki Yamazaki, MD",
+      "creds": [
+        "日本抗衰老医学会 专科医师",
+        "日本美容外科学会 会员"
+      ],
+      "priceCta": "查看本月价格",
+      "measure": [
+        "上庭",
+        "中庭",
+        "下庭"
+      ],
+      "measureCap": "以上中下三庭的比例，审视整张脸。"
+    },
+    "price": {
+      "kicker": "01 / PRICE",
+      "title": "{{month}} 案例价",
+      "lead": "案例价仅适用于当月指定的手术日。价格由当月活动正本（SSOT）自动生成。",
+      "sourceStamp": "GENERATED FROM SSOT",
+      "generated": "生成",
+      "colTreatment": "项目",
+      "colFull": "全脸案例价",
+      "colPartial": "局部案例价",
+      "colRegular": "通常价格",
+      "datesTitle": "指定日期",
+      "datesSuffix": "（手术日）",
+      "conditionsTitle": "条件",
+      "conditions": [
+        "活动价格不接受指定医生。",
+        "全脸案例价需同意刊登包含整张脸的前后照片（刊登期限：无期限）。",
+        "局部案例价为全脸案例价每个项目加 ¥{{partialAdd}}。",
+        "含诊察费、局部麻醉及笑气麻醉。",
+        "所示价格均为含税价。"
+      ],
+      "note": "本页根据 {{month}} 正本自动生成。最新可预约情况请以预约页面为准。"
+    },
+    "approach": {
+      "kicker": "02 / APPROACH",
+      "title": "先看原因，再定方案。",
+      "lead": "同样是眼下阴影，可能是脂肪、松弛或色素，处理方式各不相同。根据外观判断需要处理的层次。",
+      "items": [
+        {
+          "label": "EYE",
+          "title": "眼周",
+          "body": "下眼睑的脂肪、上睑的厚度、多余的皮肤。通过触诊和不同光线观察，再判断是经结膜、切开还是注射。"
+        },
+        {
+          "label": "CONTOUR",
+          "title": "轮廓",
+          "body": "面颊、下颌、太阳穴。把减、提、加分开考虑，再决定先后顺序。"
+        },
+        {
+          "label": "BASE",
+          "title": "基础",
+          "body": "玻尿酸、肉毒素、肤质改善注射。比起剂量，先确认放置的位置与层次。"
+        }
+      ]
+    },
+    "profile": {
+      "kicker": "03 / PROFILE",
+      "name": "山崎 裕生",
+      "latin": "Hiroki Yamazaki, MD",
+      "pull": "先减，再加。先看地基，再谈提升。",
+      "body": [
+        "毕业于广岛大学医学部。在东京高轮医院学习皮肤科、整形外科与急诊医学，此后在美容医疗领域参与超过 1 万例治疗，擅长眼周与轮廓手术及注射治疗。",
+        "不逐个修补五官，而是从骨骼结构与面部比例这一地基出发，设计整张脸。可使用日语、英语、中文沟通（中文由翻译人员陪同）。曾游历 51 个国家和地区，重视让说明跨越语言、真正被理解。"
+      ],
+      "credsTitle": "资格与经历",
+      "creds": [
+        "日本抗衰老医学会 专科医师",
+        "日本美容外科学会 会员",
+        "艾尔建 玻尿酸注射认证医师",
+        "日本医师会认定 产业医",
+        "广岛大学医学部 毕业",
+        "Thomas Jefferson University — Virtual Clinical Clerkship（2022）"
+      ]
+    },
+    "links": {
+      "kicker": "04 / LINKS",
+      "title": "预约与链接",
+      "lead": "预约请使用在线预约页面。使用英语、中文的患者也使用同一页面。",
+      "items": {
+        "booking": {
+          "k": "WEB RESERVATION",
+          "t": "在线预约",
+          "s": "24小时受理，将跳转至预约页面。",
+          "cta": "立即预约"
+        },
+        "instagram": {
+          "k": "INSTAGRAM",
+          "t": "Instagram",
+          "s": "诊疗与日常分享。"
+        },
+        "threads": {
+          "k": "THREADS",
+          "t": "Threads",
+          "s": "日常思考。"
+        },
+        "dm": {
+          "k": "DIRECT MESSAGE",
+          "t": "Instagram 私信",
+          "s": "疑问与咨询请点这里。"
+        },
+        "official": {
+          "k": "OFFICIAL",
+          "t": "医院官方网站",
+          "s": "诊疗时间与交通。"
+        }
+      }
+    },
+    "footer": {
+      "disclaimer": "自费诊疗（医保外）。效果与恢复过程因人而异，存在风险与副作用。",
+      "personal": "本页为医生个人信息页面。",
+      "tax": "所示价格均含税。",
+      "rights": "© 2026 Hiroki Yamazaki"
+    },
+    "bar": {
+      "price": "价格",
+      "book": "在线预约"
+    },
+    "langLabel": "语言"
+  }
+}

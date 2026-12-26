@@ -1,0 +1,12 @@
+{
+  "name": "profile-site",
+  "private": true,
+  "type": "module",
+  "description": "山崎裕生 個人サイト（Linktree / lit.link 置き換え）。Vaultとは分離。",
+  "scripts": {
+    "prices": "node scripts/build-prices.mjs",
+    "build": "node scripts/build.mjs",
+    "all": "node scripts/build-prices.mjs && node scripts/build.mjs",
+    "serve": "python3 -m http.server 4173 --directory dist"
+  }
+}

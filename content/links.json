@@ -1,0 +1,12 @@
+{
+  "booking": "https://reservation.medical-force.com/c/aaa322634f11433185f913533590cabc?mtm_source=profile&mtm_medium=social&mtm_campaign=web_reserve",
+  "instagram": "https://www.instagram.com/dr.yamazaki/",
+  "threads": "https://www.threads.com/@dr.yamazaki",
+  "dm": "https://ig.me/m/dr.yamazaki",
+  "official": {
+    "enabled": false,
+    "ja": "https://yuzawaclinic.jp/",
+    "en": "https://yuzawaclinic.jp/eng/",
+    "zh": "https://yuzawaclinic.jp/chn/"
+  }
+}
