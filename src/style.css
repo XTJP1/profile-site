@@ -553,7 +553,34 @@ html[lang="en"] .principles h3 { letter-spacing: 0; }
 .rating-num { font-family: var(--latin); font-weight: 600; font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 1; color: var(--teal-deep); }
 .rating-stars { color: var(--teal-dark); letter-spacing: 0.14em; font-size: 0.9rem; }
 .rating-count { font-size: 0.78rem; color: var(--ink-3); }
-.review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(0.8rem, 1.8vw, 1.4rem); }
+.review-featured {
+  background: var(--teal-pale); border: 1px solid var(--teal); border-left: 3px solid var(--teal-dark);
+  border-radius: 2px; padding: clamp(1.2rem, 2.8vw, 2rem) clamp(1.2rem, 2.8vw, 2.2rem);
+  display: grid; gap: 0.65rem; margin-bottom: clamp(0.9rem, 2vw, 1.4rem);
+}
+.review-tag {
+  margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.8rem;
+  font-family: var(--latin); font-size: 0.56rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+.review-tag span { color: var(--teal-deep); font-weight: 600; letter-spacing: 0.18em; }
+.review-quote {
+  margin: 0; font-family: var(--serif); font-weight: 500;
+  font-size: clamp(1.08rem, 1.9vw, 1.42rem); line-height: 1.95; letter-spacing: 0.02em; color: var(--ink);
+  text-wrap: pretty;
+}
+html[lang="en"] .review-quote { letter-spacing: 0; }
+.review-original {
+  margin: 0; padding-top: 0.65rem; border-top: 1px dashed rgba(79, 124, 138, 0.45);
+  font-size: 0.72rem; line-height: 1.9; color: var(--ink-3);
+}
+.review-original span {
+  display: block; font-family: var(--latin); font-size: 0.52rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--teal-dark); margin-bottom: 0.2rem;
+}
+.review-featured .review-stars { font-size: 0.86rem; }
+.review-featured .review-meta { border-top-color: rgba(79, 124, 138, 0.3); }
+.review-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(0.8rem, 1.8vw, 1.4rem); }
 .review-card {
   background: var(--ivory); border: 1px solid var(--line); border-radius: 2px;
   padding: 1.25rem 1.3rem; display: flex; flex-direction: column; gap: 0.65rem;

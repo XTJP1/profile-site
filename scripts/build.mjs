@@ -123,6 +123,16 @@ function renderPage(lang) {
     .join("\n            ");
 
   const rv = c.reviews;
+  const feat = rv.featured;
+  const featuredHtml = feat
+    ? `<article class="review-featured reveal">
+        <p class="review-tag"><span>${esc(rv.featuredLabel)}</span>${esc(feat.tag || "")}</p>
+        <div class="review-stars" aria-hidden="true">★★★★★</div>
+        <blockquote class="review-quote">${esc(feat.text)}</blockquote>
+        ${feat.original ? `<p class="review-original"><span>Original (EN)</span>${esc(feat.original)}</p>` : ""}
+        <div class="review-meta"><span>${esc(feat.name)}</span><span>${esc(feat.date)}</span></div>
+      </article>`
+    : "";
   const reviewCards = rv.items
     .map(
       (r) => `<article class="review-card reveal">
@@ -425,6 +435,7 @@ ${ogImage}
         <span class="rating-stars" aria-hidden="true">★★★★★</span>
         <span class="rating-count">${esc(rv.count)}</span>
       </div>
+      ${featuredHtml}
       <div class="review-grid">
         ${reviewCards}
       </div>

@@ -187,11 +187,6 @@
       "count": "773件の口コミ（2026-12-26 時点）",
       "items": [
         {
-          "name": "こっちゃん",
-          "date": "2週間前",
-          "text": "山崎先生にダブルループの施術をしていただきました。とても自然に仕上がって、周りの友達からも褒められて、とても嬉しいです！スタッフの皆さんも優しくて対応も丁寧で安心できます。院内もキレイで、緊張が和らぐリラックスできる雰囲気でした。ありがとうございました！"
-        },
-        {
           "name": "Yuhuai Tsai",
           "date": "2週間前",
           "text": "山崎先生に二重埋没の施術をしていただきました！カウンセリングは丁寧で、私の希望を親身になって聞いてくださいました。デザインもカウンセリングで相談したとおりに仕上げていただきました！"
@@ -204,7 +199,14 @@
       ],
       "note": "※Googleマップの口コミより。内容は変えていません。",
       "cta": "Googleマップで口コミを見る",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF",
+      "featuredLabel": "ハイライト",
+      "featured": {
+        "name": "こっちゃん",
+        "date": "2週間前",
+        "tag": "Googleマップの口コミより",
+        "text": "山崎先生にダブルループの施術をしていただきました。とても自然に仕上がって、周りの友達からも褒められて、とても嬉しいです！スタッフの皆さんも優しくて対応も丁寧で安心できます。院内もキレイで、緊張が和らぐリラックスできる雰囲気でした。ありがとうございました！"
+      }
     },
     "faq": {
       "kicker": "07 / Q&A",
@@ -451,24 +453,26 @@
       "count": "773 reviews (as of 26 Dec 2026)",
       "items": [
         {
-          "name": "こっちゃん",
-          "date": "2 weeks ago",
-          "text": "[Translated] Dr Yamazaki performed double-loop double eyelid surgery. It looks so natural, and my friends complimented it — I'm really happy. The staff were kind and polite, and the clinic was clean and relaxing. Thank you!"
-        },
-        {
           "name": "Yuhuai Tsai",
           "date": "2 weeks ago",
-          "text": "[Translated] Dr Yamazaki performed my double eyelid surgery. The consultation was thorough and he listened to what I wanted. The result was exactly what we discussed."
+          "text": "[Translated from Japanese] Dr Yamazaki performed my double eyelid surgery. The consultation was thorough and he listened to what I wanted. The result was exactly what we discussed."
         },
         {
           "name": "a b",
           "date": "Edited 5 days ago",
-          "text": "[Translated] Dr Yamazaki removed fat from both upper and lower eyelids. I did not have IV sedation, but the anaesthesia was done carefully and there was almost no pain during surgery. He listened sincerely from the consultation and was easy to talk to and honest — I felt safe having the procedure."
+          "text": "[Translated from Japanese] Dr Yamazaki removed fat from both upper and lower eyelids. I did not have IV sedation, but the anaesthesia was done carefully and there was almost no pain during surgery. He listened sincerely from the consultation and was easy to talk to and honest — I felt safe having the procedure."
         }
       ],
       "note": "From Google Maps reviews. The original wording has not been altered; English text is a translation.",
       "cta": "See reviews on Google Maps",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF",
+      "featuredLabel": "Highlight",
+      "featured": {
+        "name": "Jeanette Kwan",
+        "date": "a week ago",
+        "tag": "Google Maps review · Local Guide",
+        "text": "Beautiful clinic, highly professional staff and huge compliments to Dr Yamazaki. He’s highly professional at his craft and has steady hands making his patients feel completely at ease and at peace. He is proficient in English and Mandarin as well making me feel safe and in great hands. Completely in love with the results and will highly recommend Dr Yamazaki!"
+      }
     },
     "faq": {
       "kicker": "07 / Q&A",
@@ -715,24 +719,27 @@
       "count": "773 条评价（截至 2026-12-26）",
       "items": [
         {
-          "name": "こっちゃん",
-          "date": "2周前",
-          "text": "【翻译】山崎医生为我做了双眼皮（达布尔鲁普）手术。效果非常自然，朋友们也都夸好看，真的很开心！工作人员都很温柔、对应也很细致，让人放心。院内干净整洁，紧张的我也放松了下来。非常感谢！"
-        },
-        {
           "name": "Yuhuai Tsai",
           "date": "2周前",
-          "text": "【翻译】山崎医生为我做了双眼皮埋线手术！咨询很细致，认真听取了我的想法。设计也完全按照咨询时商量的样子做出来了！"
+          "text": "【译自日语】山崎医生为我做了双眼皮埋线手术！咨询很细致，认真听取了我的想法。设计也完全按照咨询时商量的样子做出来了！"
         },
         {
           "name": "a b",
           "date": "最后编辑：5天前",
-          "text": "【翻译】山崎医生为我做了上、下眼睑去脂。虽然没有使用静脉麻醉，但麻醉做得很细致，手术中几乎没有疼痛。从咨询开始就很认真地倾听，人很好沟通，也很诚实，让我能安心接受手术。"
+          "text": "【译自日语】山崎医生为我做了上、下眼睑去脂。虽然没有使用静脉麻醉，但麻醉做得很细致，手术中几乎没有疼痛。从咨询开始就很认真地倾听，人很好沟通，也很诚实，让我能安心接受手术。"
         }
       ],
       "note": "※摘自 Google 地图评价，未改动原文；中文为翻译。",
       "cta": "在 Google 地图查看评价",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=yuzawa+clinic+%E6%96%B0%E5%AE%BF",
+      "featuredLabel": "精选",
+      "featured": {
+        "name": "Jeanette Kwan",
+        "date": "1周前",
+        "tag": "Google 地图评价 · 英文评价的中文翻译",
+        "text": "诊所很漂亮，工作人员非常专业，特别要称赞山崎医生。他技术非常专业，手很稳，让患者感到安心、放松。英语和中文都很流利，让我觉得安全、被照顾得很好。对效果非常满意，强烈推荐山崎医生！",
+        "original": "Beautiful clinic, highly professional staff and huge compliments to Dr Yamazaki. He’s highly professional at his craft and has steady hands making his patients feel completely at ease and at peace. He is proficient in English and Mandarin as well making me feel safe and in great hands. Completely in love with the results and will highly recommend Dr Yamazaki!"
+      }
     },
     "faq": {
       "kicker": "07 / Q&A",
