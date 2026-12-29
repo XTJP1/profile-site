@@ -62,5 +62,5 @@ python3 -m http.server 4173 --directory dist
   - 診療日カレンダー: `src/calendar.json` の月が翌月と違う／翌月シフトCSVが更新済み
   - 基本料金: `src/clinic-prices.json` の取得から30日以上
   - Googleマップ口コミ: 口コミ件数のスナップショット日から30日以上
-- OpenChamberの定期タスク「🌐 個人サイト鮮度チェック」（毎日09:00・Asia/Tokyo）が check で検出時だけセッションを起こす。
+- Apple Reminders（Routine）の「🌐 個人サイトの月次更新（料金・カレンダー・基本料金・口コミ）」が毎月1日09:00に通知。notesに再開用プロンプトを格納（2026-12-29設定）。OpenChamberの毎日チェックは廃止。
 - 手動確認: `node scripts/check-stale.mjs`
