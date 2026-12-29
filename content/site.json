@@ -36,7 +36,7 @@
     "hero": {
       "eyebrow": "美容外科医 ／ 若返り専門医 ／ 東京・新宿 yuzawa clinic",
       "title": "山崎ヒロキ",
-      "lead": "目の下のクマ、まぶたの重さ、輪郭のたるみ、ほうれい線。気になるところを一緒に整理して、必要なことを提案します。",
+      "lead": "クマやたるみ、ほうれい線など、気になっているところを一緒に整理して、必要な治療だけを提案します。",
       "creds": [
         "日本抗加齢医学会 専門医",
         "日本美容外科学会（JSAS）会員"
@@ -67,7 +67,7 @@
     "price": {
       "kicker": "01 / PRICE",
       "title": "{{month}}のモニター",
-      "lead": "モニター価格は、その月の対象日（施術日）だけに適用されます。料金は当月のキャンペーン情報（SSOT）から自動で反映しています。",
+      "lead": "モニター価格は、その月の対象日（施術日）だけに適用されます。料金は当月のキャンペーン情報（SSOT）をもとにしています。",
       "sourceStamp": "SOURCE",
       "generated": "生成",
       "colTreatment": "施術",
@@ -89,7 +89,7 @@
     "surgery": {
       "kicker": "02 / 診療",
       "title": "外科系が得意です。",
-      "lead": "クマ取り、二重、まぶたの脂肪取り、眉下切開、脂肪注入、糸リフト。顔の手術を中心に、ヒアルロン酸やボトックスなどの注入も組み合わせて提案します。",
+      "lead": "クマ取りや二重、まぶたの脂肪取り、眉下切開、脂肪注入、糸リフトなどの顔の手術を中心に、ヒアルロン酸やボトックスも組み合わせて提案しています。",
       "mainLabel": "外科系",
       "main": [
         "クマ取り",
@@ -108,12 +108,12 @@
         {
           "k": "診察",
           "title": "原因を一緒に確認する",
-          "body": "すぐに「これをやりましょう」とは決めません。脂肪か、たるみか、骨格か。解剖の話を交えながら、原因を整理します。"
+          "body": "脂肪なのか、たるみなのか、骨格なのかを、解剖の話も交えながら一緒に確認します。すぐに「これをやりましょう」とは決めません。"
         },
         {
           "k": "担当",
           "title": "医師が最初から最後まで担当する",
-          "body": "カウンセラーは通りません。診察、説明、施術、術後のフォローまで私が担当します。"
+          "body": "カウンセラーを挟まず、診察から説明、施術、術後のフォローまで私が担当します。"
         },
         {
           "k": "方針",
@@ -130,7 +130,7 @@
       "body": [
         "広島大学医学部を卒業後、東京高輪病院で初期研修（皮膚科・形成外科・救急）を修了しました。美容施術を延べ1万件以上担当し、2026年11月から yuzawa clinic 新宿で診療しています。",
         "私自身、二重埋没の施術を受けて、そこから見た目に気を使うようになりました。だから、見た目の悩みを相談する気持ちは、自分の経験として少しわかります。",
-        "休みのたびに海外を旅していて、これまでに55カ国。英語と中国語も少し話します。中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが理解してもらえたか確認して進めます。外国から来た方や、日本に住む外国の方が不安なく診療を受けられるように心がけています。"
+        "休みのたびに海外を旅していて、これまでに55カ国を訪れました。英語と中国語も少し話します。中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが理解してもらえたか確認して進めます。外国から来た方や、日本に住む外国の方が不安なく診療を受けられるように心がけています。"
       ],
       "credsTitle": "資格・経歴",
       "creds": [
@@ -146,7 +146,7 @@
     "clinic": {
       "kicker": "04 / クリニック",
       "title": "yuzawa clinic 新宿",
-      "lead": "新宿駅南口から徒歩4分。診療時間は10:00〜19:00です。",
+      "lead": "新宿駅南口から徒歩4分の場所にあり、診療時間は10:00〜19:00です。",
       "addressLabel": "所在地",
       "address": "東京都新宿区新宿4-4-1 第1スカイビル2階",
       "accessLabel": "アクセス",
@@ -287,8 +287,8 @@
     },
     "travel": {
       "kicker": "旅と人柄",
-      "title": "旅と、人柄。",
-      "lead": "異文化に触れるのが楽しくて、学生の頃から貧乏旅行を続けています。今も安宿に泊まって、休みがあれば海外へ。建築や食文化に触れるのが好きです。",
+      "title": "休みの日は、海外に出かけています。",
+      "lead": "異文化に触れるのが楽しくて、学生の頃からバックパッカーとして貧乏旅行を続けています。今も安宿に泊まって、休みがあれば海外に出かけています。建築や食文化に触れるのも好きです。",
       "mapAria": "訪問した55カ国を塗った世界地図",
       "mapUnit": "カ国",
       "mapTotal": "/ 195",
@@ -347,19 +347,19 @@
       "qa": [
         {
           "q": "休みの日は？",
-          "a": "海外へ。学生の頃から安宿に泊まるバックパッカーを続けています。建築と食文化を見るのが好きです。"
+          "a": "海外に出かけています。学生の頃からバックパッカーとして安宿に泊まりながら旅をしていて、建築や食文化を見るのが好きです。"
         },
         {
           "q": "好きな国は？",
-          "a": "インド。これまで5回行きました。"
+          "a": "インドです。日本との文化の差が大きくて、その違いに刺激を受けます。現地で騙されるような経験をしたこともありますが、それも含めて経験になり、人生の視野が広がったと感じています。"
         },
         {
           "q": "好きな飲み物は？",
-          "a": "コーヒー。家ではV60 Switchで、豆を挽いて1日1杯いれています。"
+          "a": "コーヒーです。家ではV60 Switchで豆を挽いて、1日1杯いれています。"
         },
         {
-          "q": "好きな映画は？",
-          "a": "『パラサイト』や『マッドマックス：フュリオサ』。起承転結がはっきりした作品が好きです。"
+          "q": "映画は？",
+          "a": "家のプロジェクターで映画を見るのが好きです。"
         },
         {
           "q": "読書は？",
@@ -390,7 +390,7 @@
     "hero": {
       "eyebrow": "Aesthetic Surgeon / Rejuvenation Specialist / yuzawa clinic, Shinjuku, Tokyo",
       "title": "Hiroki Yamazaki, MD",
-      "lead": "Under-eye bags, heavy eyelids, a tired jawline, nasolabial folds. We look at what bothers you together, and I suggest only what is needed.",
+      "lead": "Whether it is under-eye bags, heavy eyelids, a tired jawline or nasolabial folds, we look at what bothers you together and I suggest only the treatment you need.",
       "creds": [
         "Board-Certified Specialist, Japan Society of Anti-Aging Medicine",
         "Member, Japan Society of Aesthetic Surgery"
@@ -421,7 +421,7 @@
     "price": {
       "kicker": "01 / PRICE",
       "title": "{{month}} monitor prices",
-      "lead": "Monitor prices apply only on the eligible treatment dates of the month. Prices are generated automatically from the campaign source of record (SSOT).",
+      "lead": "Monitor prices apply only on the eligible treatment dates of the month. Prices are based on the campaign source of record (SSOT).",
       "sourceStamp": "SOURCE",
       "generated": "Generated",
       "colTreatment": "Treatment",
@@ -443,7 +443,7 @@
     "surgery": {
       "kicker": "02 / TREATMENTS",
       "title": "Facial surgery is my focus.",
-      "lead": "Under-eye bag removal, double eyelid surgery, eyelid fat removal, brow lift, fat grafting and thread lift. Alongside facial surgery, I also combine injectables such as hyaluronic acid and botulinum.",
+      "lead": "I mainly perform facial surgery such as under-eye bag removal, double eyelid surgery, eyelid fat removal, brow lift, fat grafting and thread lift, and I also combine injectables such as hyaluronic acid and botulinum.",
       "mainLabel": "Surgery",
       "main": [
         "Under-eye bags",
@@ -462,12 +462,12 @@
         {
           "k": "Examination",
           "title": "We check the cause together",
-          "body": "I don't jump straight to \"let's do this\". Is it fat, laxity or bone structure? We go through the anatomy and sort out what is causing it."
+          "body": "We check together whether the cause is fat, laxity or bone structure, talking through the anatomy as we go. I do not jump straight to \"let's do this\"."
         },
         {
           "k": "Doctor-led",
           "title": "The doctor stays with you from start to finish",
-          "body": "No counsellor in between. I handle the examination, the explanation, the procedure and the follow-up myself."
+          "body": "With no counsellor in between, I handle everything from the examination and explanation to the procedure and follow-up myself."
         },
         {
           "k": "No pressure",
@@ -484,7 +484,7 @@
       "body": [
         "After graduating from Hiroshima University School of Medicine, I completed my initial clinical training at Tokyo Kohnan Hospital (dermatology, plastic surgery and emergency medicine). I have performed over 10,000 aesthetic procedures in total and have been practising at yuzawa clinic Shinjuku since November 2026.",
         "I had double eyelid surgery myself, and that is what got me paying attention to how I look. So I think I understand a little about how it feels to bring a worry about your appearance to a doctor.",
-        "I travel abroad whenever I have time off — 55 countries so far. I speak some English and Chinese; for Chinese, I also use translation apps and AI tools and check that what I mean has come across before we go on. I try to make sure visitors from abroad and non-Japanese residents feel comfortable and well informed at the clinic."
+        "I travel abroad whenever I have time off and have visited 55 countries so far. I speak some English and Chinese; for Chinese, I also use translation apps and AI tools and check that what I mean has come across before we go on. I try to make sure visitors from abroad and non-Japanese residents feel comfortable and well informed at the clinic."
       ],
       "credsTitle": "Credentials",
       "creds": [
@@ -500,7 +500,7 @@
     "clinic": {
       "kicker": "04 / CLINIC",
       "title": "yuzawa clinic Shinjuku",
-      "lead": "A four-minute walk from Shinjuku Station South Exit. Open 10:00–19:00.",
+      "lead": "The clinic is a four-minute walk from Shinjuku Station South Exit and is open 10:00–19:00.",
       "addressLabel": "Address",
       "address": "2F Daiichi Sky Building, 4-4-1 Shinjuku, Shinjuku-ku, Tokyo",
       "accessLabel": "Access",
@@ -641,8 +641,8 @@
     },
     "travel": {
       "kicker": "OFF THE CLOCK",
-      "title": "Travel, and the person behind the white coat.",
-      "lead": "I love experiencing other cultures, and I've been travelling on a shoestring since my student days. I still stay in cheap hostels and head abroad whenever I have time off. I'm into architecture and food culture.",
+      "title": "I spend my days off abroad.",
+      "lead": "I love experiencing other cultures. I have been a backpacker on a shoestring since my student days. I still stay in cheap hostels and go abroad whenever I have time off, and I enjoy architecture and food culture.",
       "mapAria": "World map with 55 visited countries highlighted",
       "mapUnit": "countries",
       "mapTotal": "/ 195",
@@ -701,23 +701,23 @@
       "qa": [
         {
           "q": "Days off?",
-          "a": "Abroad. I have been staying in cheap hostels and backpacking since my student days. I like looking at architecture and food culture."
+          "a": "I go abroad. I have been backpacking and staying in cheap hostels since my student days, and I like looking at architecture and food culture."
         },
         {
           "q": "Favourite country?",
-          "a": "India. I have been five times."
+          "a": "India. The cultural gap with Japan is huge, and that difference stimulates me. I have been cheated there before, but even that became an experience, and I feel it has broadened my view of life."
         },
         {
           "q": "Favourite drink?",
           "a": "Coffee. At home I grind the beans and make one cup a day with a V60 Switch."
         },
         {
-          "q": "Favourite films?",
-          "a": "Parasite, Mad Max: Fury Road — stories with a clear beginning, middle and end."
+          "q": "Films?",
+          "a": "I like watching films on my projector at home."
         },
         {
           "q": "Reading?",
-          "a": "Novels, psychology, business books. My Kindle has piled up over 300 books."
+          "a": "I read novels and business books. My Kindle has piled up over 300 books."
         },
         {
           "q": "Exercise?",
@@ -744,7 +744,7 @@
     "hero": {
       "eyebrow": "美容外科医生 ／ 抗衰老专科 ／ 东京・新宿 yuzawa clinic",
       "title": "山崎ヒロキ",
-      "lead": "眼袋、眼皮厚重、轮廓松弛、法令纹。把您在意的地方一起梳理清楚，只提出真正需要的方案。",
+      "lead": "无论是眼袋、眼皮松弛还是法令纹，我们会一起梳理您在意的地方，只提出真正需要的治疗。",
       "creds": [
         "日本抗衰老医学会 专科医师",
         "日本美容外科学会（JSAS）会员"
@@ -775,7 +775,7 @@
     "price": {
       "kicker": "01 / PRICE",
       "title": "{{month}} 案例价",
-      "lead": "案例价仅适用于当月指定的手术日。价格由当月活动正本（SSOT）自动生成。",
+      "lead": "案例价仅适用于当月指定的手术日。价格以当月活动正本（SSOT）为依据。",
       "sourceStamp": "SOURCE",
       "generated": "生成",
       "colTreatment": "项目",
@@ -797,7 +797,7 @@
     "surgery": {
       "kicker": "02 / 诊疗",
       "title": "擅长面部外科手术。",
-      "lead": "去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕。以面部手术为主，也可结合玻尿酸、肉毒素等注射治疗。",
+      "lead": "以去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕等面部手术为主，也会结合玻尿酸、肉毒素等注射治疗提出方案。",
       "mainLabel": "面部外科",
       "main": [
         "去眼袋",
@@ -816,12 +816,12 @@
         {
           "k": "诊察",
           "title": "一起确认原因",
-          "body": "不会马上决定「就做这个」。是脂肪、松弛还是骨骼？一边讲解解剖结构，一边把原因梳理清楚。"
+          "body": "是脂肪、松弛还是骨骼的原因，我们会一边讲解解剖结构一边一起确认，不会马上决定「就做这个」。"
         },
         {
           "k": "负责",
           "title": "医生全程亲自负责",
-          "body": "不经过咨询师。诊察、说明、治疗、术后随访都由我本人负责。"
+          "body": "不经过咨询师，从诊察、说明到治疗和术后随访都由我本人负责。"
         },
         {
           "k": "方针",
@@ -854,7 +854,7 @@
     "clinic": {
       "kicker": "04 / 诊所",
       "title": "yuzawa clinic 新宿",
-      "lead": "距离新宿站南口步行4分钟。诊疗时间 10:00〜19:00。",
+      "lead": "诊所距离新宿站南口步行4分钟，诊疗时间为10:00〜19:00。",
       "addressLabel": "地址",
       "address": "东京都新宿区新宿4-4-1 第1天空大厦（第1スカイビル）2楼",
       "accessLabel": "交通",
@@ -996,8 +996,8 @@
     },
     "travel": {
       "kicker": "旅与日常",
-      "title": "旅，与人。",
-      "lead": "喜欢接触不同的文化，从学生时代开始一直在穷游、做背包客。现在也住廉价旅馆，一有休假就出国。喜欢看建筑，也喜欢体验饮食文化。",
+      "title": "休息日，我常常出国旅行。",
+      "lead": "喜欢接触不同的文化，从学生时代起就背着包穷游。现在也住廉价旅馆，一有休假就出国，也喜欢看建筑、体验饮食文化。",
       "mapAria": "标注了55个到访国家的世界地图",
       "mapUnit": "个国家",
       "mapTotal": "/ 195",
@@ -1056,19 +1056,19 @@
       "qa": [
         {
           "q": "休息日做什么？",
-          "a": "出国。从学生时代开始住廉价旅馆当背包客。喜欢看建筑和饮食文化。"
+          "a": "出国旅行。从学生时代起就背着包住廉价旅馆旅行，喜欢看建筑和饮食文化。"
         },
         {
           "q": "喜欢的国家？",
-          "a": "印度。去过5次。"
+          "a": "印度。和日本的文化差异很大，这种差异让我觉得很受刺激。在那里也遇到过被骗之类的事，但这些也成了经历，让我觉得人生的视野变宽了。"
         },
         {
           "q": "喜欢的饮品？",
           "a": "咖啡。在家用 V60 Switch 磨豆，每天一杯。"
         },
         {
-          "q": "喜欢的电影？",
-          "a": "《寄生虫》《疯狂的麦克斯：狂暴之路》这类起承转合清楚的作品。"
+          "q": "电影？",
+          "a": "喜欢在家用投影仪看电影。"
         },
         {
           "q": "阅读？",
