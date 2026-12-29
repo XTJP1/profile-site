@@ -550,7 +550,7 @@ ${ogImage}
 
 <dialog class="lightbox" id="lightbox">
   <button class="lightbox-close" type="button" aria-label="${esc(tr.lightboxClose)}">×</button>
-  <img src="" alt="">
+  <img alt="">
   <p class="lightbox-cap"></p>
 </dialog>
 
