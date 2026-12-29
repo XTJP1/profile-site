@@ -109,6 +109,26 @@ function renderPage(lang) {
   const bio = c.profile.body.map((x) => `<p class="bio">${esc(x)}</p>`).join("\n        ");
   const creds = c.profile.creds.map((x) => `<li>${esc(x)}</li>`).join("\n            ");
 
+  const tr = c.travel;
+  const PHOTO_DIMS = {
+    "travel-tashkent.webp": [1050, 1400], "travel-samarkand.webp": [1400, 1050],
+    "travel-bukhara.webp": [1050, 1400], "travel-khiva.webp": [1050, 1400],
+    "travel-ashgabat.webp": [1400, 1050], "travel-xinjiang.webp": [1050, 1400],
+  };
+  const travelCities = tr.chinaCities.map((x) => `<li>${esc(x)}</li>`).join("");
+  const travelPhotos = tr.photos
+    .map((ph) => {
+      const [w, h] = PHOTO_DIMS[ph.file] || [1400, 1050];
+      return `<figure>
+            <a class="photo-link" href="${prefix}assets/${ph.file}" data-caption="${esc(ph.caption)}"><img src="${prefix}assets/${ph.file}" width="${w}" height="${h}" alt="${esc(ph.caption)}" loading="lazy"></a>
+            <figcaption>${esc(ph.caption)}</figcaption>
+          </figure>`;
+    })
+    .join("\n          ");
+  const personaQa = tr.qa
+    .map((x) => `<div class="persona"><h3>${esc(x.q)}</h3><p>${esc(x.a)}</p></div>`)
+    .join("\n          ");
+
   const cl = c.clinic;
   const calMeta = c.calendar;
   const weekdayHeads = calMeta.weekdays
@@ -356,6 +376,46 @@ ${ogImage}
     </div>
   </section>
 
+  <section class="section travel" id="travel">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">${esc(tr.kicker)}</p>
+          <h2 class="sec-title">${esc(tr.title)}</h2>
+        </div>
+        <p class="sec-lead">${esc(tr.lead)}</p>
+      </div>
+      <div class="travel-grid">
+        <figure class="map-card reveal">
+          <div class="map-head"><b>${esc(tr.mapCount)}</b><span>${esc(tr.mapUnit)}</span><span class="map-total">${esc(tr.mapTotal)}</span></div>
+          <iframe class="map-frame" src="${prefix}map/?lang=${lang}" title="${esc(tr.mapAria)}" loading="lazy"></iframe>
+          <figcaption>${esc(tr.mapCaption)}</figcaption>
+        </figure>
+        <div class="travel-side reveal">
+          <p class="travel-label">${esc(tr.chinaLabel)}</p>
+          <ul class="city-list">${travelCities}</ul>
+        </div>
+      </div>
+      <div class="photo-block reveal">
+        <div class="photo-head">
+          <p class="photo-label">${esc(tr.photoLabel)}</p>
+          <p class="photo-note">${esc(tr.photoNote)}</p>
+        </div>
+        <div class="photo-strip">
+          ${travelPhotos}
+        </div>
+      </div>
+      <div class="persona-block reveal">
+        <div class="photo-head">
+          <p class="photo-label">${esc(tr.qaLabel)}</p>
+        </div>
+        <div class="persona-grid">
+          ${personaQa}
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="access">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -488,6 +548,12 @@ ${ogImage}
   </div>
 </footer>
 
+<dialog class="lightbox" id="lightbox">
+  <button class="lightbox-close" type="button" aria-label="${esc(tr.lightboxClose)}">×</button>
+  <img src="" alt="">
+  <p class="lightbox-cap"></p>
+</dialog>
+
 <div class="mobile-bar" aria-label="${esc(c.navLabel)}">
   <a class="mb-price" href="#price">${esc(c.bar.price)}</a>
   <a class="mb-book" href="${esc(links.booking)}" ${ext}>${esc(c.bar.book)} <span aria-hidden="true">↗</span></a>
@@ -506,6 +572,23 @@ ${ogImage}
     });
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
   items.forEach(function (el) { io.observe(el); });
+
+  var lb = document.getElementById("lightbox");
+  if (lb && lb.showModal) {
+    var lbImg = lb.querySelector("img");
+    var lbCap = lb.querySelector(".lightbox-cap");
+    document.querySelectorAll(".photo-link").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        lbImg.src = a.getAttribute("href");
+        lbImg.alt = a.getAttribute("data-caption") || "";
+        lbCap.textContent = a.getAttribute("data-caption") || "";
+        lb.showModal();
+      });
+    });
+    lb.querySelector(".lightbox-close").addEventListener("click", function () { lb.close(); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) lb.close(); });
+  }
 })();
 </script>
 </body>
@@ -523,6 +606,8 @@ for (const lang of LANGS) {
 fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(ROOT, "dist/style.css"));
 fs.copyFileSync(path.join(ROOT, "src/prices.json"), path.join(ROOT, "dist/prices.json"));
 fs.copyFileSync(path.join(ROOT, "src/calendar.json"), path.join(ROOT, "dist/calendar.json"));
+fs.mkdirSync(path.join(ROOT, "dist/map"), { recursive: true });
+fs.copyFileSync(path.join(ROOT, "src/travel-map.html"), path.join(ROOT, "dist/map/index.html"));
 fs.mkdirSync(path.join(ROOT, "dist/assets"), { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, "assets"))) {
   fs.copyFileSync(path.join(ROOT, "assets", f), path.join(ROOT, "dist/assets", f));

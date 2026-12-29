@@ -284,6 +284,94 @@
     "bar": {
       "price": "料金",
       "book": "Web予約"
+    },
+    "travel": {
+      "kicker": "旅と人柄",
+      "title": "旅と、人柄。",
+      "lead": "異文化に触れるのが楽しくて、学生の頃から貧乏旅行を続けています。今も安宿に泊まって、休みがあれば海外へ。建築や食文化に触れるのが好きです。",
+      "mapAria": "訪問した55カ国を塗った世界地図",
+      "mapUnit": "カ国",
+      "mapTotal": "/ 195",
+      "mapCaption": "塗ってある国が、これまでに行った国です。",
+      "chinaLabel": "中国で行った街",
+      "chinaCities": [
+        "北京",
+        "上海",
+        "昆明",
+        "麗江",
+        "厦門",
+        "重慶",
+        "成都",
+        "広州",
+        "深圳",
+        "青島",
+        "九寨溝",
+        "泉州",
+        "武夷山",
+        "福州",
+        "カシュガル",
+        "トルファン",
+        "ウルムチ",
+        "伊寧",
+        "タシュクルガン"
+      ],
+      "photoLabel": "旅先の写真",
+      "photoNote": "※ 本人撮影。場所だけ書いています。",
+      "photos": [
+        {
+          "file": "travel-tashkent.webp",
+          "caption": "ウズベキスタン・タシケント"
+        },
+        {
+          "file": "travel-samarkand.webp",
+          "caption": "ウズベキスタン・サマルカンド"
+        },
+        {
+          "file": "travel-bukhara.webp",
+          "caption": "ウズベキスタン・ブハラ"
+        },
+        {
+          "file": "travel-khiva.webp",
+          "caption": "ウズベキスタン・ヒヴァ"
+        },
+        {
+          "file": "travel-ashgabat.webp",
+          "caption": "トルクメニスタン・アシガバート"
+        },
+        {
+          "file": "travel-xinjiang.webp",
+          "caption": "中国・新疆"
+        }
+      ],
+      "qaLabel": "人柄Q&A",
+      "qa": [
+        {
+          "q": "休みの日は？",
+          "a": "海外へ。学生の頃から安宿に泊まるバックパッカーを続けています。建築と食文化を見るのが好きです。"
+        },
+        {
+          "q": "好きな国は？",
+          "a": "インド。これまで5回行きました。"
+        },
+        {
+          "q": "好きな飲み物は？",
+          "a": "コーヒー。家ではV60 Switchで、豆を挽いて1日1杯いれています。"
+        },
+        {
+          "q": "好きな映画は？",
+          "a": "『パラサイト』や『マッドマックス：フュリオサ』。起承転結がはっきりした作品が好きです。"
+        },
+        {
+          "q": "読書は？",
+          "a": "小説もビジネス書も読みます。Kindleには300冊以上たまっています。"
+        },
+        {
+          "q": "運動は？",
+          "a": "自宅で腕立てとアブローラーをやっています。"
+        }
+      ],
+      "lightboxClose": "閉じる",
+      "mapCount": "55"
     }
   },
   "en": {
@@ -550,6 +638,94 @@
     "bar": {
       "price": "Prices",
       "book": "Book online"
+    },
+    "travel": {
+      "kicker": "OFF THE CLOCK",
+      "title": "Travel, and the person behind the white coat.",
+      "lead": "I love experiencing other cultures, and I've been travelling on a shoestring since my student days. I still stay in cheap hostels and head abroad whenever I have time off. I'm into architecture and food culture.",
+      "mapAria": "World map with 55 visited countries highlighted",
+      "mapUnit": "countries",
+      "mapTotal": "/ 195",
+      "mapCaption": "Shaded countries are places I have been to.",
+      "chinaLabel": "Cities I have visited in China",
+      "chinaCities": [
+        "Beijing",
+        "Shanghai",
+        "Kunming",
+        "Lijiang",
+        "Xiamen",
+        "Chongqing",
+        "Chengdu",
+        "Guangzhou",
+        "Shenzhen",
+        "Qingdao",
+        "Jiuzhaigou",
+        "Quanzhou",
+        "Wuyishan",
+        "Fuzhou",
+        "Kashgar",
+        "Turpan",
+        "Urumqi",
+        "Yining",
+        "Tashkurgan"
+      ],
+      "photoLabel": "Photos from the road",
+      "photoNote": "Photos taken by me. Place names only.",
+      "photos": [
+        {
+          "file": "travel-tashkent.webp",
+          "caption": "Tashkent, Uzbekistan"
+        },
+        {
+          "file": "travel-samarkand.webp",
+          "caption": "Samarkand, Uzbekistan"
+        },
+        {
+          "file": "travel-bukhara.webp",
+          "caption": "Bukhara, Uzbekistan"
+        },
+        {
+          "file": "travel-khiva.webp",
+          "caption": "Khiva, Uzbekistan"
+        },
+        {
+          "file": "travel-ashgabat.webp",
+          "caption": "Ashgabat, Turkmenistan"
+        },
+        {
+          "file": "travel-xinjiang.webp",
+          "caption": "Xinjiang, China"
+        }
+      ],
+      "qaLabel": "Off-duty Q&A",
+      "qa": [
+        {
+          "q": "Days off?",
+          "a": "Abroad. I have been staying in cheap hostels and backpacking since my student days. I like looking at architecture and food culture."
+        },
+        {
+          "q": "Favourite country?",
+          "a": "India. I have been five times."
+        },
+        {
+          "q": "Favourite drink?",
+          "a": "Coffee. At home I grind the beans and make one cup a day with a V60 Switch."
+        },
+        {
+          "q": "Favourite films?",
+          "a": "Parasite, Mad Max: Fury Road — stories with a clear beginning, middle and end."
+        },
+        {
+          "q": "Reading?",
+          "a": "Novels, psychology, business books. My Kindle has piled up over 300 books."
+        },
+        {
+          "q": "Exercise?",
+          "a": "Push-ups and an ab roller at home."
+        }
+      ],
+      "lightboxClose": "Close",
+      "mapCount": "55"
     }
   },
   "zh": {
@@ -817,6 +993,94 @@
     "bar": {
       "price": "价格",
       "book": "在线预约"
+    },
+    "travel": {
+      "kicker": "旅与日常",
+      "title": "旅，与人。",
+      "lead": "喜欢接触不同的文化，从学生时代开始一直在穷游、做背包客。现在也住廉价旅馆，一有休假就出国。喜欢看建筑，也喜欢体验饮食文化。",
+      "mapAria": "标注了55个到访国家的世界地图",
+      "mapUnit": "个国家",
+      "mapTotal": "/ 195",
+      "mapCaption": "涂色的国家是去过的地方。",
+      "chinaLabel": "去过的中国城市",
+      "chinaCities": [
+        "北京",
+        "上海",
+        "昆明",
+        "丽江",
+        "厦门",
+        "重庆",
+        "成都",
+        "广州",
+        "深圳",
+        "青岛",
+        "九寨沟",
+        "泉州",
+        "武夷山",
+        "福州",
+        "喀什",
+        "吐鲁番",
+        "乌鲁木齐",
+        "伊宁",
+        "塔什库尔干"
+      ],
+      "photoLabel": "旅途照片",
+      "photoNote": "※ 本人拍摄。只标注地点。",
+      "photos": [
+        {
+          "file": "travel-tashkent.webp",
+          "caption": "乌兹别克斯坦・塔什干"
+        },
+        {
+          "file": "travel-samarkand.webp",
+          "caption": "乌兹别克斯坦・撒马尔罕"
+        },
+        {
+          "file": "travel-bukhara.webp",
+          "caption": "乌兹别克斯坦・布哈拉"
+        },
+        {
+          "file": "travel-khiva.webp",
+          "caption": "乌兹别克斯坦・希瓦"
+        },
+        {
+          "file": "travel-ashgabat.webp",
+          "caption": "土库曼斯坦・阿什哈巴德"
+        },
+        {
+          "file": "travel-xinjiang.webp",
+          "caption": "中国・新疆"
+        }
+      ],
+      "qaLabel": "人性格 Q&A",
+      "qa": [
+        {
+          "q": "休息日做什么？",
+          "a": "出国。从学生时代开始住廉价旅馆当背包客。喜欢看建筑和饮食文化。"
+        },
+        {
+          "q": "喜欢的国家？",
+          "a": "印度。去过5次。"
+        },
+        {
+          "q": "喜欢的饮品？",
+          "a": "咖啡。在家用 V60 Switch 磨豆，每天一杯。"
+        },
+        {
+          "q": "喜欢的电影？",
+          "a": "《寄生虫》《疯狂的麦克斯：狂暴之路》这类起承转合清楚的作品。"
+        },
+        {
+          "q": "阅读？",
+          "a": "小说、心理学、商业书都看。Kindle 里有300多本。"
+        },
+        {
+          "q": "运动？",
+          "a": "在家做俯卧撑和健腹轮。"
+        }
+      ],
+      "lightboxClose": "关闭",
+      "mapCount": "55"
     }
   }
 }

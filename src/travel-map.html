@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  html, body, #map { height: 100%; margin: 0; background: #FAF9F6; }
+  #map { font-family: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif; }
+  .leaflet-container { background: #FAF9F6; }
+  .leaflet-control-attribution { font-size: 9px; background: rgba(250, 249, 246, 0.82) !important; }
+  .leaflet-tooltip { font-size: 12px; border: 1px solid #4F7C8A; color: #16181A; background: #FCFBF8; box-shadow: none; border-radius: 2px; padding: 4px 8px; }
+  .leaflet-tooltip-left:before { border-left-color: #4F7C8A; }
+  .leaflet-tooltip-right:before { border-right-color: #4F7C8A; }
+  .leaflet-bar a { color: #16181A; }
+</style>
+</head>
+<body>
+<div id="map" role="img" aria-label="World map of visited countries"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  var VISITED = ["TH","VN","MY","ID","PH","KH","LA","MM","SG","CN","TW","HK","MO","KR","JP","MN","ES","CZ","AT","HU","GR","UA","PL","RO","BG","GE","MD","MK","CY","SK","TR","EG","MA","IR","AE","IL","QA","BR","PE","BO","CL","CO","AR","PY","MX","PA","US","IN","BD","LK","KZ","UZ","KG","TJ","TM"];
+  var lang = new URLSearchParams(location.search).get("lang") || "ja";
+  var map = L.map("map", { center: [26, 20], zoom: 2, minZoom: 1, maxZoom: 7, scrollWheelZoom: false, worldCopyJump: true });
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ", maxZoom: 16
+  }).addTo(map);
+  function isVisited(p) { return [p.ISO_A2_EH, p.ISO_A2].some(function (c) { return c && VISITED.indexOf(c) >= 0; }); }
+  function label(p) {
+    if (lang === "en") return p.NAME_EN || p.NAME;
+    if (lang === "zh") return p.NAME_ZH || p.NAME;
+    return p.NAME_JA || p.NAME;
+  }
+  fetch("../assets/world-110m.geojson").then(function (r) { return r.json(); }).then(function (data) {
+    L.geoJSON(data, {
+      style: function (f) {
+        var v = isVisited(f.properties);
+        return { fillColor: v ? "#7FA9B7" : "#DEDCD4", fillOpacity: v ? 0.92 : 0.45, color: "#FAF9F6", weight: 0.6 };
+      },
+      onEachFeature: function (f, layer) {
+        layer.bindTooltip(label(f.properties), { sticky: true });
+        layer.on("mouseover", function () { layer.setStyle({ weight: 1.4, color: "#355662" }); });
+        layer.on("mouseout", function () { layer.setStyle({ weight: 0.6, color: "#FAF9F6" }); });
+      }
+    }).addTo(map);
+    if (window.innerWidth < 600) { map.setView([24, 20], 1); }
+  }).catch(function (e) { console.error(e); });
+})();
+</script>
+</body>
+</html>
