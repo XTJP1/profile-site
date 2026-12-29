@@ -41,7 +41,7 @@
         "日本抗加齢医学会 専門医",
         "日本美容外科学会（JSAS）会員"
       ],
-      "priceCta": "今月の料金を見る",
+      "priceCta": "キャンペーン中の料金を見る",
       "badgeNum": "10,000",
       "badgeUnit": "件以上",
       "badgeLabel": "美容施術 累計（延べ）",
@@ -66,8 +66,8 @@
     ],
     "price": {
       "kicker": "01 / PRICE",
-      "title": "{{month}}のモニター",
-      "lead": "モニター価格は、その月の対象日（施術日）だけに適用されます。料金は当月のキャンペーン情報（SSOT）をもとにしています。",
+      "title": "キャンペーン中の料金",
+      "lead": "{{month}}のキャンペーン価格は、対象日（施術日）だけに適用されます。料金は当月のキャンペーン情報（SSOT）をもとにしています。",
       "sourceStamp": "SOURCE",
       "generated": "生成",
       "colTreatment": "施術",
@@ -87,7 +87,7 @@
       "note": "表示は{{month}}の正本に基づいています。受付状況は予約ページでご確認ください。"
     },
     "surgery": {
-      "kicker": "02 / 診療",
+      "kicker": "03 / 診療",
       "title": "外科系が得意です。",
       "lead": "クマ取りや二重、まぶたの脂肪取り、眉下切開、脂肪注入、糸リフトなどの顔の手術を中心に、ヒアルロン酸やボトックスも組み合わせて提案しています。",
       "mainLabel": "外科系",
@@ -123,7 +123,7 @@
       ]
     },
     "profile": {
-      "kicker": "03 / プロフィール",
+      "kicker": "04 / プロフィール",
       "name": "山崎 ヒロキ",
       "romaji": "Hiroki Yamazaki, MD",
       "photoAlt": "山崎ヒロキの宣材写真（立ち姿）",
@@ -144,7 +144,7 @@
       ]
     },
     "clinic": {
-      "kicker": "04 / クリニック",
+      "kicker": "05 / クリニック",
       "title": "yuzawa clinic 新宿",
       "lead": "新宿駅南口から徒歩4分の場所にあり、診療時間は10:00〜19:00です。",
       "addressLabel": "所在地",
@@ -162,7 +162,7 @@
       "photoAltSpace": "yuzawa clinic 新宿のラウンジ"
     },
     "calendar": {
-      "kicker": "05 / 診療日",
+      "kicker": "06 / 診療日",
       "title": "{{month}}の診療日",
       "work": "出勤日",
       "off": "休み",
@@ -180,7 +180,7 @@
       ]
     },
     "reviews": {
-      "kicker": "06 / 口コミ",
+      "kicker": "07 / 口コミ",
       "title": "Googleマップの口コミ",
       "lead": "Googleマップに投稿された口コミの一部です。",
       "rating": "4.6",
@@ -209,7 +209,7 @@
       }
     },
     "faq": {
-      "kicker": "07 / Q&A",
+      "kicker": "08 / Q&A",
       "title": "よくある質問",
       "items": [
         {
@@ -243,7 +243,7 @@
       ]
     },
     "links": {
-      "kicker": "08 / LINKS",
+      "kicker": "09 / LINKS",
       "title": "予約とリンク",
       "lead": "ご予約はWeb予約ページから、24時間受け付けています。",
       "items": {
@@ -376,6 +376,15 @@
       ],
       "lightboxClose": "閉じる",
       "mapCount": "55"
+    },
+    "clinicPrices": {
+      "kicker": "02 / 料金表",
+      "title": "基本料金",
+      "lead": "湯澤クリニックの公式サイトに掲載されている料金を、カテゴリごとに分けて表示しています。",
+      "sourceNote": "※ yuzawa clinic 公式サイトの料金ページ（{{date}} 取得）をもとにしています。最新の料金や条件は公式サイトでご確認ください。",
+      "officialLabel": "公式の料金ページを見る",
+      "link": "https://yuzawaclinic.jp/menu_list/",
+      "itemUnit": "項目"
     }
   },
   "en": {
@@ -399,7 +408,7 @@
         "Board-Certified Specialist, Japan Society of Anti-Aging Medicine",
         "Member, Japan Society of Aesthetic Surgery"
       ],
-      "priceCta": "See this month's prices",
+      "priceCta": "See current campaign prices",
       "badgeNum": "10,000",
       "badgeUnit": "+",
       "badgeLabel": "Aesthetic procedures (cumulative)",
@@ -424,8 +433,8 @@
     ],
     "price": {
       "kicker": "01 / PRICE",
-      "title": "{{month}} monitor prices",
-      "lead": "Monitor prices apply only on the eligible treatment dates of the month. Prices are based on the campaign source of record (SSOT).",
+      "title": "Campaign prices",
+      "lead": "{{month}} campaign prices apply only on the eligible treatment dates. Prices are based on the campaign source of record (SSOT).",
       "sourceStamp": "SOURCE",
       "generated": "Generated",
       "colTreatment": "Treatment",
@@ -445,7 +454,7 @@
       "note": "Generated from the {{month}} source of record. Check the booking page for current availability."
     },
     "surgery": {
-      "kicker": "02 / TREATMENTS",
+      "kicker": "03 / TREATMENTS",
       "title": "Facial surgery is my focus.",
       "lead": "I mainly perform facial surgery such as under-eye bag removal, double eyelid surgery, eyelid fat removal, brow lift, fat grafting and thread lift, and I also combine injectables such as hyaluronic acid and botulinum.",
       "mainLabel": "Surgery",
@@ -481,7 +490,7 @@
       ]
     },
     "profile": {
-      "kicker": "03 / PROFILE",
+      "kicker": "04 / PROFILE",
       "name": "Hiroki Yamazaki, MD",
       "romaji": "山崎 ヒロキ",
       "photoAlt": "Standing portrait of Hiroki Yamazaki, MD",
@@ -502,7 +511,7 @@
       ]
     },
     "clinic": {
-      "kicker": "04 / CLINIC",
+      "kicker": "05 / CLINIC",
       "title": "yuzawa clinic Shinjuku",
       "lead": "The clinic is a four-minute walk from Shinjuku Station South Exit and is open 10:00–19:00.",
       "addressLabel": "Address",
@@ -520,7 +529,7 @@
       "photoAltSpace": "Lounge of yuzawa clinic Shinjuku"
     },
     "calendar": {
-      "kicker": "05 / CALENDAR",
+      "kicker": "06 / CALENDAR",
       "title": "Working days in {{month}}",
       "work": "Working day",
       "off": "Day off",
@@ -538,7 +547,7 @@
       ]
     },
     "reviews": {
-      "kicker": "06 / REVIEWS",
+      "kicker": "07 / REVIEWS",
       "title": "Google Maps reviews",
       "lead": "A selection of reviews posted on Google Maps.",
       "rating": "4.6",
@@ -567,7 +576,7 @@
       }
     },
     "faq": {
-      "kicker": "07 / Q&A",
+      "kicker": "08 / Q&A",
       "title": "Frequently asked questions",
       "items": [
         {
@@ -601,7 +610,7 @@
       ]
     },
     "links": {
-      "kicker": "08 / LINKS",
+      "kicker": "09 / LINKS",
       "title": "Booking and links",
       "lead": "Booking is through the online reservation page, open 24 hours.",
       "items": {
@@ -734,6 +743,15 @@
       ],
       "lightboxClose": "Close",
       "mapCount": "55"
+    },
+    "clinicPrices": {
+      "kicker": "02 / PRICE LIST",
+      "title": "Standard prices",
+      "lead": "Prices published on the official yuzawa clinic website, grouped by category.",
+      "sourceNote": "Based on the official yuzawa clinic price page (retrieved {{date}}). Check the official page for the latest prices and conditions.",
+      "officialLabel": "Official price page",
+      "link": "https://yuzawaclinic.jp/eng/menu_list/",
+      "itemUnit": "items"
     }
   },
   "zh": {
@@ -757,7 +775,7 @@
         "日本抗衰老医学会 专科医师",
         "日本美容外科学会（JSAS）会员"
       ],
-      "priceCta": "查看本月价格",
+      "priceCta": "查看活动中的价格",
       "badgeNum": "10,000",
       "badgeUnit": "例以上",
       "badgeLabel": "美容治疗累计（人次）",
@@ -782,8 +800,8 @@
     ],
     "price": {
       "kicker": "01 / PRICE",
-      "title": "{{month}} 案例价",
-      "lead": "案例价仅适用于当月指定的手术日。价格以当月活动正本（SSOT）为依据。",
+      "title": "活动中的价格",
+      "lead": "{{month}} 活动期间的案例价仅适用于指定的手术日。价格以当月活动正本（SSOT）为依据。",
       "sourceStamp": "SOURCE",
       "generated": "生成",
       "colTreatment": "项目",
@@ -803,7 +821,7 @@
       "note": "本页根据 {{month}} 正本自动生成。最新可预约情况请以预约页面为准。"
     },
     "surgery": {
-      "kicker": "02 / 诊疗",
+      "kicker": "03 / 诊疗",
       "title": "擅长面部外科手术。",
       "lead": "以去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕等面部手术为主，也会结合玻尿酸、肉毒素等注射治疗提出方案。",
       "mainLabel": "面部外科",
@@ -839,7 +857,7 @@
       ]
     },
     "profile": {
-      "kicker": "03 / 简介",
+      "kicker": "04 / 简介",
       "name": "山崎 ヒロキ",
       "romaji": "Hiroki Yamazaki, MD",
       "photoAlt": "山崎ヒロキ医生站姿照片",
@@ -860,7 +878,7 @@
       ]
     },
     "clinic": {
-      "kicker": "04 / 诊所",
+      "kicker": "05 / 诊所",
       "title": "yuzawa clinic 新宿",
       "lead": "诊所距离新宿站南口步行4分钟，诊疗时间为10:00〜19:00。",
       "addressLabel": "地址",
@@ -878,7 +896,7 @@
       "photoAltSpace": "yuzawa clinic 新宿休息区"
     },
     "calendar": {
-      "kicker": "05 / 出诊日",
+      "kicker": "06 / 出诊日",
       "title": "{{month}}的出诊日",
       "work": "出诊日",
       "off": "休息",
@@ -896,7 +914,7 @@
       ]
     },
     "reviews": {
-      "kicker": "06 / 评价",
+      "kicker": "07 / 评价",
       "title": "Google 地图评价",
       "lead": "以下为发布在 Google 地图上的部分评价。",
       "rating": "4.6",
@@ -926,7 +944,7 @@
       }
     },
     "faq": {
-      "kicker": "07 / Q&A",
+      "kicker": "08 / Q&A",
       "title": "常见问题",
       "items": [
         {
@@ -960,7 +978,7 @@
       ]
     },
     "links": {
-      "kicker": "08 / LINKS",
+      "kicker": "09 / LINKS",
       "title": "预约与链接",
       "lead": "预约请通过在线预约页面，24小时开放。",
       "items": {
@@ -1093,6 +1111,15 @@
       ],
       "lightboxClose": "关闭",
       "mapCount": "55"
+    },
+    "clinicPrices": {
+      "kicker": "02 / 价格表",
+      "title": "基本价格",
+      "lead": "以下为 yuzawa clinic 官方网站公布的价格，按类别显示。",
+      "sourceNote": "※ 根据 yuzawa clinic 官方网站价格页面（获取日期：{{date}}）制作。最新价格与条件请以官方网站为准。",
+      "officialLabel": "查看官方价格页面",
+      "link": "https://yuzawaclinic.jp/chn/menu_list/",
+      "itemUnit": "项"
     }
   }
 }

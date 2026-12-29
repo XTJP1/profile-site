@@ -643,6 +643,41 @@ html[lang="en"] .lk-title { letter-spacing: 0; }
 @media (max-width: 720px) { .link-grid { grid-template-columns: 1fr; } }
 
 
+
+/* ── clinic standard prices (accordion) ──────────── */
+.clinic-prices { background: var(--paper); }
+.cp-src { margin: 0 0 1rem; font-size: 0.7rem; line-height: 1.9; color: var(--ink-3); }
+.cp-src a { color: var(--teal-deep); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.cp-list { border-top: 1px solid var(--ink); }
+.cp-cat { border-bottom: 1px solid var(--line); }
+.cp-cat summary {
+  list-style: none; cursor: pointer; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+  padding: 0.95rem 0.1rem; font-family: var(--serif); font-weight: 600;
+  font-size: clamp(1.02rem, 1.7vw, 1.22rem); letter-spacing: 0.03em; color: var(--ink);
+}
+.cp-cat summary::-webkit-details-marker { display: none; }
+.cp-cat summary::after {
+  content: "+"; flex: none; font-family: var(--latin); font-weight: 400; font-size: 1.1rem;
+  color: var(--teal-dark); transition: transform 0.3s var(--ease);
+}
+.cp-cat[open] summary::after { transform: rotate(45deg); }
+.cp-cat-name { flex: 1; }
+.cp-cat-count { font-family: var(--latin); font-size: 0.58rem; font-weight: 500; letter-spacing: 0.08em; color: var(--ink-3); white-space: nowrap; }
+.cp-scroll { overflow-x: auto; padding-bottom: 0.9rem; }
+.cp-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.cp-table th, .cp-table td { padding: 0.55rem 0.7rem 0.55rem 0; text-align: right; vertical-align: top; border-bottom: 1px solid var(--line); line-height: 1.7; }
+.cp-table thead th { font-family: var(--latin); font-weight: 500; font-size: 0.56rem; letter-spacing: 0.06em; color: var(--ink-3); border-bottom: 1px solid var(--line-2); white-space: nowrap; }
+.cp-table thead th:first-child { text-align: left; }
+.cp-table tbody th { text-align: left; font-family: var(--sans); font-weight: 400; color: var(--ink); padding-right: 1.2rem; }
+.cp-table tbody td { font-variant-numeric: tabular-nums; color: var(--ink-2); white-space: nowrap; }
+.cp-table tr.cp-sub th { font-family: var(--serif); font-weight: 600; font-size: 0.86rem; color: var(--teal-deep); padding-top: 0.9rem; background: var(--teal-pale); padding-left: 0.6rem; }
+.cp-table tbody tr:last-child th, .cp-table tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) {
+  .cp-table { font-size: 0.74rem; }
+  .cp-table th, .cp-table td { padding-top: 0.45rem; padding-bottom: 0.45rem; }
+  .cp-cat summary { padding: 0.85rem 0.05rem; }
+}
+
 /* ── travel & personality ────────────────────────── */
 
 .travel { background: var(--paper); }

@@ -11,6 +11,7 @@ const site = readJson("content/site.json");
 const links = readJson("content/links.json");
 const prices = readJson("src/prices.json");
 const cal = readJson("src/calendar.json");
+const clinicPrices = readJson("src/clinic-prices.json");
 const css = fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8");
 
 const LANGS = ["ja", "en", "zh"];
@@ -129,6 +130,35 @@ function renderPage(lang) {
   const personaQa = tr.qa
     .map((x) => `<div class="persona"><h3>${esc(x.q)}</h3><p>${esc(x.a)}</p></div>`)
     .join("\n          ");
+
+  const cp = c.clinicPrices;
+  const cpDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date(clinicPrices.fetchedAt));
+  const cpCats = (clinicPrices.languages[lang] || clinicPrices.languages.ja || []);
+  const cpHtml = cpCats
+    .map((cat, idx) => {
+      const colCount = cat.cols.length;
+      const head = cat.cols.map((x) => `<th>${esc(x)}</th>`).join("");
+      const rows = cat.rows
+        .map((r) => {
+          if (r.sub) return `<tr class="cp-sub"><th colspan="${colCount + 1}">${esc(r.name)}</th></tr>`;
+          const tds = (r.vals || []).map((v) => `<td>${v ? esc(v) : "—"}</td>`).join("");
+          return `<tr><th>${esc(r.name)}</th>${tds}</tr>`;
+        })
+        .join("\n              ");
+      const itemCount = cat.rows.filter((r) => !r.sub).length;
+      return `<details class="cp-cat reveal"${idx === 0 ? " open" : ""}>
+          <summary><span class="cp-cat-name">${esc(cat.title)}</span><span class="cp-cat-count">${itemCount}${esc(cp.itemUnit)}</span></summary>
+          <div class="cp-scroll">
+            <table class="cp-table">
+              <thead><tr><th></th>${head}</tr></thead>
+              <tbody>
+              ${rows}
+              </tbody>
+            </table>
+          </div>
+        </details>`;
+    })
+    .join("\n        ");
 
   const cl = c.clinic;
   const calMeta = c.calendar;
@@ -330,6 +360,22 @@ ${ogImage}
       <div class="band-foot">
         <p>${esc(priceNote)}</p>
         <a class="btn btn-teal" href="${esc(links.booking)}" ${ext}>${esc(c.book)} <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section clinic-prices" id="clinic-prices">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">${esc(cp.kicker)}</p>
+          <h2 class="sec-title">${esc(cp.title)}</h2>
+        </div>
+        <p class="sec-lead">${esc(cp.lead)}</p>
+      </div>
+      <p class="cp-src reveal">${esc(cp.sourceNote.replace("{{date}}", cpDate))} <a href="${esc(cp.link)}" ${ext}>${esc(cp.officialLabel)} <span aria-hidden="true">↗</span></a></p>
+      <div class="cp-list">
+        ${cpHtml}
       </div>
     </div>
   </section>
@@ -607,6 +653,7 @@ for (const lang of LANGS) {
 fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(ROOT, "dist/style.css"));
 fs.copyFileSync(path.join(ROOT, "src/prices.json"), path.join(ROOT, "dist/prices.json"));
 fs.copyFileSync(path.join(ROOT, "src/calendar.json"), path.join(ROOT, "dist/calendar.json"));
+fs.copyFileSync(path.join(ROOT, "src/clinic-prices.json"), path.join(ROOT, "dist/clinic-prices.json"));
 fs.mkdirSync(path.join(ROOT, "dist/map"), { recursive: true });
 fs.copyFileSync(path.join(ROOT, "src/travel-map.html"), path.join(ROOT, "dist/map/index.html"));
 fs.mkdirSync(path.join(ROOT, "dist/assets"), { recursive: true });

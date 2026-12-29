@@ -7,10 +7,11 @@
     "prices": "node scripts/build-prices.mjs",
     "calendar": "node scripts/build-calendar.mjs",
     "build": "node scripts/build.mjs",
-    "all": "node scripts/build-prices.mjs && node scripts/build-calendar.mjs && node scripts/build.mjs",
+    "all": "node scripts/build-prices.mjs && node scripts/build-calendar.mjs && node scripts/build-clinic-prices.mjs && node scripts/build.mjs",
     "serve": "python3 -m http.server 4173 --directory dist",
     "deploy": "wrangler deploy",
-    "preview": "wrangler dev"
+    "preview": "wrangler dev",
+    "clinicprices": "node scripts/build-clinic-prices.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.177.0"
