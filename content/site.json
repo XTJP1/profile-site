@@ -316,7 +316,7 @@
         "タシュクルガン"
       ],
       "photoLabel": "旅先の写真",
-      "photoNote": "※ 本人撮影。場所だけ書いています。",
+      "photoNote": "",
       "photos": [
         {
           "file": "travel-xinjiang-him.webp",
@@ -683,7 +683,7 @@
         "Tashkurgan"
       ],
       "photoLabel": "Photos from the road",
-      "photoNote": "Photos taken by me. Place names only.",
+      "photoNote": "",
       "photos": [
         {
           "file": "travel-xinjiang-him.webp",
@@ -1051,7 +1051,7 @@
         "塔什库尔干"
       ],
       "photoLabel": "旅途照片",
-      "photoNote": "※ 本人拍摄。只标注地点。",
+      "photoNote": "",
       "photos": [
         {
           "file": "travel-xinjiang-him.webp",

@@ -54,3 +54,13 @@ python3 -m http.server 4173 --directory dist
 - 再デプロイ: `set -a && . ~/.hermes/secrets/cloudflare.env && set +a && npx wrangler deploy`
 - GitHub: https://github.com/XTJP1/profile-site
 - ドメイン確定後に `content/site.json` の `origin` を差し替えて再ビルド・再デプロイ（canonical/hreflang/og:url が切り替わる）
+
+## 鮮度リマインダー（定期タスク）
+
+- `scripts/check-stale.mjs` が「古くなった情報」を検出する（何も無ければ無出力）。
+  - キャンペーン料金: `src/prices.json` の月が当月と違う／当月SSOTが更新済み
+  - 診療日カレンダー: `src/calendar.json` の月が翌月と違う／翌月シフトCSVが更新済み
+  - 基本料金: `src/clinic-prices.json` の取得から30日以上
+  - Googleマップ口コミ: 口コミ件数のスナップショット日から30日以上
+- OpenChamberの定期タスク「🌐 個人サイト鮮度チェック」（毎日09:00・Asia/Tokyo）が check で検出時だけセッションを起こす。
+- 手動確認: `node scripts/check-stale.mjs`

@@ -445,8 +445,7 @@ ${ogImage}
       </div>
       <div class="photo-block reveal">
         <div class="photo-head">
-          <p class="photo-label">${esc(tr.photoLabel)}</p>
-          <p class="photo-note">${esc(tr.photoNote)}</p>
+          <p class="photo-label">${esc(tr.photoLabel)}</p>${tr.photoNote ? `\n          <p class="photo-note">${esc(tr.photoNote)}</p>` : ""}
         </div>
         <div class="photo-strip">
           ${travelPhotos}
