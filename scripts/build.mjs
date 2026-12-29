@@ -114,6 +114,7 @@ function renderPage(lang) {
     "travel-tashkent.webp": [1050, 1400], "travel-samarkand.webp": [1400, 1050],
     "travel-bukhara.webp": [1050, 1400], "travel-khiva.webp": [1050, 1400],
     "travel-ashgabat.webp": [1400, 1050], "travel-xinjiang.webp": [1050, 1400],
+    "travel-xinjiang-him.webp": [1200, 1800],
   };
   const travelCities = tr.chinaCities.map((x) => `<li>${esc(x)}</li>`).join("");
   const travelPhotos = tr.photos
