@@ -50,7 +50,8 @@ python3 -m http.server 4173 --directory dist
 
 ## 公開
 
-- 公開URL: https://profile-site.winterzaki.workers.dev/ （2026-12-26 公開・Cloudflare。旧Pagesプロジェクトは現在Workersとして配信）
+- 公開URL: https://dryamazaki.com/ （独自ドメイン。2026-12-30 接続・Cloudflare Workers配信。canonical/origin は content/site.json の `origin`）
+- 旧URL: https://profile-site.winterzaki.workers.dev/ （同じ内容を配信。canonicalは新ドメイン向き）
 - 再デプロイ: `set -a && . ~/.hermes/secrets/cloudflare.env && set +a && npx wrangler deploy`
 - GitHub: https://github.com/XTJP1/profile-site
 - ドメイン確定後に `content/site.json` の `origin` を差し替えて再ビルド・再デプロイ（canonical/hreflang/og:url が切り替わる）
