@@ -643,6 +643,50 @@
         {
           "q": "I had a bad experience at another clinic.",
           "a": "Please come without putting your guard up. Just talking it through is fine."
+        },
+        {
+          "q": "Will you be my doctor from consultation to follow-up?",
+          "a": "Yes. I handle the examination, explanation, procedure and follow-up myself. There is no sales counsellor."
+        },
+        {
+          "q": "What are your qualifications?",
+          "a": "I am a Specialist of the Japan Society of Anti-Aging Medicine, a member of the Japan Society of Aesthetic Surgery (JSAS), an Allergan-certified injector and a certified occupational physician of the Japan Medical Association."
+        },
+        {
+          "q": "How do I choose the right treatment?",
+          "a": "We examine the cause together — fat, laxity or bone — and talk through the anatomy. I suggest only the treatment you need."
+        },
+        {
+          "q": "Do I have to decide on the day?",
+          "a": "No. You can take the explanation home and decide later."
+        },
+        {
+          "q": "What about risks and downtime?",
+          "a": "Risks, side effects and downtime vary by procedure. I explain them at your consultation before you decide."
+        },
+        {
+          "q": "Do you treat male patients?",
+          "a": "Yes. Male patients are welcome."
+        },
+        {
+          "q": "How much do treatments cost?",
+          "a": "Standard prices are published on the official yuzawa clinic price page linked on this site and shown in the price section of this page. Your plan and fees are explained at your consultation."
+        },
+        {
+          "q": "Which days are you at the clinic?",
+          "a": "My working days are shown in the calendar on this page. They may change without notice; please check the official clinic website before booking."
+        },
+        {
+          "q": "Do the clinic staff speak English?",
+          "a": "Not all clinic staff speak English, but we do our best to support you. I speak some English and will see you for your consultation and care."
+        },
+        {
+          "q": "Can I pay with a foreign-issued credit card?",
+          "a": "Yes. Foreign-issued credit cards are accepted, in addition to cash, credit cards and medical loans (with screening)."
+        },
+        {
+          "q": "Do you offer online or video consultations?",
+          "a": "Sometimes, depending on my schedule. Please send an Instagram DM first to ask."
         }
       ]
     },
