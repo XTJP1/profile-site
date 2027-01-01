@@ -32,6 +32,7 @@ python3 -m http.server 4173 --directory dist
 ```
 
 - キャンペーン料金は任意: `src/prices.json` がある時だけ `#price` セクションを表示し、無い時は基本料金（`#clinic-prices`）のみ。ナビ・ヒーローCTA・モバイルバーも自動で `#clinic-prices` へ切り替わる。
+- デプロイ後に `node scripts/indexnow.mjs` を実行すると、IndexNow（Bing 等）へ3言語URLを即時通知する（`src/indexnow-key.txt` のキーを `dist/<key>.txt` として公開）。
 
 ### 月次（毎月忘れずに）
 

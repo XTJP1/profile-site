@@ -79,6 +79,13 @@ const CLINIC_INFO = {
   lng: 139.703383,
 };
 
+const OFFICIAL_PROFILE_URLS = [
+  "https://yuzawaclinic.jp/doctors/",
+  "https://yuzawaclinic.jp/eng/doctors/",
+  "https://yuzawaclinic.jp/chn/doctors/",
+];
+const GOOGLE_MAPS_PLACE_URL = "https://www.google.com/maps/place?q=place_id:ChIJ2SEOTVaNGGARAaxrIVcuIjo";
+
 function buildJsonLd(lang, meta, c) {
   const pageUrl = `${origin}${meta.path}`;
   const personId = `${origin}/#person`;
@@ -156,7 +163,7 @@ function buildJsonLd(lang, meta, c) {
           "Plastic surgery", "Aesthetic medicine", "Facial rejuvenation",
           "Under-eye bag removal", "Double eyelid surgery", "Injectables",
         ],
-        sameAs: [links.instagram, links.threads],
+        sameAs: [links.instagram, links.threads, ...OFFICIAL_PROFILE_URLS],
       },
       {
         "@type": "Physician",
@@ -173,6 +180,7 @@ function buildJsonLd(lang, meta, c) {
         hospitalAffiliation: { "@id": clinicId },
         employee: { "@id": personId },
         knowsLanguage: languages,
+        sameAs: [links.instagram, links.threads, ...OFFICIAL_PROFILE_URLS],
       },
       {
         "@type": "MedicalClinic",
@@ -180,6 +188,7 @@ function buildJsonLd(lang, meta, c) {
         name: CLINIC_INFO.name,
         alternateName: "yuzawa clinic",
         url: links.official[lang] || links.official.en,
+        sameAs: [links.official[lang] || links.official.en, GOOGLE_MAPS_PLACE_URL],
         image: `${origin}/assets/clinic-space.webp`,
         address,
         geo: { "@type": "GeoCoordinates", latitude: CLINIC_INFO.lat, longitude: CLINIC_INFO.lng },
@@ -287,6 +296,9 @@ ${faq}
 - [Instagram](${links.instagram})
 - [Threads](${links.threads})
 - [Official clinic website (English)](${links.official.en})
+- [Official doctor profile (English)](${OFFICIAL_PROFILE_URLS[1]})
+- [Official doctor profile (Japanese)](${OFFICIAL_PROFILE_URLS[0]})
+- [Official doctor profile (Chinese)](${OFFICIAL_PROFILE_URLS[2]})
 - [Google Maps reviews](${en.reviews.mapUrl})
 `;
 }
@@ -444,6 +456,7 @@ function renderPage(lang) {
     .map((key) => {
       const it = c.links.items[key];
       const href = key === "official" ? links.official[lang] : links[key];
+      const linkRel = key === "instagram" || key === "threads" ? 'target="_blank" rel="me noopener noreferrer"' : ext;
       if (key === "booking") {
         return `<a class="primary" href="${esc(href)}" ${ext}>
           <span class="lk-label">${esc(it.k)}</span>
@@ -452,7 +465,7 @@ function renderPage(lang) {
           <span class="lk-arrow" aria-hidden="true">↗</span>
         </a>`;
       }
-      return `<a href="${esc(href)}" ${ext}>
+      return `<a href="${esc(href)}" ${linkRel}>
           <span class="lk-label">${esc(it.k)}</span>
           <span class="lk-title">${esc(it.t)}</span>
           <span class="lk-sub">${esc(it.s)}</span>
@@ -926,4 +939,9 @@ for (const f of fs.readdirSync(path.join(ROOT, "assets"))) {
 fs.writeFileSync(path.join(ROOT, "dist/sitemap.xml"), buildSitemap());
 fs.writeFileSync(path.join(ROOT, "dist/robots.txt"), buildRobots());
 fs.writeFileSync(path.join(ROOT, "dist/llms.txt"), buildLlmsTxt());
-console.log(`OK: built dist/ (ja/en/zh) + sitemap/robots/llms · campaign ${prices ? prices.month : "none"} · calendar ${cal.month}`);
+const indexNowKeyPath = path.join(ROOT, "src/indexnow-key.txt");
+if (fs.existsSync(indexNowKeyPath)) {
+  const key = fs.readFileSync(indexNowKeyPath, "utf8").trim();
+  if (key) fs.writeFileSync(path.join(ROOT, `dist/${key}.txt`), key);
+}
+console.log(`OK: built dist/ (ja/en/zh) + sitemap/robots/llms/indexnow · campaign ${prices ? prices.month : "none"} · calendar ${cal.month}`);
