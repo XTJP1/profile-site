@@ -31,6 +31,8 @@ node scripts/build.mjs             # 3言語HTMLを生成
 python3 -m http.server 4173 --directory dist
 ```
 
+- キャンペーン料金は任意: `src/prices.json` がある時だけ `#price` セクションを表示し、無い時は基本料金（`#clinic-prices`）のみ。ナビ・ヒーローCTA・モバイルバーも自動で `#clinic-prices` へ切り替わる。
+
 ### 月次（毎月忘れずに）
 
 1. 当月キャンペーンSSOTとシフトCSVが最新であることを確認

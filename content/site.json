@@ -22,7 +22,7 @@
   },
   "ja": {
     "metaTitle": "山崎ヒロキ｜美容外科医・英語対応｜yuzawa clinic 新宿",
-    "metaDesc": "東京・新宿 yuzawa clinic の美容外科医、山崎ヒロキ。英語と中国語も少し話し、外国人患者の英語口コミも掲載しています。外科系（クマ取り・二重・まぶたの脂肪取り・眉下切開・脂肪注入・糸リフト）と注入、Web予約、今月の料金、診療日カレンダー。",
+    "metaDesc": "東京・新宿 yuzawa clinic の美容外科医、山崎ヒロキ。英語と中国語も少し話し、外国人患者の英語口コミも掲載しています。外科系（クマ取り・二重・まぶたの脂肪取り・眉下切開・脂肪注入・糸リフト）と注入、Web予約、基本料金、診療日カレンダー。",
     "skip": "本文へ",
     "nav": {
       "price": "料金",
@@ -45,7 +45,7 @@
         "日本抗加齢医学会 専門医",
         "日本美容外科学会（JSAS）会員"
       ],
-      "priceCta": "キャンペーン中の料金を見る",
+      "priceCta": "基本料金を見る",
       "badgeNum": "10,000",
       "badgeUnit": "件以上",
       "badgeLabel": "美容施術 累計（延べ）",
@@ -91,7 +91,7 @@
       "note": "表示は{{month}}の正本に基づいています。受付状況は予約ページでご確認ください。"
     },
     "surgery": {
-      "kicker": "03 / 診療",
+      "kicker": "02 / 診療",
       "title": "外科系が得意です。",
       "lead": "クマ取りや二重、まぶたの脂肪取り、眉下切開、脂肪注入、糸リフトなどの顔の手術を中心に、ヒアルロン酸やボトックスも組み合わせて提案しています。",
       "mainLabel": "外科系",
@@ -127,7 +127,7 @@
       ]
     },
     "profile": {
-      "kicker": "04 / プロフィール",
+      "kicker": "03 / プロフィール",
       "name": "山崎 ヒロキ",
       "romaji": "Hiroki Yamazaki, MD",
       "photoAlt": "山崎ヒロキの宣材写真（立ち姿）",
@@ -148,7 +148,7 @@
       ]
     },
     "clinic": {
-      "kicker": "05 / クリニック",
+      "kicker": "04 / クリニック",
       "title": "yuzawa clinic 新宿",
       "lead": "新宿駅南口から徒歩4分の場所にあり、診療時間は10:00〜19:00です。",
       "addressLabel": "所在地",
@@ -168,7 +168,7 @@
       "photoAltSpace": "yuzawa clinic 新宿のラウンジ"
     },
     "calendar": {
-      "kicker": "06 / 診療日",
+      "kicker": "05 / 診療日",
       "title": "{{month}}の診療日",
       "work": "出勤日",
       "off": "休み",
@@ -186,7 +186,7 @@
       ]
     },
     "reviews": {
-      "kicker": "07 / 口コミ",
+      "kicker": "06 / 口コミ",
       "title": "Googleマップの口コミ",
       "lead": "Googleマップに投稿された口コミの一部です。",
       "rating": "4.6",
@@ -215,7 +215,7 @@
       }
     },
     "faq": {
-      "kicker": "08 / Q&A",
+      "kicker": "07 / Q&A",
       "title": "よくある質問",
       "items": [
         {
@@ -253,7 +253,7 @@
       ]
     },
     "links": {
-      "kicker": "09 / LINKS",
+      "kicker": "08 / LINKS",
       "title": "予約とリンク",
       "lead": "ご予約はWeb予約ページから、24時間受け付けています。",
       "items": {
@@ -388,7 +388,7 @@
       "mapCount": "55"
     },
     "clinicPrices": {
-      "kicker": "02 / 料金表",
+      "kicker": "01 / 料金表",
       "title": "基本料金",
       "lead": "湯澤クリニックの公式サイトに掲載されている料金を、カテゴリごとに分けて表示しています。",
       "sourceNote": "※ yuzawa clinic 公式サイトの料金ページ（{{date}} 取得）をもとにしています。最新の料金や条件は公式サイトでご確認ください。",
@@ -423,7 +423,7 @@
         "Board-Certified Specialist, Japan Society of Anti-Aging Medicine",
         "Member, Japan Society of Aesthetic Surgery"
       ],
-      "priceCta": "See current campaign prices",
+      "priceCta": "See standard prices",
       "badgeNum": "10,000",
       "badgeUnit": "+",
       "badgeLabel": "Aesthetic procedures (cumulative)",
@@ -469,7 +469,7 @@
       "note": "Generated from the {{month}} source of record. Check the booking page for current availability."
     },
     "surgery": {
-      "kicker": "03 / TREATMENTS",
+      "kicker": "02 / TREATMENTS",
       "title": "Facial surgery is my focus.",
       "lead": "I mainly perform facial surgery such as under-eye bag removal, double eyelid surgery, eyelid fat removal, brow lift, fat grafting and thread lift, and I also combine injectables such as hyaluronic acid and botulinum.",
       "mainLabel": "Surgery",
@@ -505,7 +505,7 @@
       ]
     },
     "profile": {
-      "kicker": "04 / PROFILE",
+      "kicker": "03 / PROFILE",
       "name": "Hiroki Yamazaki, MD",
       "romaji": "山崎 ヒロキ",
       "photoAlt": "Standing portrait of Hiroki Yamazaki, MD",
@@ -526,7 +526,7 @@
       ]
     },
     "clinic": {
-      "kicker": "05 / CLINIC",
+      "kicker": "04 / CLINIC",
       "title": "yuzawa clinic Shinjuku",
       "lead": "The clinic is a four-minute walk from Shinjuku Station South Exit and is open 10:00–19:00.",
       "addressLabel": "Address",
@@ -546,7 +546,7 @@
       "photoAltSpace": "Lounge of yuzawa clinic Shinjuku"
     },
     "calendar": {
-      "kicker": "06 / CALENDAR",
+      "kicker": "05 / CALENDAR",
       "title": "Working days in {{month}}",
       "work": "Working day",
       "off": "Day off",
@@ -564,7 +564,7 @@
       ]
     },
     "reviews": {
-      "kicker": "07 / REVIEWS",
+      "kicker": "06 / REVIEWS",
       "title": "Google Maps reviews",
       "lead": "A selection of reviews posted on Google Maps.",
       "rating": "4.6",
@@ -593,7 +593,7 @@
       }
     },
     "faq": {
-      "kicker": "08 / Q&A",
+      "kicker": "07 / Q&A",
       "title": "Frequently asked questions",
       "items": [
         {
@@ -647,7 +647,7 @@
       ]
     },
     "links": {
-      "kicker": "09 / LINKS",
+      "kicker": "08 / LINKS",
       "title": "Booking and links",
       "lead": "Booking is through the online reservation page, open 24 hours.",
       "items": {
@@ -782,7 +782,7 @@
       "mapCount": "55"
     },
     "clinicPrices": {
-      "kicker": "02 / PRICE LIST",
+      "kicker": "01 / PRICE LIST",
       "title": "Standard prices",
       "lead": "Prices published on the official yuzawa clinic website, grouped by category.",
       "sourceNote": "Based on the official yuzawa clinic price page (retrieved {{date}}). Check the official page for the latest prices and conditions.",
@@ -793,7 +793,7 @@
   },
   "zh": {
     "metaTitle": "山崎ヒロキ｜美容外科医生（英语・中文可沟通）｜yuzawa clinic 新宿",
-    "metaDesc": "东京新宿 yuzawa clinic 美容外科医生 山崎ヒロキ。英语和中文也能说一点，并刊登了外籍患者的英文评价。面部外科（去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕）与注射，在线预约、本月价格、出诊日历。",
+    "metaDesc": "东京新宿 yuzawa clinic 美容外科医生 山崎ヒロキ。英语和中文也能说一点，并刊登了外籍患者的英文评价。面部外科（去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕）与注射，在线预约、基本价格、出诊日历。",
     "skip": "跳至正文",
     "nav": {
       "price": "价格",
@@ -816,7 +816,7 @@
         "日本抗衰老医学会 专科医师",
         "日本美容外科学会（JSAS）会员"
       ],
-      "priceCta": "查看活动中的价格",
+      "priceCta": "查看基本价格",
       "badgeNum": "10,000",
       "badgeUnit": "例以上",
       "badgeLabel": "美容治疗累计（人次）",
@@ -862,7 +862,7 @@
       "note": "本页根据 {{month}} 正本自动生成。最新可预约情况请以预约页面为准。"
     },
     "surgery": {
-      "kicker": "03 / 诊疗",
+      "kicker": "02 / 诊疗",
       "title": "擅长面部外科手术。",
       "lead": "以去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕等面部手术为主，也会结合玻尿酸、肉毒素等注射治疗提出方案。",
       "mainLabel": "面部外科",
@@ -898,7 +898,7 @@
       ]
     },
     "profile": {
-      "kicker": "04 / 简介",
+      "kicker": "03 / 简介",
       "name": "山崎 ヒロキ",
       "romaji": "Hiroki Yamazaki, MD",
       "photoAlt": "山崎ヒロキ医生站姿照片",
@@ -919,7 +919,7 @@
       ]
     },
     "clinic": {
-      "kicker": "05 / 诊所",
+      "kicker": "04 / 诊所",
       "title": "yuzawa clinic 新宿",
       "lead": "诊所距离新宿站南口步行4分钟，诊疗时间为10:00〜19:00。",
       "addressLabel": "地址",
@@ -939,7 +939,7 @@
       "photoAltSpace": "yuzawa clinic 新宿休息区"
     },
     "calendar": {
-      "kicker": "06 / 出诊日",
+      "kicker": "05 / 出诊日",
       "title": "{{month}}的出诊日",
       "work": "出诊日",
       "off": "休息",
@@ -957,7 +957,7 @@
       ]
     },
     "reviews": {
-      "kicker": "07 / 评价",
+      "kicker": "06 / 评价",
       "title": "Google 地图评价",
       "lead": "以下为发布在 Google 地图上的部分评价。",
       "rating": "4.6",
@@ -987,7 +987,7 @@
       }
     },
     "faq": {
-      "kicker": "08 / Q&A",
+      "kicker": "07 / Q&A",
       "title": "常见问题",
       "items": [
         {
@@ -1025,7 +1025,7 @@
       ]
     },
     "links": {
-      "kicker": "09 / LINKS",
+      "kicker": "08 / LINKS",
       "title": "预约与链接",
       "lead": "预约请通过在线预约页面，24小时开放。",
       "items": {
@@ -1160,7 +1160,7 @@
       "mapCount": "55"
     },
     "clinicPrices": {
-      "kicker": "02 / 价格表",
+      "kicker": "01 / 价格表",
       "title": "基本价格",
       "lead": "以下为 yuzawa clinic 官方网站公布的价格，按类别显示。",
       "sourceNote": "※ 根据 yuzawa clinic 官方网站价格页面（获取日期：{{date}}）制作。最新价格与条件请以官方网站为准。",

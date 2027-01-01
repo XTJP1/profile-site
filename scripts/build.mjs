@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// content/site.json + content/links.json + src/prices.json + src/calendar.json → dist/
-// 価格は src/prices.json（当月SSOTから生成）、診療日は src/calendar.json（シフトCSVから生成）だけを読む。
+// content/site.json + content/links.json + src/calendar.json (+ optional src/prices.json) → dist/
+// キャンペーン料金は src/prices.json（当月SSOTから生成）がある時だけ表示し、無ければ基本料金のみ。
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -9,7 +9,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const site = readJson("content/site.json");
 const links = readJson("content/links.json");
-const prices = readJson("src/prices.json");
+const pricePath = path.join(ROOT, "src/prices.json");
+const prices = fs.existsSync(pricePath) ? JSON.parse(fs.readFileSync(pricePath, "utf8")) : null;
 const cal = readJson("src/calendar.json");
 const clinicPrices = readJson("src/clinic-prices.json");
 const css = fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8");
@@ -27,9 +28,11 @@ const monthLabelFor = (ym) => {
     zh: `${y}年${m}月`,
   };
 };
-const priceMonth = monthLabelFor(prices.month);
+const priceMonth = prices ? monthLabelFor(prices.month) : null;
 const calMonth = monthLabelFor(cal.month);
-const genDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date(prices.generatedAt));
+const genDate = prices
+  ? new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date(prices.generatedAt))
+  : "";
 const yen = (n) => "¥" + n.toLocaleString("en-US");
 const esc = (s) =>
   String(s)
@@ -298,26 +301,31 @@ function renderPage(lang) {
   const ext = 'target="_blank" rel="noopener noreferrer"';
   const [brand, brandSub] = BRAND[lang];
 
-  const p = c.price;
-  const priceTitle = p.title.replace("{{month}}", priceMonth[lang]);
-  const dates = localizeDates(prices.datesText, lang);
-  const partialAdd = prices.partialAdd.toLocaleString("en-US");
-  const priceNote = p.note.replace("{{month}}", priceMonth[lang]);
-  const conditionItems = p.conditions
-    .map((x) => `<li>${esc(x.replace("{{partialAdd}}", partialAdd))}</li>`)
-    .join("\n            ");
+  const hasPrice = !!prices;
+  const p = hasPrice ? c.price : null;
+  const priceTitle = hasPrice ? p.title.replace("{{month}}", priceMonth[lang]) : "";
+  const dates = hasPrice ? localizeDates(prices.datesText, lang) : "";
+  const partialAdd = hasPrice ? prices.partialAdd.toLocaleString("en-US") : "";
+  const priceNote = hasPrice ? p.note.replace("{{month}}", priceMonth[lang]) : "";
+  const conditionItems = hasPrice
+    ? p.conditions
+        .map((x) => `<li>${esc(x.replace("{{partialAdd}}", partialAdd))}</li>`)
+        .join("\n            ")
+    : "";
 
-  const priceRows = prices.items
-    .map((it) => {
-      const extra = it.extra ? `<small>${esc(it.extra[lang])}</small>` : "";
-      return `<tr>
+  const priceRows = hasPrice
+    ? prices.items
+        .map((it) => {
+          const extra = it.extra ? `<small>${esc(it.extra[lang])}</small>` : "";
+          return `<tr>
               <td class="name">${esc(it.name[lang])}${extra}</td>
               <td class="num full" data-label="${esc(p.colFull)}">${yen(it.full)}</td>
               <td class="num" data-label="${esc(p.colPartial)}">${yen(it.partial)}</td>
               <td class="num reg" data-label="${esc(p.colRegular)}">${yen(it.regular)}</td>
             </tr>`;
-    })
-    .join("\n            ");
+        })
+        .join("\n            ")
+    : "";
 
   const stats = c.stats
     .map((s) => `<div class="stat"><b>${esc(s.num)}<small>${esc(s.unit)}</small></b><span>${esc(s.label)}</span></div>`)
@@ -480,94 +488,7 @@ function renderPage(lang) {
   }).join(" ");
 
   const sourceLabel = lang === "en" ? "campaign SSOT" : lang === "zh" ? "活动正本（SSOT）" : "キャンペーンSSOT";
-
-  return `<!doctype html>
-<html lang="${meta.htmlLang}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(c.metaTitle)}</title>
-<meta name="description" content="${esc(c.metaDesc)}">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#355662">
-<link rel="icon" href="${FAVICON}">
-${canonical}
-${alternates}
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Hiroki Yamazaki, MD">
-<meta property="og:title" content="${esc(c.metaTitle)}">
-<meta property="og:description" content="${esc(c.metaDesc)}">
-${ogUrl}
-${ogImage}
-<meta property="og:locale" content="${lang === "ja" ? "ja_JP" : lang === "en" ? "en_US" : "zh_CN"}">
-${ogLocaleAlt}
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(c.metaTitle)}">
-<meta name="twitter:description" content="${esc(c.metaDesc)}">
-${origin ? `<meta name="twitter:image" content="${origin}/assets/hero-portrait.webp">` : ""}
-<meta name="twitter:image:alt" content="${esc(c.hero.photoAlt)}">
-<link rel="preload" as="image" href="${prefix}assets/hero-portrait.webp" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="${FONT_URLS[lang]}" rel="stylesheet">
-<link rel="stylesheet" href="${prefix}style.css">
-${jsonLd}
-</head>
-<body>
-<a class="skip" href="#main">${esc(c.skip)}</a>
-
-<header class="bar" id="bar">
-  <div class="wrap bar-in">
-    <a class="brand" href="#top">${esc(brand)}<small>${esc(brandSub)}</small></a>
-    <nav class="bar-nav" aria-label="${esc(c.navLabel)}">
-      <a href="#price">${esc(c.nav.price)}</a>
-      <a href="#surgery">${esc(c.nav.surgery)}</a>
-      <a href="#profile">${esc(c.nav.profile)}</a>
-      <a href="#access">${esc(c.nav.access)}</a>
-    </nav>
-    <div class="bar-end">
-      <div class="langs" aria-label="${esc(c.langLabel)}">
-        ${langSwitch}
-      </div>
-      <a class="btn btn-sm" href="${esc(links.booking)}" ${ext}>${esc(c.book)} <span class="arr" aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-</header>
-
-<main id="main">
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">${esc(c.hero.eyebrow)}</p>
-        <h1 class="hero-title">${c.hero.title}${c.hero.subtitle ? `<span class="hero-sub">${esc(c.hero.subtitle)}</span>` : ""}</h1>
-        <p class="hero-lead">${esc(c.hero.lead)}</p>
-        ${c.hero.langNote ? `<p class="hero-lang"><strong>${esc(c.hero.langNote.title)}</strong>${esc(c.hero.langNote.text)}</p>` : ""}
-        <div class="hero-cta">
-          <a class="btn btn-solid" href="${esc(links.booking)}" ${ext}>${esc(c.book)} <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="btn btn-line" href="#price">${esc(c.hero.priceCta)} <span class="arr" aria-hidden="true">↓</span></a>
-        </div>
-        <ul class="hero-creds">
-          <li>${esc(c.hero.creds[0])}</li>
-          <li>${esc(c.hero.creds[1])}</li>
-        </ul>
-      </div>
-      <figure class="hero-figure">
-        <img src="${prefix}assets/hero-portrait.webp" width="880" height="1100" alt="${esc(c.hero.photoAlt)}" fetchpriority="high" decoding="async">
-        <figcaption class="hero-badge">
-          <strong>${esc(c.hero.badgeNum)}<span>${esc(c.hero.badgeUnit)}</span></strong>
-          <em>${esc(c.hero.badgeLabel)}</em>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="stats" aria-label="figures">
-    <div class="wrap stats-grid">
-        ${stats}
-    </div>
-  </section>
-
-  <section class="band" id="price" aria-labelledby="price-title">
+  const priceSectionHtml = hasPrice ? `  <section class="band" id="price" aria-labelledby="price-title">
     <div class="wrap">
       <div class="band-head">
         <div>
@@ -614,7 +535,95 @@ ${jsonLd}
     </div>
   </section>
 
-  <section class="section clinic-prices" id="clinic-prices">
+` : "";
+
+  return `<!doctype html>
+<html lang="${meta.htmlLang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(c.metaTitle)}</title>
+<meta name="description" content="${esc(c.metaDesc)}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#355662">
+<link rel="icon" href="${FAVICON}">
+${canonical}
+${alternates}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiroki Yamazaki, MD">
+<meta property="og:title" content="${esc(c.metaTitle)}">
+<meta property="og:description" content="${esc(c.metaDesc)}">
+${ogUrl}
+${ogImage}
+<meta property="og:locale" content="${lang === "ja" ? "ja_JP" : lang === "en" ? "en_US" : "zh_CN"}">
+${ogLocaleAlt}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(c.metaTitle)}">
+<meta name="twitter:description" content="${esc(c.metaDesc)}">
+${origin ? `<meta name="twitter:image" content="${origin}/assets/hero-portrait.webp">` : ""}
+<meta name="twitter:image:alt" content="${esc(c.hero.photoAlt)}">
+<link rel="preload" as="image" href="${prefix}assets/hero-portrait.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="${FONT_URLS[lang]}" rel="stylesheet">
+<link rel="stylesheet" href="${prefix}style.css">
+${jsonLd}
+</head>
+<body>
+<a class="skip" href="#main">${esc(c.skip)}</a>
+
+<header class="bar" id="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">${esc(brand)}<small>${esc(brandSub)}</small></a>
+    <nav class="bar-nav" aria-label="${esc(c.navLabel)}">
+      <a href="${hasPrice ? "#price" : "#clinic-prices"}">${esc(c.nav.price)}</a>
+      <a href="#surgery">${esc(c.nav.surgery)}</a>
+      <a href="#profile">${esc(c.nav.profile)}</a>
+      <a href="#access">${esc(c.nav.access)}</a>
+    </nav>
+    <div class="bar-end">
+      <div class="langs" aria-label="${esc(c.langLabel)}">
+        ${langSwitch}
+      </div>
+      <a class="btn btn-sm" href="${esc(links.booking)}" ${ext}>${esc(c.book)} <span class="arr" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">${esc(c.hero.eyebrow)}</p>
+        <h1 class="hero-title">${c.hero.title}${c.hero.subtitle ? `<span class="hero-sub">${esc(c.hero.subtitle)}</span>` : ""}</h1>
+        <p class="hero-lead">${esc(c.hero.lead)}</p>
+        ${c.hero.langNote ? `<p class="hero-lang"><strong>${esc(c.hero.langNote.title)}</strong>${esc(c.hero.langNote.text)}</p>` : ""}
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="${esc(links.booking)}" ${ext}>${esc(c.book)} <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-line" href="#clinic-prices">${esc(c.hero.priceCta)} <span class="arr" aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="hero-creds">
+          <li>${esc(c.hero.creds[0])}</li>
+          <li>${esc(c.hero.creds[1])}</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="${prefix}assets/hero-portrait.webp" width="880" height="1100" alt="${esc(c.hero.photoAlt)}" fetchpriority="high" decoding="async">
+        <figcaption class="hero-badge">
+          <strong>${esc(c.hero.badgeNum)}<span>${esc(c.hero.badgeUnit)}</span></strong>
+          <em>${esc(c.hero.badgeLabel)}</em>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="figures">
+    <div class="wrap stats-grid">
+        ${stats}
+    </div>
+  </section>
+
+${priceSectionHtml}  <section class="section clinic-prices" id="clinic-prices">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
@@ -840,7 +849,7 @@ ${jsonLd}
     </div>
     <div class="foot-right">
       <p>${esc(c.footer.rights)}</p>
-      <p>${esc(prices.month)} — ${esc(p.generated)} ${esc(genDate)}</p>
+      ${hasPrice ? `<p>${esc(prices.month)} — ${esc(p.generated)} ${esc(genDate)}</p>` : ""}
     </div>
   </div>
 </footer>
@@ -852,7 +861,7 @@ ${jsonLd}
 </dialog>
 
 <div class="mobile-bar" aria-label="${esc(c.navLabel)}">
-  <a class="mb-price" href="#price">${esc(c.bar.price)}</a>
+  <a class="mb-price" href="${hasPrice ? "#price" : "#clinic-prices"}">${esc(c.bar.price)}</a>
   <a class="mb-book" href="${esc(links.booking)}" ${ext}>${esc(c.bar.book)} <span aria-hidden="true">↗</span></a>
 </div>
 
@@ -901,7 +910,11 @@ for (const lang of LANGS) {
   fs.writeFileSync(out, renderPage(lang));
 }
 fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(ROOT, "dist/style.css"));
-fs.copyFileSync(path.join(ROOT, "src/prices.json"), path.join(ROOT, "dist/prices.json"));
+if (fs.existsSync(pricePath)) {
+  fs.copyFileSync(pricePath, path.join(ROOT, "dist/prices.json"));
+} else {
+  fs.rmSync(path.join(ROOT, "dist/prices.json"), { force: true });
+}
 fs.copyFileSync(path.join(ROOT, "src/calendar.json"), path.join(ROOT, "dist/calendar.json"));
 fs.copyFileSync(path.join(ROOT, "src/clinic-prices.json"), path.join(ROOT, "dist/clinic-prices.json"));
 fs.mkdirSync(path.join(ROOT, "dist/map"), { recursive: true });
@@ -913,4 +926,4 @@ for (const f of fs.readdirSync(path.join(ROOT, "assets"))) {
 fs.writeFileSync(path.join(ROOT, "dist/sitemap.xml"), buildSitemap());
 fs.writeFileSync(path.join(ROOT, "dist/robots.txt"), buildRobots());
 fs.writeFileSync(path.join(ROOT, "dist/llms.txt"), buildLlmsTxt());
-console.log(`OK: built dist/ (ja/en/zh) + sitemap/robots/llms · prices ${prices.month} · calendar ${cal.month}`);
+console.log(`OK: built dist/ (ja/en/zh) + sitemap/robots/llms · campaign ${prices ? prices.month : "none"} · calendar ${cal.month}`);

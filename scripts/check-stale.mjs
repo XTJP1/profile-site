@@ -25,17 +25,20 @@ const mtime = (p) => (fs.existsSync(p) ? fs.statSync(p).mtimeMs : 0);
 const findings = [];
 
 // 1. キャンペーン料金（当月SSOT → src/prices.json）
+//    src/prices.json が無い時はキャンペーン未掲載としてチェックしない（掲載再開時に再生成する）。
 try {
-  const p = readJson("src/prices.json");
-  const ssot = path.join(VAULT, "01 🏥 Clinic", "📣 Marketing", `📅 ${curMonth} キャンペーン（SSOT）.md`);
-  if (p.month !== curMonth) {
-    if (fs.existsSync(ssot)) {
-      findings.push(`キャンペーン料金: サイトは${p.month}のまま。${curMonth}のSSOTがあるので再生成が必要（node scripts/build-prices.mjs）`);
-    } else {
-      findings.push(`キャンペーン料金: サイトは${p.month}のまま。${curMonth}のSSOT（Vault: 01 🏥 Clinic/📣 Marketing/📅 ${curMonth} キャンペーン（SSOT）.md）がまだ無い。SSOTが用意できるまで金額は書き換えない`);
+  if (fs.existsSync(path.join(ROOT, "src/prices.json"))) {
+    const p = readJson("src/prices.json");
+    const ssot = path.join(VAULT, "01 🏥 Clinic", "📣 Marketing", `📅 ${curMonth} キャンペーン（SSOT）.md`);
+    if (p.month !== curMonth) {
+      if (fs.existsSync(ssot)) {
+        findings.push(`キャンペーン料金: サイトは${p.month}のまま。${curMonth}のSSOTがあるので再生成が必要（node scripts/build-prices.mjs）`);
+      } else {
+        findings.push(`キャンペーン料金: サイトは${p.month}のまま。${curMonth}のSSOT（Vault: 01 🏥 Clinic/📣 Marketing/📅 ${curMonth} キャンペーン（SSOT）.md）がまだ無い。SSOTが用意できるまで金額は書き換えない`);
+      }
+    } else if (fs.existsSync(ssot) && mtime(ssot) > mtime(path.join(ROOT, "src/prices.json")) + 2000) {
+      findings.push(`キャンペーン料金: ${curMonth}のSSOTがprices.jsonより新しい（SSOT更新が未反映）。node scripts/build-prices.mjs で再生成が必要`);
     }
-  } else if (fs.existsSync(ssot) && mtime(ssot) > mtime(path.join(ROOT, "src/prices.json")) + 2000) {
-    findings.push(`キャンペーン料金: ${curMonth}のSSOTがprices.jsonより新しい（SSOT更新が未反映）。node scripts/build-prices.mjs で再生成が必要`);
   }
 } catch (e) {
   findings.push(`キャンペーン料金: 確認エラー（${e.message}）`);
