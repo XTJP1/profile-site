@@ -303,6 +303,230 @@ ${faq}
 `;
 }
 
+const REVIEW = {
+  ja: {
+    title: "ご感想をお聞かせください | 山崎ヒロキ",
+    eyebrow: "PATIENT VOICE",
+    h1: "ご感想をお聞かせください",
+    lead: "治療を受けた方の正直なご感想は、これから相談を考えている方の助けになります。投稿は任意です。",
+    noteTitle: "投稿は任意です",
+    note: "口コミ投稿に対する報酬・割引・特典はありません。書く内容もお任せします。",
+    platforms: [
+      {
+        no: "01",
+        name: "Googleマップ",
+        lead: "一番多くの方に見られる口コミです。",
+        steps: [
+          "yuzawa clinic 新宿のGoogleマップページを開く",
+          "「口コミを書く」をタップ",
+          "感想を入力して投稿（Googleアカウントが必要です）",
+        ],
+        cta: "Googleマップの口コミへ",
+        href: GOOGLE_MAPS_PLACE_URL,
+      },
+      {
+        no: "02",
+        name: "TRIBEAU",
+        lead: "美容医療の予約・口コミサービスです。",
+        steps: [
+          "TRIBEAUのyuzawa clinicページを開く",
+          "「口コミ」から投稿画面へ進む",
+          "体験を入力して投稿",
+        ],
+        cta: "TRIBEAUのページへ",
+        href: "https://tribeau.jp/clinics/4391",
+      },
+      {
+        no: "03",
+        name: "Instagram",
+        lead: "写真やストーリーズでのシェアは任意です。",
+        steps: [
+          "@dr.yamazaki をタグ付けして投稿またはストーリーズで共有",
+          "リポスト希望はDMで連絡（個別に確認します）",
+          "公開したくない情報は書かない",
+        ],
+        cta: "Instagramを見る",
+        href: links.instagram,
+      },
+    ],
+    tipsTitle: "投稿する前に",
+    tips: [
+      "持病・薬・検査結果など、公開したくない医療情報は書かない",
+      "他の患者さんの名前や写真は載せない",
+      "投稿しない場合も、診療に影響はありません",
+    ],
+    back: "トップページへ戻る",
+    footer: "このページは患者さんのための投稿ガイドです。",
+  },
+  en: {
+    title: "Share your experience | Hiroki Yamazaki, MD",
+    eyebrow: "PATIENT VOICE",
+    h1: "Share your experience",
+    lead: "Honest feedback from patients helps people who are considering a consultation. Posting is optional.",
+    noteTitle: "Posting is optional",
+    note: "There is no reward, discount or benefit for posting a review. What you write is up to you.",
+    platforms: [
+      {
+        no: "01",
+        name: "Google Maps",
+        lead: "The review most people will see.",
+        steps: [
+          "Open the yuzawa clinic Shinjuku listing on Google Maps",
+          "Tap Write a review",
+          "Choose a rating, write your experience and post (Google account required)",
+        ],
+        cta: "Open Google Maps",
+        href: GOOGLE_MAPS_PLACE_URL,
+      },
+      {
+        no: "02",
+        name: "TRIBEAU",
+        lead: "A booking and review service for aesthetic care.",
+        steps: [
+          "Open the yuzawa clinic page on TRIBEAU",
+          "Go to Reviews and follow the on-screen steps",
+          "Write your experience and post",
+        ],
+        cta: "Open TRIBEAU",
+        href: "https://tribeau.jp/clinics/4391",
+      },
+      {
+        no: "03",
+        name: "Instagram",
+        lead: "Sharing a post or story is optional.",
+        steps: [
+          "Tag @dr.yamazaki in a post or story",
+          "DM us if you are happy for a repost — we will ask for permission",
+          "Leave out anything you do not want public",
+        ],
+        cta: "Open Instagram",
+        href: links.instagram,
+      },
+    ],
+    tipsTitle: "Before you post",
+    tips: [
+      "Do not include medical details you do not want public",
+      "Do not include other patients' names or photos",
+      "Not posting will not affect your care",
+    ],
+    back: "Back to home",
+    footer: "This page is a posting guide for patients.",
+  },
+  zh: {
+    title: "欢迎分享您的体验 | 山崎ヒロキ",
+    eyebrow: "PATIENT VOICE",
+    h1: "欢迎分享您的体验",
+    lead: "患者朋友的真实感受，会帮助正在考虑咨询的人。发布完全自愿。",
+    noteTitle: "发布完全自愿",
+    note: "发布评价没有报酬、折扣或任何优惠。内容由您自行决定。",
+    platforms: [
+      {
+        no: "01",
+        name: "Google 地图",
+        lead: "最多人会看到的评价。",
+        steps: [
+          "打开 yuzawa clinic 新宿的 Google 地图页面",
+          "点击「撰写评价」",
+          "选择评分、填写体验并发布（需要 Google 账号）",
+        ],
+        cta: "打开 Google 地图",
+        href: GOOGLE_MAPS_PLACE_URL,
+      },
+      {
+        no: "02",
+        name: "TRIBEAU",
+        lead: "美容医疗预约与评价服务。",
+        steps: [
+          "打开 TRIBEAU 的 yuzawa clinic 页面",
+          "进入「口コミ／评价」并按照页面提示操作",
+          "填写体验并发布",
+        ],
+        cta: "打开 TRIBEAU",
+        href: "https://tribeau.jp/clinics/4391",
+      },
+      {
+        no: "03",
+        name: "Instagram",
+        lead: "通过帖子或限时动态分享完全自愿。",
+        steps: [
+          "在帖子或限时动态中标记 @dr.yamazaki",
+          "希望转发请私信我们（会另行确认）",
+          "请不要公开不想公开的信息",
+        ],
+        cta: "打开 Instagram",
+        href: links.instagram,
+      },
+    ],
+    tipsTitle: "发布之前",
+    tips: [
+      "请不要公开不愿公开的医疗信息",
+      "请不要刊登其他患者的姓名或照片",
+      "不发布也不会影响诊疗",
+    ],
+    back: "返回首页",
+    footer: "本页面是面向患者的评价发布指南。",
+  },
+};
+
+function renderReviewPage(lang) {
+  const r = REVIEW[lang];
+  const meta = site.langs[lang];
+  const up = lang === "ja" ? "../" : "../../";
+  const homeHref = "../";
+  const langHref = (l) => (l === lang ? "./" : `${up}${l === "ja" ? "review/" : l + "/review/"}`);
+  const cards = r.platforms
+    .map(
+      (p) => `<article class="platform">
+        <div class="p-head"><span class="p-no">${esc(p.no)}</span><h2>${esc(p.name)}</h2></div>
+        <p class="p-lead">${esc(p.lead)}</p>
+        <ol class="steps">${p.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>
+        <a class="p-btn" href="${esc(p.href)}" target="_blank" rel="noopener noreferrer">${esc(p.cta)} <span aria-hidden="true">↗</span></a>
+      </article>`
+    )
+    .join("\n      ");
+  const tips = r.tips.map((t) => `<li>${esc(t)}</li>`).join("");
+  return `<!doctype html>
+<html lang="${meta.htmlLang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>${esc(r.title)}</title>
+<meta name="theme-color" content="#355662">
+<link rel="icon" href="${FAVICON}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="${FONT_URLS[lang]}" rel="stylesheet">
+<style>
+:root{--paper:#FAF9F6;--ivory:#FCFBF8;--ink:#16181A;--ink2:#3D464C;--ink3:#6E777D;--teal:#7FA9B7;--teal-dark:#4F7C8A;--teal-deep:#355662;--teal-pale:#EAF2F5;--line:rgba(22,24,26,.13);--line2:rgba(22,24,26,.28);--serif:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;--sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;--latin:"Montserrat",Arial,sans-serif}
+html[lang="zh-CN"]{--serif:"Noto Serif SC","Songti SC",serif;--sans:"Noto Sans SC","PingFang SC",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{width:min(1040px,calc(100% - 2.4rem));margin-inline:auto}
+.top{padding:1rem 0;border-bottom:1px solid var(--line);background:rgba(250,249,246,.94)}
+.top-in{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{font-family:var(--serif);font-weight:600;font-size:1rem;text-decoration:none;letter-spacing:.04em}.langs{display:flex;gap:.2rem;font-family:var(--latin);font-size:.68rem;letter-spacing:.08em}.langs a{text-decoration:none;color:var(--ink3);padding:.3rem .45rem;border-bottom:1px solid transparent}.langs a[aria-current="page"]{color:var(--ink);border-color:var(--teal-dark)}
+.hero{padding:4.2rem 0 2.2rem;background:var(--ivory);border-bottom:1px solid var(--line)}.eyebrow{font-family:var(--latin);font-size:.62rem;letter-spacing:.18em;color:var(--teal-deep);margin:0 0 .8rem}.hero h1{font-family:var(--serif);font-size:clamp(2rem,4.8vw,3.4rem);font-weight:600;line-height:1.25;margin:0;letter-spacing:.01em}.hero p{max-width:44rem;margin:1rem 0 0;color:var(--ink2);font-size:1rem;line-height:2}
+.hero .notice{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;margin-top:1.6rem;padding:.9rem 1.1rem;background:var(--teal-pale);border-left:2px solid var(--teal);font-size:.82rem;color:var(--ink2)}.notice strong{color:var(--teal-deep);font-weight:600}
+.section{padding:2.8rem 0}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.platform{background:var(--ivory);border:1px solid var(--line2);padding:1.3rem 1.25rem 1.2rem;display:flex;flex-direction:column;min-height:360px}.p-head{display:flex;align-items:baseline;gap:.7rem;border-bottom:1px solid var(--line);padding-bottom:.7rem}.p-no{font-family:var(--latin);font-size:1.5rem;line-height:1;color:var(--teal)}.platform h2{font-family:var(--serif);font-size:1.25rem;margin:0;font-weight:600}.p-lead{font-size:.8rem;color:var(--ink3);margin:.65rem 0 .9rem}.steps{margin:0 0 1rem;padding:0;list-style:none;counter-reset:step}.steps li{counter-increment:step;position:relative;padding-left:1.8rem;margin:.55rem 0;font-size:.86rem;line-height:1.7;color:var(--ink2)}.steps li:before{content:counter(step);position:absolute;left:0;top:.15rem;width:1.2rem;height:1.2rem;border:1px solid var(--teal);border-radius:50%;font-family:var(--latin);font-size:.6rem;display:grid;place-items:center;color:var(--teal-deep)}.p-btn{margin-top:auto;display:inline-flex;justify-content:center;align-items:center;gap:.45rem;padding:.75rem .8rem;background:var(--teal-deep);color:var(--ivory);text-decoration:none;font-size:.8rem;letter-spacing:.03em;border:1px solid var(--teal-deep)}.p-btn:hover{background:var(--ink)}
+.tips{display:grid;grid-template-columns:1fr 1.6fr;gap:2rem;padding:1.4rem 1.2rem;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}.tips h2{font-family:var(--serif);font-size:1.2rem;margin:0;font-weight:600}.tips ul{margin:0;padding:0;list-style:none}.tips li{position:relative;padding-left:1rem;margin:.35rem 0;font-size:.84rem;color:var(--ink2)}.tips li:before{content:"·";position:absolute;left:0;color:var(--teal);font-weight:700}
+.foot{padding:2rem 0 3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--ink3);font-size:.75rem}.foot a{color:var(--teal-deep);text-decoration:underline}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.platform{min-height:0}.tips{grid-template-columns:1fr;gap:1rem}.hero{padding-top:2.6rem}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap top-in"><a class="brand" href="${homeHref}">Hiroki Yamazaki, MD</a><nav class="langs" aria-label="Language">${LANGS.map((l) => `<a href="${langHref(l)}" hreflang="${site.langs[l].htmlLang}"${l === lang ? ' aria-current="page"' : ""}>${esc(site.langs[l].short)}</a>`).join(" ")}</nav></div></header>
+<main>
+  <section class="hero"><div class="wrap"><p class="eyebrow">${esc(r.eyebrow)}</p><h1>${esc(r.h1)}</h1><p>${esc(r.lead)}</p><div class="notice"><strong>${esc(r.noteTitle)}</strong><span>${esc(r.note)}</span></div></div></section>
+  <section class="section"><div class="wrap"><div class="cards">
+      ${cards}
+  </div></div></section>
+  <section class="section" style="padding-top:0"><div class="wrap"><div class="tips"><h2>${esc(r.tipsTitle)}</h2><ul>${tips}</ul></div></div></section>
+</main>
+<footer class="wrap foot"><span>${esc(r.footer)}</span><a href="${homeHref}">${esc(r.back)}</a></footer>
+</body>
+</html>
+`;
+}
+
 const FAVICON =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23355662'/%3E%3Cpath d='M14 44V20l18 22V20M46 20v24' fill='none' stroke='%23FCFBF8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
 
@@ -921,6 +1145,9 @@ for (const lang of LANGS) {
   const out = path.join(ROOT, "dist", meta.path, "index.html");
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, renderPage(lang));
+  const reviewOut = path.join(ROOT, "dist", meta.path, "review", "index.html");
+  fs.mkdirSync(path.dirname(reviewOut), { recursive: true });
+  fs.writeFileSync(reviewOut, renderReviewPage(lang));
 }
 fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(ROOT, "dist/style.css"));
 if (fs.existsSync(pricePath)) {
