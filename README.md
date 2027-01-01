@@ -15,7 +15,7 @@ content/links.json    URL（予約・SNS・公式サイト）
 assets/               写真（宣材ヒーロー / 立ち / 院内3種）
 scripts/build-prices.mjs   当月SSOT Markdown → src/prices.json
 scripts/build-calendar.mjs シフトCSV → src/calendar.json（既定: 翌月）
-scripts/build.mjs           content + 生成物 → dist/（ja / en / zh）
+scripts/build.mjs           content + 生成物 → dist/（ja / en / zh ＋ JSON-LD / sitemap.xml / robots.txt / llms.txt）
 src/style.css         デザイン（yuzawaClinicBrand: TEAL / IVORY / INK）
 dist/                 ビルド出力（gitignore）
 ```

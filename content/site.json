@@ -21,8 +21,8 @@
     }
   },
   "ja": {
-    "metaTitle": "山崎ヒロキ｜美容外科医・若返り専門医 ｜ yuzawa clinic 新宿",
-    "metaDesc": "東京・新宿 yuzawa clinic の美容外科医、山崎ヒロキ。外科系（クマ取り・二重・まぶたの脂肪取り・眉下切開・脂肪注入・糸リフト）と注入を担当しています。Web予約、今月の料金、診療日カレンダー、Googleマップの口コミ。",
+    "metaTitle": "山崎ヒロキ｜美容外科医・英語対応｜yuzawa clinic 新宿",
+    "metaDesc": "東京・新宿 yuzawa clinic の美容外科医、山崎ヒロキ。英語と中国語も少し話し、外国人患者の英語口コミも掲載しています。外科系（クマ取り・二重・まぶたの脂肪取り・眉下切開・脂肪注入・糸リフト）と注入、Web予約、今月の料金、診療日カレンダー。",
     "skip": "本文へ",
     "nav": {
       "price": "料金",
@@ -34,9 +34,13 @@
     "langLabel": "言語",
     "book": "Web予約",
     "hero": {
-      "eyebrow": "美容外科医 ／ 若返り専門医 ／ 東京・新宿 yuzawa clinic",
+      "eyebrow": "美容外科医 ／ 若返り専門医 ／ 英語・中国語も少し対応 ／ 東京・新宿 yuzawa clinic",
       "title": "山崎ヒロキ",
       "lead": "クマやたるみ、ほうれい線など、気になっているところを一緒に整理して、必要な治療だけを提案します。",
+      "langNote": {
+        "title": "英語・中国語も少し対応します",
+        "text": "中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが伝わったか確認して進めます。"
+      },
       "creds": [
         "日本抗加齢医学会 専門医",
         "日本美容外科学会（JSAS）会員"
@@ -153,6 +157,8 @@
       "access": "JR新宿駅 南口 徒歩4分",
       "hoursLabel": "診療時間",
       "hours": "10:00–19:00",
+      "languagesLabel": "対応言語",
+      "languages": "日本語／英語（少し）／中国語（少し・翻訳アプリやAIアプリで確認しながら）",
       "note": "休診日・診療時間は医院の公式サイトでご確認ください。",
       "officialLabel": "医院の公式サイト",
       "mapLabel": "Googleマップで開く",
@@ -238,7 +244,11 @@
         },
         {
           "q": "英語・中国語は対応できますか？",
-          "a": "英語と中国語も少し話します。中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが理解してもらえたか確認して進めます。"
+          "a": "英語と中国語も少し話します。英語での診療のほか、中国語は翻訳アプリやAIアプリも使いながら、伝えたいことが理解してもらえたか確認して進めます。外国人患者の方の英語のGoogleマップ口コミも掲載しています。"
+        },
+        {
+          "q": "英語で予約できますか？",
+          "a": "Web予約ページは24時間受け付けています。ご質問がある場合はInstagramのDMからもご連絡いただけます。英語でのご相談も承ります。"
         }
       ]
     },
@@ -388,8 +398,8 @@
     }
   },
   "en": {
-    "metaTitle": "Hiroki Yamazaki, MD — Aesthetic Surgeon | yuzawa clinic Shinjuku",
-    "metaDesc": "Hiroki Yamazaki, MD, aesthetic and rejuvenation surgeon at yuzawa clinic in Shinjuku, Tokyo. Facial surgery (under-eye bags, double eyelid, eyelid fat removal, brow lift, fat grafting, thread lift) and injectables. Online booking, monthly prices, clinic calendar, Google reviews.",
+    "metaTitle": "English-Speaking Plastic Surgeon in Tokyo | Hiroki Yamazaki, MD",
+    "metaDesc": "English-speaking doctor in Shinjuku, Tokyo. Hiroki Yamazaki, MD is a plastic and aesthetic surgeon at yuzawa clinic. He speaks some English and Chinese.",
     "skip": "Skip to content",
     "nav": {
       "price": "Prices",
@@ -401,9 +411,14 @@
     "langLabel": "Language",
     "book": "Book online",
     "hero": {
-      "eyebrow": "Aesthetic Surgeon / Rejuvenation Specialist / yuzawa clinic, Shinjuku, Tokyo",
+      "eyebrow": "Plastic & Aesthetic Surgeon / Rejuvenation Specialist / yuzawa clinic, Shinjuku, Tokyo",
       "title": "Hiroki Yamazaki, MD",
-      "lead": "Whether it is under-eye bags, heavy eyelids, a tired jawline or nasolabial folds, we look at what bothers you together and I suggest only the treatment you need.",
+      "subtitle": "English-Speaking Plastic & Aesthetic Surgeon in Tokyo",
+      "lead": "I am a plastic and aesthetic surgeon at yuzawa clinic in Shinjuku, Tokyo. I speak some English and Chinese, and I welcome patients from abroad and non-Japanese residents. Whether it is under-eye bags, heavy eyelids, a tired jawline or nasolabial folds, we look at what bothers you together and I suggest only the treatment you need.",
+      "langNote": {
+        "title": "English-speaking care",
+        "text": "I speak some English and Chinese. For Chinese, I also use translation apps and AI tools and check that what I mean has come across."
+      },
       "creds": [
         "Board-Certified Specialist, Japan Society of Anti-Aging Medicine",
         "Member, Japan Society of Aesthetic Surgery"
@@ -520,6 +535,8 @@
       "access": "JR Shinjuku Station, South Exit, 4 min on foot",
       "hoursLabel": "Hours",
       "hours": "10:00–19:00",
+      "languagesLabel": "Languages",
+      "languages": "Japanese, some English and some Chinese (translation apps and AI tools are also used to confirm meaning in Chinese)",
       "note": "For closing days and hours, please check the clinic's official website.",
       "officialLabel": "Clinic website",
       "mapLabel": "Open in Google Maps",
@@ -580,6 +597,26 @@
       "title": "Frequently asked questions",
       "items": [
         {
+          "q": "Is there an English-speaking doctor at yuzawa clinic in Shinjuku?",
+          "a": "Yes. I am Hiroki Yamazaki, MD, a plastic and aesthetic surgeon at yuzawa clinic in Shinjuku, Tokyo. I speak some English and Chinese, and I see patients from abroad and non-Japanese residents."
+        },
+        {
+          "q": "Do I need to speak Japanese?",
+          "a": "Japanese is not required to see me. I speak some English and Chinese. For Chinese, I also use translation apps and AI tools and check that what I mean has come across."
+        },
+        {
+          "q": "How do I book a consultation in English?",
+          "a": "Please book through the online reservation page, which is open 24 hours. If you have questions before booking, you can send an Instagram DM."
+        },
+        {
+          "q": "Can I book from overseas before visiting Japan?",
+          "a": "Yes. The online reservation page is open 24 hours, so you can book before you travel. For questions first, send an Instagram DM. Please tell us what you would like to discuss when you book; if you want a procedure on the same day, write \"same-day request\"."
+        },
+        {
+          "q": "What treatments do you offer?",
+          "a": "Facial surgery such as under-eye bag removal, double eyelid surgery, eyelid fat removal, brow lift, fat grafting and thread lift, plus injectables such as hyaluronic acid and botulinum."
+        },
+        {
           "q": "Is it okay if this is my first time?",
           "a": "Yes. It is fine if you are not sure what to ask about. We start by listening to what bothers you and explaining the cause."
         },
@@ -596,16 +633,16 @@
           "a": "If you are having IV sedation on the day, please do not eat for six hours beforehand."
         },
         {
+          "q": "Where is the clinic and what are the hours?",
+          "a": "yuzawa clinic Shinjuku is on the second floor of Daiichi Sky Building, 4-4-1 Shinjuku, Shinjuku-ku, Tokyo — a four-minute walk from JR Shinjuku Station South Exit. Hours are 10:00–19:00; for closing days, please check the clinic's official website."
+        },
+        {
+          "q": "What payment methods do you accept? Is treatment covered by insurance?",
+          "a": "Cash, credit cards and medical loans (with screening). Treatment is self-pay and not covered by Japanese health insurance."
+        },
+        {
           "q": "I had a bad experience at another clinic.",
           "a": "Please come without putting your guard up. Just talking it through is fine."
-        },
-        {
-          "q": "What payment methods do you accept?",
-          "a": "Cash, credit cards and medical loans (with screening)."
-        },
-        {
-          "q": "Do you speak English or Chinese?",
-          "a": "I speak some English and Chinese. For Chinese, I also use translation apps and AI tools and check that what I mean has come across."
         }
       ]
     },
@@ -755,8 +792,8 @@
     }
   },
   "zh": {
-    "metaTitle": "山崎ヒロキ｜美容外科医生・抗衰老专科 ｜ yuzawa clinic 新宿",
-    "metaDesc": "东京新宿 yuzawa clinic 美容外科医生 山崎ヒロキ。面部外科（去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕）与注射。在线预约、本月价格、出诊日历、Google 地图评价。",
+    "metaTitle": "山崎ヒロキ｜美容外科医生（英语・中文可沟通）｜yuzawa clinic 新宿",
+    "metaDesc": "东京新宿 yuzawa clinic 美容外科医生 山崎ヒロキ。英语和中文也能说一点，并刊登了外籍患者的英文评价。面部外科（去眼袋、双眼皮、上睑去脂、眉下切开、脂肪填充、线雕）与注射，在线预约、本月价格、出诊日历。",
     "skip": "跳至正文",
     "nav": {
       "price": "价格",
@@ -768,9 +805,13 @@
     "langLabel": "语言",
     "book": "在线预约",
     "hero": {
-      "eyebrow": "美容外科医生 ／ 抗衰老专科 ／ 东京・新宿 yuzawa clinic",
+      "eyebrow": "美容外科医生 ／ 抗衰老专科 ／ 英语・中文可简单沟通 ／ 东京・新宿 yuzawa clinic",
       "title": "山崎ヒロキ",
       "lead": "无论是眼袋、眼皮松弛还是法令纹，我们会一起梳理您在意的地方，只提出真正需要的治疗。",
+      "langNote": {
+        "title": "英语和中文也能说一点",
+        "text": "中文沟通时会使用翻译软件和AI应用，确认把意思传达清楚后再继续。"
+      },
       "creds": [
         "日本抗衰老医学会 专科医师",
         "日本美容外科学会（JSAS）会员"
@@ -887,6 +928,8 @@
       "access": "JR新宿站 南口 步行4分钟",
       "hoursLabel": "诊疗时间",
       "hours": "10:00–19:00",
+      "languagesLabel": "对应语言",
+      "languages": "日语／英语（少量）／中文（少量・使用翻译软件和AI应用确认）",
       "note": "休诊日与诊疗时间请以医院官方网站为准。",
       "officialLabel": "医院官方网站",
       "mapLabel": "在 Google 地图中打开",
@@ -973,7 +1016,11 @@
         },
         {
           "q": "可以应对英语・中文吗？",
-          "a": "英语和中文也能说一点。中文沟通时会使用翻译软件和AI应用，确认把意思传达清楚后再进行。"
+          "a": "英语和中文也能说一点。英语沟通之外，中文会使用翻译软件和AI应用，确认把意思传达清楚后再进行。页面也刊登了外籍患者的英文评价。"
+        },
+        {
+          "q": "可以用英语预约吗？",
+          "a": "在线预约页面24小时开放。如有疑问，也可以通过 Instagram 私信联系。英语沟通也可以。"
         }
       ]
     },

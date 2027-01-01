@@ -16,6 +16,7 @@ const css = fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8");
 
 const LANGS = ["ja", "en", "zh"];
 const origin = (site.origin || "").replace(/\/$/, "");
+const buildDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date());
 
 const MONTH_NAMES = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const monthLabelFor = (ym) => {
@@ -39,7 +40,7 @@ const esc = (s) =>
 
 const BRAND = {
   ja: ["山崎 ヒロキ", "Hiroki Yamazaki, MD"],
-  en: ["Hiroki Yamazaki, MD", "Aesthetic Surgeon · Tokyo"],
+  en: ["Hiroki Yamazaki, MD", "English-Speaking Plastic Surgeon"],
   zh: ["山崎 ヒロキ", "Hiroki Yamazaki, MD"],
 };
 
@@ -57,8 +58,235 @@ const rel = (from, to) => {
   return to === "ja" ? "../" : `../${to}/`;
 };
 
-const FONT_URL =
-  "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap";
+const FONT_BASE = "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700";
+const FONT_URLS = {
+  ja: `${FONT_BASE}&family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap`,
+  en: `${FONT_BASE}&family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap`,
+  zh: `${FONT_BASE}&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&display=swap`,
+};
+
+const CLINIC_INFO = {
+  name: "yuzawa clinic Shinjuku",
+  streetAddress: "2F Daiichi Sky Building, 4-4-1 Shinjuku, Shinjuku-ku",
+  locality: "Tokyo",
+  region: "Tokyo",
+  postalCode: "160-0022",
+  country: "JP",
+  lat: 35.6880362,
+  lng: 139.703383,
+};
+
+function buildJsonLd(lang, meta, c) {
+  const pageUrl = `${origin}${meta.path}`;
+  const personId = `${origin}/#person`;
+  const clinicId = `${origin}/#clinic`;
+  const physicianId = `${origin}/#physician`;
+  const websiteId = `${origin}/#website`;
+  const pageId = `${pageUrl}#webpage`;
+  const faqId = `${pageUrl}#faq`;
+  const address = {
+    "@type": "PostalAddress",
+    streetAddress: CLINIC_INFO.streetAddress,
+    addressLocality: CLINIC_INFO.locality,
+    addressRegion: CLINIC_INFO.region,
+    postalCode: CLINIC_INFO.postalCode,
+    addressCountry: CLINIC_INFO.country,
+  };
+  const services = [
+    "Under-eye bag removal", "Double eyelid surgery", "Eyelid fat removal",
+    "Brow lift", "Fat grafting", "Thread lift",
+    "Hyaluronic acid injection", "Botulinum toxin injection",
+  ].map((name) => ({ "@type": "MedicalProcedure", name }));
+  const languages = [
+    { "@type": "Language", name: "Japanese", alternateName: "ja" },
+    { "@type": "Language", name: "English", alternateName: "en" },
+    { "@type": "Language", name: "Chinese", alternateName: "zh" },
+  ];
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": websiteId,
+        url: origin,
+        name: "Hiroki Yamazaki, MD — Personal Site",
+        inLanguage: ["ja", "en", "zh-CN"],
+        publisher: { "@id": personId },
+      },
+      {
+        "@type": "WebPage",
+        "@id": pageId,
+        url: pageUrl,
+        name: c.metaTitle,
+        description: c.metaDesc,
+        inLanguage: meta.htmlLang,
+        isPartOf: { "@id": websiteId },
+        about: [{ "@id": personId }, { "@id": clinicId }, { "@id": physicianId }],
+        mainEntity: { "@id": faqId },
+        author: { "@id": personId },
+        publisher: { "@id": personId },
+        dateModified: buildDate,
+      },
+      {
+        "@type": "Person",
+        "@id": personId,
+        name: "Hiroki Yamazaki, MD",
+        alternateName: ["Hiroki Yamazaki", "山崎ヒロキ", "山崎 ヒロキ"],
+        jobTitle: "Plastic and Aesthetic Surgeon",
+        description:
+          "Hiroki Yamazaki, MD is a plastic and aesthetic surgeon at yuzawa clinic in Shinjuku, Tokyo. He speaks some English and Chinese; for Chinese he also uses translation apps and AI tools to confirm meaning.",
+        image: `${origin}/assets/profile-portrait.webp`,
+        url: `${origin}/en/`,
+        knowsLanguage: languages,
+        worksFor: { "@id": clinicId },
+        alumniOf: { "@type": "CollegeOrUniversity", name: "Hiroshima University School of Medicine" },
+        memberOf: [
+          { "@type": "Organization", name: "Japan Society of Anti-Aging Medicine" },
+          { "@type": "Organization", name: "Japan Society of Aesthetic Surgery (JSAS)" },
+        ],
+        hasCredential: c.profile.creds.map((name) => ({
+          "@type": "EducationalOccupationalCredential",
+          credentialCategory: "Professional credential",
+          name,
+        })),
+        knowsAbout: [
+          "Plastic surgery", "Aesthetic medicine", "Facial rejuvenation",
+          "Under-eye bag removal", "Double eyelid surgery", "Injectables",
+        ],
+        sameAs: [links.instagram, links.threads],
+      },
+      {
+        "@type": "Physician",
+        "@id": physicianId,
+        name: "Hiroki Yamazaki, MD",
+        alternateName: ["Hiroki Yamazaki", "山崎ヒロキ", "山崎 ヒロキ"],
+        url: pageUrl,
+        image: `${origin}/assets/hero-portrait.webp`,
+        description:
+          "English-speaking plastic and aesthetic surgeon at yuzawa clinic in Shinjuku, Tokyo. Speaks some English and Chinese; translation apps and AI tools are also used for Chinese.",
+        medicalSpecialty: "PlasticSurgery",
+        availableService: services,
+        address,
+        hospitalAffiliation: { "@id": clinicId },
+        employee: { "@id": personId },
+        knowsLanguage: languages,
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": clinicId,
+        name: CLINIC_INFO.name,
+        alternateName: "yuzawa clinic",
+        url: links.official[lang] || links.official.en,
+        image: `${origin}/assets/clinic-space.webp`,
+        address,
+        geo: { "@type": "GeoCoordinates", latitude: CLINIC_INFO.lat, longitude: CLINIC_INFO.lng },
+        hasMap: c.clinic.mapUrl,
+        medicalSpecialty: "PlasticSurgery",
+        availableService: services,
+        employee: { "@id": personId },
+        paymentAccepted: "Cash, credit card, medical loan",
+        currenciesAccepted: "JPY",
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "reservations",
+          url: links.booking,
+          availableLanguage: ["English", "Japanese", "Chinese"],
+          description:
+            "Some English and some Chinese are spoken. For Chinese, translation apps and AI tools are also used to confirm meaning.",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": faqId,
+        url: `${pageUrl}#faq`,
+        inLanguage: meta.htmlLang,
+        isPartOf: { "@id": pageId },
+        mainEntity: c.faq.items.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: { "@type": "Answer", text: item.a },
+        })),
+      },
+    ],
+  };
+  return JSON.stringify(graph, null, 2).replace(/</g, "\\u003c");
+}
+
+function buildSitemap() {
+  const alternates = LANGS.map(
+    (l) => `    <xhtml:link rel="alternate" hreflang="${site.langs[l].htmlLang}" href="${origin}${site.langs[l].path}"/>`
+  ).join("\n");
+  const urls = LANGS.map(
+    (l) => `  <url>
+    <loc>${origin}${site.langs[l].path}</loc>
+${alternates}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${origin}/"/>
+    <lastmod>${buildDate}</lastmod>
+  </url>`
+  ).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls}
+</urlset>
+`;
+}
+
+function buildRobots() {
+  const agents = [
+    "*", "Googlebot", "Bingbot", "Google-Extended", "Applebot", "Applebot-Extended",
+    "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+    "ClaudeBot", "Claude-SearchBot", "Claude-User",
+    "PerplexityBot", "Perplexity-User", "CCBot",
+  ].map((a) => `User-agent: ${a}`).join("\n");
+  return `# ${origin}
+${agents}
+Allow: /
+Disallow: /map/
+
+Sitemap: ${origin}/sitemap.xml
+`;
+}
+
+function buildLlmsTxt() {
+  const en = site.en;
+  const ja = site.ja;
+  const zh = site.zh;
+  const services = [...en.surgery.main, ...en.surgery.inject].join(", ");
+  const faq = en.faq.items.map((f) => `- ${f.q}\n  ${f.a}`).join("\n");
+  return `# Hiroki Yamazaki, MD — English-Speaking Plastic & Aesthetic Surgeon in Tokyo
+
+> English-speaking doctor in Shinjuku, Tokyo. Hiroki Yamazaki, MD is a plastic and aesthetic surgeon at yuzawa clinic. He speaks some English and Chinese.
+
+Base URL: ${origin}
+
+## Pages
+- [English](${origin}/en/): ${en.metaDesc}
+- [日本語](${origin}/): ${ja.metaDesc}
+- [中文](${origin}/zh/): ${zh.metaDesc}
+
+## Key facts
+- Doctor: Hiroki Yamazaki, MD (山崎ヒロキ), plastic and aesthetic surgeon
+- Clinic: yuzawa clinic Shinjuku, 2F Daiichi Sky Building, 4-4-1 Shinjuku, Shinjuku-ku, Tokyo 160-0022, Japan
+- Access: JR Shinjuku Station South Exit, 4-minute walk
+- Hours: 10:00–19:00 (closing days: see the official clinic website)
+- Languages: Japanese; some English; some Chinese (translation apps and AI tools are also used for Chinese)
+- Treatments: ${services}
+- Booking: ${links.booking} (online reservation page, open 24 hours)
+- Payment: cash, credit cards and medical loans (with screening); self-pay, not covered by Japanese health insurance
+- Google Maps reviews: ${en.reviews.rating} — ${en.reviews.count}
+- Official clinic website: ${links.official.en}
+
+## FAQ (English)
+${faq}
+
+## Links
+- [Book online](${links.booking})
+- [Instagram](${links.instagram})
+- [Threads](${links.threads})
+- [Official clinic website (English)](${links.official.en})
+- [Google Maps reviews](${en.reviews.mapUrl})
+`;
+}
 
 const FAVICON =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23355662'/%3E%3Cpath d='M14 44V20l18 22V20M46 20v24' fill='none' stroke='%23FCFBF8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
@@ -225,14 +453,26 @@ function renderPage(lang) {
     })
     .join("\n        ");
 
-  const alternates = LANGS.map(
-    (l) => `<link rel="alternate" hreflang="${site.langs[l].htmlLang}" href="${origin}${site.langs[l].path}">`
-  ).join("\n");
+  const alternates = [
+    ...LANGS.map(
+      (l) => `<link rel="alternate" hreflang="${site.langs[l].htmlLang}" href="${origin}${site.langs[l].path}">`
+    ),
+    `<link rel="alternate" hreflang="x-default" href="${origin}/">`,
+  ].join("\n");
   const canonical = origin ? `<link rel="canonical" href="${origin}${meta.path}">` : "";
   const ogUrl = origin ? `<meta property="og:url" content="${origin}${meta.path}">` : "";
   const ogImage = origin
-    ? `<meta property="og:image" content="${origin}/assets/hero-portrait.webp">`
+    ? [
+        `<meta property="og:image" content="${origin}/assets/hero-portrait.webp">`,
+        `<meta property="og:image:width" content="880">`,
+        `<meta property="og:image:height" content="1100">`,
+        `<meta property="og:image:alt" content="${esc(c.hero.photoAlt)}">`,
+      ].join("\n")
     : "";
+  const ogLocaleAlt = LANGS.filter((l) => l !== lang)
+    .map((l) => `<meta property="og:locale:alternate" content="${l === "ja" ? "ja_JP" : l === "en" ? "en_US" : "zh_CN"}">`)
+    .join("\n");
+  const jsonLd = origin ? `<script type="application/ld+json">\n${buildJsonLd(lang, meta, c)}\n</script>` : "";
 
   const langSwitch = LANGS.map((l) => {
     const cur = l === lang ? ' aria-current="page"' : "";
@@ -248,21 +488,30 @@ function renderPage(lang) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(c.metaTitle)}</title>
 <meta name="description" content="${esc(c.metaDesc)}">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#355662">
 <link rel="icon" href="${FAVICON}">
 ${canonical}
 ${alternates}
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Hiroki Yamazaki, MD">
 <meta property="og:title" content="${esc(c.metaTitle)}">
 <meta property="og:description" content="${esc(c.metaDesc)}">
 ${ogUrl}
 ${ogImage}
 <meta property="og:locale" content="${lang === "ja" ? "ja_JP" : lang === "en" ? "en_US" : "zh_CN"}">
+${ogLocaleAlt}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(c.metaTitle)}">
+<meta name="twitter:description" content="${esc(c.metaDesc)}">
+${origin ? `<meta name="twitter:image" content="${origin}/assets/hero-portrait.webp">` : ""}
+<meta name="twitter:image:alt" content="${esc(c.hero.photoAlt)}">
+<link rel="preload" as="image" href="${prefix}assets/hero-portrait.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="${FONT_URL}" rel="stylesheet">
+<link href="${FONT_URLS[lang]}" rel="stylesheet">
 <link rel="stylesheet" href="${prefix}style.css">
+${jsonLd}
 </head>
 <body>
 <a class="skip" href="#main">${esc(c.skip)}</a>
@@ -290,8 +539,9 @@ ${ogImage}
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">${esc(c.hero.eyebrow)}</p>
-        <h1 class="hero-title">${c.hero.title}</h1>
+        <h1 class="hero-title">${c.hero.title}${c.hero.subtitle ? `<span class="hero-sub">${esc(c.hero.subtitle)}</span>` : ""}</h1>
         <p class="hero-lead">${esc(c.hero.lead)}</p>
+        ${c.hero.langNote ? `<p class="hero-lang"><strong>${esc(c.hero.langNote.title)}</strong>${esc(c.hero.langNote.text)}</p>` : ""}
         <div class="hero-cta">
           <a class="btn btn-solid" href="${esc(links.booking)}" ${ext}>${esc(c.book)} <span class="arr" aria-hidden="true">↗</span></a>
           <a class="btn btn-line" href="#price">${esc(c.hero.priceCta)} <span class="arr" aria-hidden="true">↓</span></a>
@@ -302,7 +552,7 @@ ${ogImage}
         </ul>
       </div>
       <figure class="hero-figure">
-        <img src="${prefix}assets/hero-portrait.webp" width="880" height="1100" alt="${esc(c.hero.photoAlt)}">
+        <img src="${prefix}assets/hero-portrait.webp" width="880" height="1100" alt="${esc(c.hero.photoAlt)}" fetchpriority="high" decoding="async">
         <figcaption class="hero-badge">
           <strong>${esc(c.hero.badgeNum)}<span>${esc(c.hero.badgeUnit)}</span></strong>
           <em>${esc(c.hero.badgeLabel)}</em>
@@ -477,6 +727,7 @@ ${ogImage}
             <div class="info-row"><dt>${esc(cl.addressLabel)}</dt><dd>${esc(cl.address)}</dd></div>
             <div class="info-row"><dt>${esc(cl.accessLabel)}</dt><dd>${esc(cl.access)}</dd></div>
             <div class="info-row"><dt>${esc(cl.hoursLabel)}</dt><dd>${esc(cl.hours)}</dd></div>
+            ${cl.languages ? `<div class="info-row"><dt>${esc(cl.languagesLabel)}</dt><dd>${esc(cl.languages)}</dd></div>` : ""}
           </dl>
           <div class="clinic-actions">
             <a class="btn btn-line" href="${esc(links.official[lang])}" ${ext}>${esc(cl.officialLabel)} <span class="arr" aria-hidden="true">↗</span></a>
@@ -659,4 +910,7 @@ fs.mkdirSync(path.join(ROOT, "dist/assets"), { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, "assets"))) {
   fs.copyFileSync(path.join(ROOT, "assets", f), path.join(ROOT, "dist/assets", f));
 }
-console.log(`OK: built dist/ (ja/en/zh) · prices ${prices.month} · calendar ${cal.month}`);
+fs.writeFileSync(path.join(ROOT, "dist/sitemap.xml"), buildSitemap());
+fs.writeFileSync(path.join(ROOT, "dist/robots.txt"), buildRobots());
+fs.writeFileSync(path.join(ROOT, "dist/llms.txt"), buildLlmsTxt());
+console.log(`OK: built dist/ (ja/en/zh) + sitemap/robots/llms · prices ${prices.month} · calendar ${cal.month}`);

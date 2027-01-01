@@ -190,9 +190,35 @@ html[lang="en"] .sec-title { letter-spacing: -0.01em; }
 }
 html[lang="en"] .hero-title { font-size: clamp(2.3rem, 4.9vw, 3.9rem); line-height: 1.15; letter-spacing: -0.015em; }
 html[lang="zh-CN"] .hero-title { font-size: clamp(2.2rem, 4.8vw, 4rem); line-height: 1.25; letter-spacing: 0.02em; }
+.hero-title .hero-sub {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: var(--latin);
+  font-size: clamp(0.95rem, 1.5vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.005em;
+  color: var(--teal-deep);
+}
 .hero-lead {
   margin: 1.35rem 0 0; max-width: 33rem;
   color: var(--ink-2); font-size: clamp(0.92rem, 1.05vw, 1rem); line-height: 2.1;
+}
+.hero-lang {
+  margin: 1.05rem 0 0;
+  padding: 0.65rem 0.9rem;
+  border-left: 2px solid var(--teal);
+  background: var(--teal-pale);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  line-height: 1.75;
+  max-width: 33rem;
+}
+.hero-lang strong {
+  display: block;
+  font-weight: 600;
+  color: var(--teal-deep);
+  letter-spacing: 0.02em;
 }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.7rem; align-items: center; }
 .hero-creds {
